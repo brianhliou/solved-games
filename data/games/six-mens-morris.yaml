@@ -45,6 +45,9 @@ resources:
   code:
     - title: "game-solver — generic retrograde-analysis engine (the game-solver repository); six men's morris is a plugin, solved and tested in CI"
       url: "https://github.com/brianhliou/game-solver"
+  writeup:
+    - title: "Six Men's Morris Is a Draw: Strongly Solved"
+      url: "https://brianhliou.com/posts/six-mens-morris/"
 notes: |
   Six men's morris is played on the two-ring, 16-point board, which is the nine
   men's morris board without its outer square, with 6 men a side and no

@@ -44,6 +44,10 @@ _One row, derived from the record's year, solver and primary source; no fuller h
 
 - [Gobblet Gobblers solver](https://github.com/possibly-wrong/gobblet)
 
+**Write-ups**
+
+- [Solving Gobblet Gobblers](https://brianhliou.com/posts/gobblet-gobblers/)
+
 ## Notes
 
 Gobblet Gobblers is a three-in-a-row game on a 3×3 board. Each player

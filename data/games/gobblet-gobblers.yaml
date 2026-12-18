@@ -30,6 +30,9 @@ resources:
   code:
     - title: "Gobblet Gobblers solver"
       url: "https://github.com/possibly-wrong/gobblet"
+  writeup:
+    - title: "Solving Gobblet Gobblers"
+      url: "https://brianhliou.com/posts/gobblet-gobblers/"
 notes: |
   Gobblet Gobblers is a three-in-a-row game on a 3×3 board. Each player
   has two pieces in each of three sizes. A turn places a reserve piece
