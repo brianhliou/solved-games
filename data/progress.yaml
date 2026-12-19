@@ -7,6 +7,13 @@
 # record), what, credit, url, labels (optional: solved, partial, correction,
 # unverified, self-archived, preprint, thesis).
 
+- date: "2026-12-15"
+  id: cercar-la-liebre
+  what: "Cercar la liebre (Alfonso X, 1283) strongly solved in all 18 rule variants: a win for the hunters with 12 hunters, checked by an independent second program"
+  credit: "Victor Hasim Elexpe Ahamri"
+  url: "https://doi.org/10.5281/zenodo.25241831"
+  labels: [solved, self-archived]
+
 - date: "2026-07-14"
   id: tic-tac-chec
   what: "Tic Tac Chec strongly solved under the original 1998 rules: a draw from the empty board over 2,476,597,610 indexed positions; the outbound-only pawn reading is also a draw"

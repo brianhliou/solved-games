@@ -16,5 +16,6 @@
 
 ## Not yet verified
 
+- [Cercar la liebre](../games/cercar-la-liebre.md): not yet checked against its primary source
 - [Maharajah and the Sepoys](../games/maharajah-and-sepoys.md): not yet checked against its primary source
 - [Three Musketeers](../games/three-musketeers.md): not yet checked against its primary source
