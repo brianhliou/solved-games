@@ -14,7 +14,7 @@
 
 | Problem | Status | Next target | Latest result | Last checked |
 |---|---|---|---|---|
-| [Go (6×6)](../games/go-5x5.md#open-go-6x6) | Smaller board solved | 6×6 under positional superko | [Randall et al. 2024](https://www.ijcai.org/proceedings/2024/774) (2024) | 2026-10-17 |
+| [Go (6×6)](../games/go-5x5.md#open-go-6x6) | Smaller board solved | the exact value of 6×6 under positional superko: a proof that White wins at komi 4.5, or a higher bound for Black | [Kharma & Schintke 2026](https://arxiv.org/abs/2610.29414) (2026-12-17) | 2026-12-24 |
 
 ## Engines
 

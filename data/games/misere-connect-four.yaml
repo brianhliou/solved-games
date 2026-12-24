@@ -1,0 +1,52 @@
+id: misere-connect-four
+name: Misère Connect Four
+family: connection
+genre: alignment
+board: 7 columns × 6 rows
+rules:
+  summary: "Played like Connect Four: players take turns dropping a piece into a column. The first player to get four in a row, in any direction, loses."
+  url: "https://arxiv.org/abs/2410.05551"
+result: second-player-win
+result_detail: "The second player wins by always playing in an even-numbered row, directly above the first player's last piece."
+strength: weak
+method:
+  - mathematical-proof
+distance_to_result: "The first player loses by move 37 at the latest."
+year: 2024
+solved_by: "Robert J. Steele and Daniel B. Larremore"
+cite: "Steele & Larremore 2025"
+verified: true
+evidence: refereed
+history:
+  - date: "2024-10"
+    size_or_opening: "7×6 board, and Misère Connect k on every board size"
+    result: "second player wins on 7×6; on other boards it can be a first-player win, a second-player win or a draw"
+    strength: weak
+    credit: "Robert J. Steele and Daniel B. Larremore"
+    url: "https://arxiv.org/abs/2410.05551"
+  - date: "2025-06-02"
+    size_or_opening: "7×6 board, and Misère Connect k on every board size"
+    result: "the same results, refereed"
+    strength: weak
+    credit: "Robert J. Steele and Daniel B. Larremore"
+    url: "https://doi.org/10.1177/13896911251342484"
+sources:
+  - title: "Robert J. Steele & Daniel B. Larremore, Misère Connect Four is Solved, ICGA Journal, 2025"
+    url: "https://doi.org/10.1177/13896911251342484"
+  - title: "The same paper, free on arXiv (2410.05551)"
+    url: "https://arxiv.org/abs/2410.05551"
+notes: |
+  The winning strategy can be played from memory. The first player has to open
+  in row 1. The second player then plays on top of that piece, in row 2, and
+  keeps answering directly above. The first player only ever gets odd rows and
+  the second only even rows.
+
+  With one player in the odd rows and the other in the even rows, no vertical
+  or diagonal four can appear. Each of the second player's pieces sits on one
+  of the first player's, so any horizontal four belongs to the first player
+  first. The columns fill up, and the first player has to complete four along
+  the bottom row.
+
+  The paper solves the general game, Misère Connect k, on boards of every
+  width and height. For k of 3 or more, the second player wins on every board
+  of even height that is at least k wide.

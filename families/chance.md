@@ -2,7 +2,13 @@
 
 # Games of chance
 
-[All families](../README.md#families) · 0 solved · 1 open · 3 engines
+[All families](../README.md#families) · 1 solved · 1 open · 3 engines
+
+## Solved
+
+| Game | Result under perfect play | Strength | Method | Year | Source |
+|---|---|---|---|---|---|
+| [Royal Game of Ur](../games/royal-game-of-ur.md) | First player wins | Strong | Value Iteration | 2025 | [Olieslagers & Lamont 2026](https://doi.org/10.1177/13896911261501817) |
 
 ## Open problems
 

@@ -44,3 +44,4 @@
 ## Not yet verified
 
 - [Mū tōrere](../games/mu-torere.md): not yet checked against its primary source
+- [Pylos](../games/pylos.md): not yet checked against its primary source

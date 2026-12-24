@@ -37,16 +37,17 @@ _Superseded rows stay in the table._
 | | |
 |---|---|
 | Status | Smaller board solved |
-| Solved so far | 5×5 (weak): first player wins the whole board under Japanese rules (2002) and under positional superko (2024); rectangular boards up to 5×6 |
-| Next target | 6×6 under positional superko |
-| Barrier | compute, algorithmic: Square boards above 5×5 are unsolved. Superko cycles make the search history dependent (the graph-history interaction problem), and the state space grows far past the 5×5 solve. |
-| Latest result | [Randall et al. 2024](https://www.ijcai.org/proceedings/2024/774) (2024) |
-| Last checked | 2026-10-17 |
+| Solved so far | 5×5 (weak): first player wins the whole board under Japanese rules (2002) and under positional superko (2024); rectangular boards up to 5×6. On 6×6 under positional superko, the first player wins by at least 4 points (2026 preprint); the exact margin is open |
+| Next target | the exact value of 6×6 under positional superko: a proof that White wins at komi 4.5, or a higher bound for Black |
+| Barrier | compute, algorithmic: No square board above 5×5 has a known exact value. Superko cycles make the search history dependent (the graph-history interaction problem), and the state space grows far past the 5×5 solve. |
+| Latest result | [Kharma & Schintke 2026](https://arxiv.org/abs/2610.29414) (2026-12-17) |
+| Last checked | 2026-12-24 |
 | Record | [data/open/go-6x6.yaml](../data/open/go-6x6.yaml) |
 
 Searches for newer work:
 
 - 2026-10-17: looked for a 2025 or 2026 solution of 6×6 Go; found none.
+- 2026-12-24: looked for an exact value for 6×6 Go, in the Kharma and Schintke preprint and a wider search for new results; found none; the preprint proves a lower bound and says the exact value still needs a White proof at komi 4.5.
 
 ## Engines
 

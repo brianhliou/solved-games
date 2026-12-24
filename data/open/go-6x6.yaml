@@ -3,28 +3,34 @@ name: Go (6×6)
 genre: go
 status: solved-smaller-board
 related_game: go-5x5
-solved_up_to: "5×5 (weak): first player wins the whole board under Japanese rules (2002) and under positional superko (2024); rectangular boards up to 5×6"
-next_target: "6×6 under positional superko"
+solved_up_to: "5×5 (weak): first player wins the whole board under Japanese rules (2002) and under positional superko (2024); rectangular boards up to 5×6. On 6×6 under positional superko, the first player wins by at least 4 points (2026 preprint); the exact margin is open"
+next_target: "the exact value of 6×6 under positional superko: a proof that White wins at komi 4.5, or a higher bound for Black"
 barrier:
   - compute
   - algorithmic
 barrier_detail: >
-  Square boards above 5×5 are unsolved. Superko cycles make the search history
+  No square board above 5×5 has a known exact value. Superko cycles make the search history
   dependent (the graph-history interaction problem), and the state space grows
   far past the 5×5 solve.
-cite: "Randall et al. 2024"
-evidence: refereed
+cite: "Kharma & Schintke 2026"
+evidence: preprint
 sources:
+  - title: "Sami Kharma & Florian Schintke, Solving Go under Positional Superko: Sound Proof Transfer and New Board Values, arXiv 2610.29414 (version 2): Black wins 6×6 by at least 4 points"
+    url: "https://arxiv.org/abs/2610.29414"
+    date: "2026-12-17"
+    primary: true
   - title: "Owen Randall, Martin Müller, Ting-Han Wei & Ryan Hayward, Expected Work Search, IJCAI 2024: empty 5×5 Go solved under positional superko"
     url: "https://www.ijcai.org/proceedings/2024/774"
     date: "2024"
-    primary: true
   - title: "Martin Müller, research page (undated): states 6×6 Go as a goal"
     url: "https://webdocs.cs.ualberta.ca/~mmueller/research.html"
 absence_search:
   - date: "2026-10-17"
     looked_for: "a 2025 or 2026 solution of 6×6 Go"
     found: "none"
+  - date: "2026-12-24"
+    looked_for: "an exact value for 6×6 Go, in the Kharma and Schintke preprint and a wider search for new results"
+    found: "none; the preprint proves a lower bound and says the exact value still needs a White proof at komi 4.5"
 history:
   - date: "2002"
     size_or_opening: "5×5, Japanese rules, no komi"
@@ -38,8 +44,20 @@ history:
     strength: weak
     credit: "Owen Randall, Martin Müller, Ting-Han Wei & Ryan Hayward"
     url: "https://www.ijcai.org/proceedings/2024/774"
-last_checked: "2026-10-17"
+  - date: "2026-12-17"
+    size_or_opening: "6×6, positional superko, opening at C3"
+    result: "first player wins by at least 4 points; the exact margin is not known"
+    strength: weak
+    credit: "Sami Kharma & Florian Schintke"
+    url: "https://arxiv.org/abs/2610.29414"
+last_checked: "2026-12-24"
 notes: >
+  The 6×6 bound is a computer proof split into 12,361 parts, run for 29,200
+  machine-hours over 38 days with the open solver Sanko. The authors publish
+  the logs and say the proofs are not externally checkable certificates. The
+  same paper gives the first positional-superko values for 27 other boards, 15
+  of them unsolved under any rules. The choice of rule matters: 4×7 is a
+  28-point win under basic ko and a 12-point win under positional superko.
   The 2002 row comes from this repo's go-5x5 record. That record also names van
   der Werf & Winands, "Solving Go for Rectangular Boards" (ICGA Journal 32(2),
   2009, boards up to 5×6) without a link; it joins the history once a link to

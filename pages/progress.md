@@ -6,7 +6,9 @@ New results, corrections and re-checks, newest first, with credit.
 
 ## 2026
 
+- **2026-12-17** · [Go (6×6)](../games/go-5x5.md#open-go-6x6): The first player wins 6×6 Go under positional superko by at least 4 points; the exact margin is open. First positional-superko values for 27 other boards · Sami Kharma and Florian Schintke · [source](https://arxiv.org/abs/2610.29414) · _partial, preprint_
 - **2026-12-15** · [Cercar la liebre](../games/cercar-la-liebre.md): Cercar la liebre (Alfonso X, 1283) strongly solved in all 18 rule variants: a win for the hunters with 12 hunters, checked by an independent second program · Victor Hasim Elexpe Ahamri · [source](https://doi.org/10.5281/zenodo.25241831) · _solved, self-archived_
+- **2026-10-30** · [Royal Game of Ur](../games/royal-game-of-ur.md): Royal Game of Ur strongly solved under the Finkel, Blitz and Masters rules: with perfect play the first player wins 51.54%, 50.41% and 50.48% of games · Jeroen Olieslagers and Padraig X. Lamont · [source](https://doi.org/10.1177/13896911261501817) · _solved_
 - **2026-07-14** · [Tic Tac Chec (4×4, original 1998 rules)](../games/tic-tac-chec.md): Tic Tac Chec strongly solved under the original 1998 rules: a draw from the empty board over 2,476,597,610 indexed positions; the outbound-only pawn reading is also a draw · Brian Liou · [source](https://github.com/brianhliou/tic-tac-chec/releases/tag/tablebase-v1) · _solved, self-archived_
 - **2026-06-19** · [Y (side 6)](../games/y.md): Y strongly solved for sides 1-6; the first player wins at every size and no position is a draw · Brian Liou · [source](https://github.com/brianhliou/game-solver) · _solved, self-archived_
 - **2026-06-18** · [Six men's morris](../games/six-mens-morris.md): Six men's morris strongly solved: a draw over 42,372,745 reachable positions (no flying) · Brian Liou · [source](https://github.com/brianhliou/game-solver) · _solved, self-archived_
@@ -19,11 +21,17 @@ New results, corrections and re-checks, newest first, with credit.
 ## 2025
 
 - **2025-11-10** · [Kōnane (8×7 and 8×8)](../games/konane.md): Kōnane weakly solved on all boards up to 7×7 and strongly up to 6×6; 8×7 and 8×8 stopped at a 21-day limit · Benedikt Siefke · [source](https://doc.neuro.tu-berlin.de/bachelor/2026-02-23-BA-BenediktSiefke.pdf) · _partial, thesis_
+- **2025-11** · [Pylos](../games/pylos.md): Pylos strongly solved under three rule sets; the second player wins under each · Yuki Sanno, Atsuya Yamamoto and Kunihito Hoki · [source](https://doi.org/10.1177/13896911261418683) · _solved, unverified_
 - **2025-09-06** · [Tak (4×4)](../games/tak-4x4.md): 3×3 Tak is a first-player forced win from every starting position, completing Joshua Achiam's 2016 solution of the corner opening · Joseph Marrow · [source](https://arxiv.org/abs/2509.05844) · _solved, preprint_
 
 ## 2024
 
+- **2024-10** · [Misère Connect Four](../games/misere-connect-four.md): Misère Connect Four solved: the second player wins on the standard board with a strategy simple enough to memorise · Robert J. Steele and Daniel B. Larremore · [source](https://arxiv.org/abs/2410.05551) · _solved_
 - **2024** · [Go (6×6)](../games/go-5x5.md#open-go-6x6): 5×5 Go solved under positional superko: the first player wins the whole board · Owen Randall, Martin Müller, Ting-Han Wei & Ryan Hayward · [source](https://www.ijcai.org/proceedings/2024/774) · _solved_
+
+## 2023
+
+- **2023-05-14** · [Mijnlieff](../games/mijnlieff.md): Mijnlieff solved: the second player wins. Francesco Righini published the same result in the ICGA Journal in 2025 · Kate Morley · [source](https://iamkate.com/data/mijnlieff/) · _solved_
 
 ## 2021
 

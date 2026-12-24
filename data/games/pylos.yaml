@@ -1,0 +1,57 @@
+id: pylos
+name: Pylos
+family: abstract
+genre: capture
+board: 4×4 base for a four-level pyramid of 30 balls, 15 balls a side
+rules:
+  summary: "Players take turns placing a ball from their reserve on the 4×4 base or on top of any 2×2 square of balls. Raising a ball already on the board saves one from the reserve. The player who places the last ball, at the top, wins; a player who runs out of balls loses."
+  choices:
+    - "Standard rules: completing a 2×2 square of your own colour lets you take back one or two of your balls."
+    - "Children's rules: no balls are taken back for a square."
+    - "Rules for mature players: a third set solved in the paper; its abstract does not spell out the difference."
+  url: "https://en.wikipedia.org/wiki/Pylos_(board_game)"
+variants:
+  - rules: "Standard rules"
+    result: second-player-win
+    strength: strong
+    credit: "Yuki Sanno, Atsuya Yamamoto and Kunihito Hoki"
+    url: "https://doi.org/10.1177/13896911261418683"
+  - rules: "Children's rules"
+    result: second-player-win
+    strength: strong
+    credit: "Yuki Sanno, Atsuya Yamamoto and Kunihito Hoki"
+    url: "https://doi.org/10.1177/13896911261418683"
+  - rules: "Rules for mature players"
+    result: second-player-win
+    strength: strong
+    credit: "Yuki Sanno, Atsuya Yamamoto and Kunihito Hoki"
+    url: "https://doi.org/10.1177/13896911261418683"
+result: second-player-win
+result_detail: "The second player wins under all three published rule sets."
+strength: strong
+method:
+  - retrograde-analysis
+distance_to_result: "The first player loses within 36 moves under the children's rules, 40 under the standard rules and 46 under the rules for mature players."
+complexity:
+  state_space: 12000000000   # "over 12 billion" pseudo-reachable positions in total; an upper count that includes some unreachable positions
+  game_tree: null
+year: 2025
+solved_by: "Yuki Sanno, Atsuya Yamamoto and Kunihito Hoki"
+cite: "Sanno et al. 2025"
+verified: false
+evidence: refereed
+sources:
+  - title: "Yuki Sanno, Atsuya Yamamoto & Kunihito Hoki, A Strongly Solving PYLOS Under Three Rule Sets, ICGA Journal, 2025"
+    url: "https://doi.org/10.1177/13896911261418683"
+notes: |
+  Pylos was designed by David G. Royffe and is published by Gigamic.
+
+  The authors number the possible positions with a zero-suppressed binary
+  decision diagram, a compact way to store a very large set, and work
+  backwards from the finished games. They report that Pylos has a higher share
+  of zugzwang positions, where having to move is a disadvantage, than games
+  solved before it.
+
+  The result, the move counts and the position count come from the paper's
+  abstract. The full text is paywalled and was not read, so the entry is
+  unverified.

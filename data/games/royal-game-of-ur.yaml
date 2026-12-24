@@ -1,0 +1,86 @@
+id: royal-game-of-ur
+name: Royal Game of Ur
+also_known_as:
+  - "Game of Twenty Squares"
+family: race
+genre: chance
+board: 20 squares, seven pieces a side, four tetrahedral dice (Finkel rules)
+rules:
+  summary: "Each player races seven pieces along a path that is partly shared. The dice say how far one piece moves. Landing on an opponent's piece sends it back to the start, and landing on a rosette gives another roll. The first player to bear off all seven pieces wins."
+  choices:
+    - "Finkel rules: a piece on a rosette cannot be captured, and an exact roll is needed to bear off."
+    - "The Blitz and Masters rule sets differ from Finkel; each was solved separately."
+  url: "https://royalur.net/rules"
+variants:
+  - rules: "Finkel"
+    result: first-player-win
+    strength: strong
+    credit: "Padraig X. Lamont and Jeroen Olieslagers"
+    url: "https://doi.org/10.1177/13896911261501817"
+  - rules: "Blitz"
+    result: first-player-win
+    strength: strong
+    credit: "Padraig X. Lamont and Jeroen Olieslagers"
+    url: "https://doi.org/10.1177/13896911261501817"
+  - rules: "Masters"
+    result: first-player-win
+    strength: strong
+    credit: "Padraig X. Lamont and Jeroen Olieslagers"
+    url: "https://doi.org/10.1177/13896911261501817"
+result: first-player-win
+result_detail: "The first player wins 51.54% of games under the Finkel rules when both sides play perfectly, 50.41% under Blitz and 50.48% under Masters. The game uses dice, so this is an edge in the odds and not a forced win."
+strength: strong
+method:
+  - value-iteration
+complexity:
+  state_space: 275827872   # Finkel rules: 137,913,936 states stored with one side to move, doubled by symmetry; the authors give "276 million"
+  game_tree: null
+year: 2025
+solved_by: "Padraig X. Lamont and Jeroen Olieslagers"
+cite: "Olieslagers & Lamont 2026"
+verified: true
+evidence: refereed
+history:
+  - date: "2025-03-10"
+    size_or_opening: "Finkel, Blitz and Masters rules"
+    result: "optimal move and winning chance computed for every position"
+    strength: strong
+    credit: "Padraig X. Lamont and Jeroen Olieslagers"
+    url: "https://royalur.net/solved"
+  - date: "2026-10-30"
+    size_or_opening: "Finkel, Blitz and Masters rules"
+    result: "refereed paper: the first player wins 51.54%, 50.41% and 50.48%"
+    strength: strong
+    credit: "Jeroen Olieslagers and Padraig X. Lamont"
+    url: "https://doi.org/10.1177/13896911261501817"
+sources:
+  - title: "Jeroen Olieslagers & Padraig X. Lamont, Strongly Solving the Royal Game of Ur, ICGA Journal, 2026"
+    url: "https://doi.org/10.1177/13896911261501817"
+  - title: "Padraig Lamont, How we solved the Royal Game of Ur, RoyalUr.net, 10 March 2025: method and state counts"
+    url: "https://royalur.net/solved"
+resources:
+  tablebase:
+    - title: "RoyalUr models on Hugging Face: the solved win chances for each rule set"
+      url: "https://huggingface.co/sothatsit/RoyalUrModels"
+  code:
+    - title: "royalur-java: trains and reads the solved models"
+      url: "https://github.com/RosetteGames/royalur-java"
+    - title: "game_of_ur: Jeroen Olieslagers' solver in Julia"
+      url: "https://github.com/JeroenOlieslagers/game_of_ur"
+notes: |
+  The original rules are not known. The Finkel rules are a modern
+  reconstruction by Irving Finkel of the British Museum, for the boards that
+  Leonard Woolley excavated at Ur in the 1920s.
+
+  Because of the dice, no player can force a win. "Strongly solved" here means
+  that the best move and the exact chance of winning are known for every
+  position. The first-player result records which side has the better odds at
+  the start.
+
+  Pieces can be sent back, so positions can repeat, and the authors solve the
+  game by value iteration. Scored pieces never return, which splits the game
+  into smaller parts that are solved in order.
+
+  The percentages come from the paper's abstract; the full text is paywalled
+  and was not read. The method and state counts come from the authors' own
+  write-up.

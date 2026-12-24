@@ -1,0 +1,53 @@
+id: mijnlieff
+name: Mijnlieff
+family: abstract
+genre: alignment
+board: 4×4, eight tiles a side (two each of Puller, Pusher, Straight and Diagonal)
+rules:
+  summary: "Players take turns placing a tile, starting on an edge square. Each tile limits where the opponent may play next: beside it (Puller), away from it (Pusher), in its row or column (Straight), or on its diagonals (Diagonal). A player who cannot place a tile passes, and the opponent may then play anywhere. The game ends when a player has no tiles left at the start of their turn. The most lines of three wins; a line of four counts as two."
+  url: "https://iamkate.com/data/mijnlieff/"
+result: second-player-win
+strength: weak
+method:
+  - alpha-beta-search
+year: 2023
+solved_by: "Kate Morley; independently published by Francesco Righini (2025)"
+cite: "Morley 2023; Righini 2025"
+verified: true
+evidence: refereed
+history:
+  - date: "2023-05-14"
+    size_or_opening: "4×4, standard board"
+    result: "second player wins; open solver published"
+    strength: weak
+    credit: "Kate Morley"
+    url: "https://github.com/KateMorley/mijnlieff-solver"
+  - date: "2025-06-19"
+    size_or_opening: "4×4, standard board"
+    result: "second player wins; a variant proposed in the paper is a draw"
+    strength: weak
+    credit: "Francesco Righini"
+    url: "https://doi.org/10.1177/13896911251350090"
+sources:
+  - title: "Kate Morley, Mijnlieff solution: a win for the second player (solver published 14 May 2023)"
+    url: "https://iamkate.com/data/mijnlieff/"
+  - title: "Francesco Righini, Mijnlieff Solved, ICGA Journal, 2025"
+    url: "https://doi.org/10.1177/13896911251350090"
+resources:
+  code:
+    - title: "mijnlieff-solver: solves the game in about a minute (Rust, CC0)"
+      url: "https://github.com/KateMorley/mijnlieff-solver"
+notes: |
+  Mijnlieff was designed by Andy Hopwood.
+
+  Two authors have published the same result. Kate Morley's open solver
+  dates from May 2023 and searches 1,132,845,697 games. Francesco Righini's
+  2025 paper uses a modified alpha-beta search and also proposes a variant
+  that is a draw with perfect play.
+
+  Morley describes the second player's replies. Seven of the eight possible
+  first moves let the second player take a central square, and a Pusher there
+  wins. The eighth is a Straight in a corner, which is answered with a Straight
+  in another corner.
+
+  Only the abstract of the 2025 paper was read; the full text is paywalled.
