@@ -1,0 +1,70 @@
+id: cercar-la-liebre
+name: Cercar la liebre
+also_known_as:
+  - "Catch the hare"
+  - "Corner the hare"
+  - "Juego de la liebre"
+family: other
+genre: hunt
+board: >
+  5x5 alquerque board (25 points). One hare, which cannot be captured, starts on
+  the centre point c3; 12 hunters (the source also allows 11 or 10) start on
+  ranks 1-2 with the extra hunters on rank 3. The hare moves first.
+result: second-player-win
+result_detail: "The hunters win with perfect play. With 12 hunters this holds in all 18 rule variants the source leaves open, for every placement of the extra hunters and whichever side moves first (the source has the hare move first). With 11 or 10 hunters the hunters still win in every variant that lets hunters step backwards; without backward moves some starts are draws. The hare wins from the initial position in no variant."
+strength: strong
+method:
+  - retrograde-analysis
+complexity:
+  state_space: 360000000   # approximate, per rule variant (layered on the number of hunters); not a reachable-only count
+  game_tree: null
+year: 2026
+solved_by: "Victor Hasim Elexpe Ahamri"
+cite: "Elexpe Ahamri 2026"
+verified: true
+evidence: self-archived   # Zenodo preprint; submitted to Board Game Studies Journal, not yet refereed
+history:
+  - date: "2026-12-15"
+    size_or_opening: "12 hunters, all 18 rule variants, hare wins at 9 hunters left"
+    result: "hunters win in every variant and every placement of the extra hunters"
+    strength: strong
+    credit: "Victor Hasim Elexpe Ahamri"
+    url: "https://doi.org/10.5281/zenodo.25241831"
+  - date: "2026-12-15"
+    size_or_opening: "11 and 10 hunters"
+    result: "hunters win whenever hunters may step backwards; without backward moves some starts are draws"
+    strength: strong
+    credit: "Victor Hasim Elexpe Ahamri"
+    url: "https://doi.org/10.5281/zenodo.25241831"
+sources:
+  - title: "V. H. Elexpe Ahamri — Cercar la liebre, the hunt game of Alfonso X's Libro de los juegos (1283), is a win for the hunters (Zenodo preprint, 2026). Strong solution of every rule variant by retrograde analysis, checked position by position by an independent second program (about 7.3 billion position values) and by mutation tests."
+    url: "https://doi.org/10.5281/zenodo.25241831"
+  - title: "Alfonso X, Libro de los juegos (1283), Escorial MS T.I.6, fol. 91v — critical transcription and translation in S. Musser Golladay, Los libros de acedrex dados e tablas (PhD dissertation, University of Arizona, 2007), pp. 1372 and 625"
+    url: "http://fortuna.ludicum.org/HJT2k9/AlfonsoX.pdf"
+  - title: "Ludii Portal — Cercar La Liebre (rule sets 'Alfonso X', 'Murray' and 'Less Diagonal'; no solution)"
+    url: "https://ludii.games/details.php?keyword=Cercar%20La%20Liebre"
+resources:
+  code:
+    - title: "cercar-la-liebre-solved — solver (liebre.c), independent verifier (verificador.c), comparison and mutation scripts, and all result tables"
+      url: "https://github.com/victorelexpe/cercar-la-liebre-solved"
+notes: |
+  Cercar la liebre ("corner the hare") is described on fol. 91v of Alfonso X's
+  Libro de los juegos (1283); Murray called it the earliest example of a hunt
+  game. One player has a single hare that cannot be captured; the other has 12,
+  11 or 10 hunters that must enclose it so it cannot move. The hare captures by
+  jumping over an adjacent hunter in a straight line and may take as many as it
+  can. Per the source, the hare wins once the hunters are reduced to nine.
+
+  The manuscript leaves several rules open: which diagonals the board has (all,
+  only the two long ones, none), whether hunters may step backwards, whether
+  multiple jumps are allowed (no, optional, compulsory once started), and where
+  the extra hunters stand. All combinations were solved: 18 variants, each about
+  360 million positions. The Ludii rule sets 'Alfonso X', 'Murray' and 'Less
+  Diagonal' are among them.
+
+  With nine hunters (letting play continue), the hunters win only 1.0% of
+  positions (674,492 of 65,375,200), all with the hare already nearly enclosed,
+  which bears out the source's claim that nine can never trap it.
+
+  The result is self-archived: a Zenodo preprint with public code, submitted to
+  the Board Game Studies Journal and not yet refereed.

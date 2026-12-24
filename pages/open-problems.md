@@ -4,7 +4,7 @@
 
 A game or board size earns an entry here when a published partial result exists and the next step is named. A game that is merely unsolved stays out. Each problem links its page, which carries the full history and sources.
 
-17 open, 43 solved.
+17 open, 44 solved.
 
 | Problem | Status | Solved so far | Next target | Barrier | Latest result | Last checked |
 |---|---|---|---|---|---|---|

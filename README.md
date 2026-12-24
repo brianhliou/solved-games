@@ -20,7 +20,7 @@ Three strengths, from weakest to strongest ([Wikipedia](https://en.wikipedia.org
 
 <!-- BEGIN GENERATED:index — source of truth is data/games, data/open and data/engines; regenerate with `npm run build`. Do not hand-edit this table. -->
 
-43 solved, 17 open, 55 engines (47 for games in this list).
+44 solved, 17 open, 55 engines (47 for games in this list).
 
 | Family | Solved | Open | Engines | Games |
 |---|---|---|---|---|
@@ -31,7 +31,7 @@ Three strengths, from weakest to strongest ([Wikipedia](https://en.wikipedia.org
 | [Race games](families/race.md) | 1 | 0 | 0 | [Chinese checkers (3 players, 37-cell star, 3 marbles each)](games/chinese-checkers-3p.md)\* |
 | [Capture & board control](families/capture.md) | 7 | [3](families/capture.md#open-problems) | [12](families/capture.md#engines) | [Othello (6×6)](games/othello-6x6.md)\*, [Pangki](games/pangki.md)\*, [Checkers (English draughts)](games/checkers.md), [Fanorona](games/fanorona.md), [Breakthrough (6×5)](games/breakthrough-6x5.md), [Ostle](games/ostle.md), [Othello](games/othello.md) |
 | [Chess & chess variants](families/chess.md) | 2 | [2](families/chess.md#open-problems) | [6](families/chess.md#engines) | [Gardner minichess](games/gardner-minichess.md), [Losing chess](games/losing-chess.md) |
-| [Hunt & unequal forces](families/hunt.md) | 1 | 0 | [1](families/hunt.md#engines) | [Tigers and Goats](games/tigers-and-goats.md) |
+| [Hunt & unequal forces](families/hunt.md) | 2 | 0 | [1](families/hunt.md#engines) | [Tigers and Goats](games/tigers-and-goats.md), [Cercar la liebre](games/cercar-la-liebre.md)\* |
 | [Combinatorial game theory](families/cgt.md) | 7 | [3](families/cgt.md#open-problems) | [6](families/cgt.md#engines) | [Nim](games/nim.md), [Wythoff's game](games/wythoff-nim.md), [Pentominoes (two-player)](games/pentominoes.md), [Sim](games/sim.md), [Amazons (small boards)](games/amazons-small.md), [Dots and Boxes](games/dots-and-boxes.md)\*, [Domineering](games/domineering.md) |
 | [Shogi variants](families/shogi.md) | 1 | [2](families/shogi.md#open-problems) | [2](families/shogi.md#engines) | [Dōbutsu shōgi](games/dobutsu-shogi.md) |
 | [Go](families/go.md) | 1 | [1](families/go.md#open-problems) | [2](families/go.md#engines) | [Go (5×5)](games/go-5x5.md) |
@@ -49,6 +49,7 @@ New results, corrections and re-checks, newest first, with credit. The full log 
 
 <!-- BEGIN GENERATED:recent-progress — source of truth is data/progress.yaml; regenerate with `npm run build`. Do not hand-edit this list. -->
 
+- **2026-12-15** · [Cercar la liebre](games/cercar-la-liebre.md): Cercar la liebre (Alfonso X, 1283) strongly solved in all 18 rule variants: a win for the hunters with 12 hunters, checked by an independent second program · Victor Hasim Elexpe Ahamri · [source](https://doi.org/10.5281/zenodo.25241831) · _solved, self-archived_
 - **2026-07-14** · [Tic Tac Chec (4×4, original 1998 rules)](games/tic-tac-chec.md): Tic Tac Chec strongly solved under the original 1998 rules: a draw from the empty board over 2,476,597,610 indexed positions; the outbound-only pawn reading is also a draw · Brian Liou · [source](https://github.com/brianhliou/tic-tac-chec/releases/tag/tablebase-v1) · _solved, self-archived_
 - **2026-06-19** · [Y (side 6)](games/y.md): Y strongly solved for sides 1-6; the first player wins at every size and no position is a draw · Brian Liou · [source](https://github.com/brianhliou/game-solver) · _solved, self-archived_
 - **2026-06-18** · [Six men's morris](games/six-mens-morris.md): Six men's morris strongly solved: a draw over 42,372,745 reachable positions (no flying) · Brian Liou · [source](https://github.com/brianhliou/game-solver) · _solved, self-archived_
@@ -58,9 +59,8 @@ New results, corrections and re-checks, newest first, with credit. The full log 
 - **2026-03** · [Breakthrough (8×8)](games/breakthrough-6x5.md#open-breakthrough-8x8): Breakthrough weakly solved on the 6×6 board: the first player wins from the starting position; 8×8 is open · Yngvi Björnsson, Kristinn Vikar Jónsson, Dagur Benjamínson, Steinþór Bjarni Steinarsson, Edouard Saussoy and Mark H. M. Winands · [source](https://journals.sagepub.com/doi/abs/10.1177/13896911261430592) · _partial_
 - **2026-02-07** · [Chess (8×8)](games/chess-8x8.md): The first 8-piece endgame tables, for endings with at least one pair of opposing pawns on the same file, published and probeable on Lichess · Marc Bourzutschky and Niklas Fiekas, with Lichess · [source](https://github.com/lichess-org/op1) · _partial_
 - **2025-11-10** · [Kōnane (8×7 and 8×8)](games/konane.md): Kōnane weakly solved on all boards up to 7×7 and strongly up to 6×6; 8×7 and 8×8 stopped at a 21-day limit · Benedikt Siefke · [source](https://doc.neuro.tu-berlin.de/bachelor/2026-02-23-BA-BenediktSiefke.pdf) · _partial, thesis_
-- **2025-09-06** · [Tak (4×4)](games/tak-4x4.md): 3×3 Tak is a first-player forced win from every starting position, completing Joshua Achiam's 2016 solution of the corner opening · Joseph Marrow · [source](https://arxiv.org/abs/2509.05844) · _solved, preprint_
 
-[All 13 entries](pages/progress.md)
+[All 14 entries](pages/progress.md)
 <!-- END GENERATED:recent-progress -->
 
 ## Guides
