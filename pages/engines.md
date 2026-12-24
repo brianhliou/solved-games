@@ -34,7 +34,7 @@ Evidence, strongest first: perfect play, competition result, rating, match resul
 |---|---|---|---|---|
 | <a id="engine-mia"></a>[MIA and MC-LOA](../engines/mia.md) | engine | [Lines of Action (8×8)](../games/lines-of-action-6x6.md#open-lines-of-action-8x8) | [competition result](https://dke.maastrichtuniversity.nl/m.winands/loa/download.html) | Proprietary |
 | <a id="engine-mohex"></a>[MoHex 2.0 and Wolve (Benzene)](../engines/mohex.md) | engine | [Hex (7×7)](../games/hex-7x7.md), [Hex (9×9, all openings)](../games/hex-9x9.md), [Hex (10×10, remaining openings)](../games/hex-9x9.md#open-hex-10x10) | [competition result](https://webdocs.cs.ualberta.ca/~hayward/hex/) | LGPL-3.0 |
-| <a id="engine-tiltak"></a>[Tiltak](../engines/tiltak.md) | engine | [Tak (4×4)](../games/tak-4x4.md) | [match result](https://github.com/MortenLohne/tiltak) | GPL-3.0-or-later |
+| <a id="engine-tiltak"></a>[Tiltak](../engines/tiltak.md) | engine | [Tak (4×4)](../games/tak-3x3.md#open-tak-4x4) | [match result](https://github.com/MortenLohne/tiltak) | GPL-3.0-or-later |
 | <a id="engine-katahex"></a>[KataHex](../engines/katahex.md) | engine | [Hex (7×7)](../games/hex-7x7.md), [Hex (9×9, all openings)](../games/hex-9x9.md), [Hex (10×10, remaining openings)](../games/hex-9x9.md#open-hex-10x10) | [third-party assessment](https://www.hexwiki.net/index.php/KataHex) | MIT |
 
 ## Mancala

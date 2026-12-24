@@ -7,6 +7,13 @@
 # record), what, credit, url, labels (optional: solved, partial, correction,
 # unverified, self-archived, preprint, thesis).
 
+- date: "2026-12-20"
+  id: chinese-checkers-2p
+  what: "Two-player Chinese checkers on the 6×6 board (6 pieces each) solved a second time: a first-player win, matching Nathan Sturtevant's 2019 result"
+  credit: "David Y. Liu"
+  url: "https://arxiv.org/abs/2612.35534"
+  labels: [solved, preprint]
+
 - date: "2026-12-17"
   id: go-6x6
   what: "The first player wins 6×6 Go under positional superko by at least 4 points; the exact margin is open. First positional-superko values for 27 other boards"
@@ -63,12 +70,26 @@
   url: "https://github.com/brianhliou/chinese-checkers-3p/releases/tag/tablebase-v1"
   labels: [solved, self-archived]
 
+- date: "2026-06-10"
+  id: quoridor-5x5
+  what: "Quoridor weakly solved on a board 6 wide and 5 high for 0 to 10 walls each: the second player wins with up to 3 walls, the first player from 4"
+  credit: "Not-Ethan"
+  url: "https://github.com/Not-Ethan/barricades/blob/master/docs/superpowers/6x5-solved-results.md"
+  labels: [solved, self-archived]
+
 - date: "2026-06-08"
   id: shogi4
   what: "Shogi4 reduced game with two kings and one of each other piece solved over 2,100,849,024 positions; the full game is open"
   credit: "Brian Liou"
   url: "https://brianhliou.com/posts/shogi4/"
   labels: [partial, self-archived]
+
+- date: "2026-05-25"
+  id: quoridor-5x5
+  what: "Quoridor weakly solved on 5×5 and most boards of up to 28 squares, 0 to 10 walls each: on 5×5 the second player wins with up to 4 walls, the first player from 5"
+  credit: "Grant Slatton"
+  url: "https://grantslatton.com/solving-quoridor"
+  labels: [solved, self-archived]
 
 - date: "2026-03"
   id: breakthrough-8x8
@@ -99,10 +120,17 @@
   labels: [partial, thesis]
 
 - date: "2025-09-06"
-  id: tak-4x4
+  id: tak-3x3
   what: "3×3 Tak is a first-player forced win from every starting position, completing Joshua Achiam's 2016 solution of the corner opening"
   credit: "Joseph Marrow"
   url: "https://arxiv.org/abs/2509.05844"
+  labels: [solved, preprint]
+
+- date: "2025-07-01"
+  id: connect-four
+  what: "Complete win, draw and loss table for every Connect Four position, built in 47 hours on one processor core (89.6 GB)"
+  credit: "Markus Böck"
+  url: "https://arxiv.org/abs/2507.05267"
   labels: [solved, preprint]
 
 - date: "2024-10"

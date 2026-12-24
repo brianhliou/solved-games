@@ -5,7 +5,7 @@
 [All engines](../pages/engines.md) · [data](../data/engines/tiltak.yaml)
 
 - **Kind:** engine (searches)
-- **Games in this list:** [Tak (4×4)](../games/tak-4x4.md)
+- **Games in this list:** [Tak (4×4)](../games/tak-3x3.md#open-tak-4x4)
 - **Other games:** Tak (5×5), Tak (6×6)
 - **Author:** Morten Lohne
 - **License:** GPL-3.0-or-later

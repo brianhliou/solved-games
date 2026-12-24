@@ -33,6 +33,7 @@ First player (White / X) wins with perfect play, but only by opening in the cent
 - [John Tromp, Connect-4 dataset (UCI Machine Learning Repository, 1995 release)](https://archive.ics.uci.edu/dataset/26/connect+4)
 - [Edelkamp & Kissmann, Symbolic Classification of General Two-Player Games (2008), §2 and §6](https://fai.cs.uni-saarland.de/kissmann/publications/ki08-ggpsolver.pdf)
 - [Van den Herik, Uiterwijk & van Rijswijck, Games Solved: Now and in the Future (2002), Table 6](https://web.mit.edu/6.034/wwwbob/GamesSolved.pdf)
+- [Markus Böck, Strongly Solving 7×6 Connect-Four on Consumer Grade Hardware (preprint, 2025)](https://arxiv.org/abs/2507.05267)
 - [Connect Four — Wikipedia](https://en.wikipedia.org/wiki/Connect_Four)
 - [Connect Four — Chessprogramming wiki](https://www.chessprogramming.org/Connect_Four)
 
@@ -40,7 +41,8 @@ First player (White / X) wins with perfect play, but only by opening in the cent
 
 **Code**
 
-- <https://github.com/PascalPons/connect4>
+- [PascalPons/connect4: solver behind the explorer](https://github.com/PascalPons/connect4)
+- [Connect4-Strong-Solver: builds Böck's complete win, draw and loss table](https://github.com/markus7800/Connect4-Strong-Solver)
 
 **Explorers**
 
@@ -79,6 +81,12 @@ database work, citing Tromp (1993), and reports about 40,000 CPU-hours.
 Tromp's account places the computation on CWI workstations. The UCI dataset
 release dates to 1995. Edelkamp and Kissmann (2008) enumerated the reachable
 positions, but did not finish classifying all their values.
+
+Markus Böck completed that in 2025: an 89.6 GB table with the win, draw or
+loss value of every position, built in 47 hours on one processor core with
+128 GB of memory. The table is made of binary decision diagrams, the same
+kind of compressed structure Edelkamp and Kissmann used. An added search finds
+the fastest win or the slowest loss.
 
 The board has 4,531,985,219,092 legal reachable positions with 0-42 pieces.
 Allis's M.Sc. thesis gives a crude upper bound of 3^42 and a tighter bound

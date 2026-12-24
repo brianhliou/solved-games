@@ -38,14 +38,18 @@ _Superseded rows stay in the table._
 | | |
 |---|---|
 | Status | Partially solved (unverified) |
-| Solved so far | 9×9 all openings (weak); 10×10 one opening, f5 |
+| Solved so far | 9×9 all openings (weak); 10×10 two openings, f5 (the centre) and b9 |
 | Next target | The current table of solved 10×10 opening cells from Hayward's group |
 | Barrier | compute: Forward depth-first proof-number search. The one published 10×10 opening (f5) took 63 days; the hardest 9×9 opening took 111 days on a 24-core machine (Pawlewicz and Hayward 2013). Each further cell is on the order of 100+ core-days. |
 | Latest result | [Pawlewicz & Hayward 2013](https://webdocs.cs.ualberta.ca/~hayward/papers/pawlhayw.pdf) (2013) |
-| Last checked | 2026-10-17 |
+| Last checked | 2026-12-24 |
 | Record | [data/open/hex-10x10.yaml](../data/open/hex-10x10.yaml) |
 
-**Unverified:** Which 10×10 cells beyond f5 are solved. A Hayward talk (slides undated, probably BIRS 2022) lists more cells with the goal of all 50, but its PDF could not be read as text on 2026-10-17, so no cell beyond f5 is claimed here.
+**Unverified:** Which 10×10 cells beyond f5 and b9 are solved. A Hayward talk (slides undated, probably BIRS 2022) lists more cells with the goal of all 50, but its PDF could not be read as text on 2026-10-17. b9 rests on Hayward's course page, which dates it to 2013 and names no paper.
+
+Searches for newer work:
+
+- 2026-12-24: looked for a complete 10×10 solution, after a December 2026 forum post said 10×10 without the swap rule is solved; found no paper, program or proof newer than 2013; the post's claim already follows from the f5 result, since one winning opening settles the game without swap.
 
 ## Engines
 

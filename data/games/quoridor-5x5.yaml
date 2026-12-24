@@ -1,0 +1,88 @@
+id: quoridor-5x5
+name: Quoridor (5×5)
+family: race
+genre: race
+board: 5×5, 5 to 10 walls a side
+rules:
+  summary: "Each player has one pawn, starting in the middle of opposite edges, and races to reach the far side. A turn moves the pawn one square or places a wall two squares long. A pawn may jump over the other pawn. A wall may never cut off a pawn's last route to its goal."
+  url: "https://grantslatton.com/solving-quoridor"
+variants:
+  - rules: "5×5, 5 to 10 walls each"
+    result: first-player-win
+    strength: weak
+    credit: "Grant Slatton"
+    url: "https://grantslatton.com/solving-quoridor"
+  - rules: "5×5, 0 to 4 walls each"
+    result: second-player-win
+    strength: weak
+    credit: "Grant Slatton"
+    url: "https://grantslatton.com/solving-quoridor"
+  - rules: "6 wide, 5 high, 0 to 3 walls each"
+    result: second-player-win
+    strength: weak
+    credit: "Not-Ethan"
+    url: "https://github.com/Not-Ethan/barricades/blob/master/docs/superpowers/6x5-solved-results.md"
+  - rules: "6 wide, 5 high, 4 to 10 walls each, and 15"
+    result: first-player-win
+    strength: weak
+    credit: "Not-Ethan"
+    url: "https://github.com/Not-Ethan/barricades/blob/master/docs/superpowers/6x5-solved-results.md"
+  - rules: "8 wide, 3 high, 3 walls each"
+    result: draw
+    strength: weak
+    credit: "Grant Slatton"
+    url: "https://grantslatton.com/solving-quoridor"
+  - rules: "9×9, 10 walls each (the standard game)"
+result: first-player-win
+result_detail: "First player wins with 5 to 10 walls each; second player wins with 0 to 4"
+strength: weak
+method:
+  - proof-number-search
+year: 2026
+solved_by: "Grant Slatton"
+cite: "Slatton 2026"
+verified: true
+evidence: self-archived
+history:
+  - date: "2026-05-25"
+    size_or_opening: "5×5 and most boards of up to 28 squares, 0 to 10 walls each"
+    result: "5×5: second player wins with up to 4 walls, first player from 5"
+    strength: weak
+    credit: "Grant Slatton"
+    url: "https://grantslatton.com/solving-quoridor"
+  - date: "2026-06-10"
+    size_or_opening: "6 wide, 5 high, 0 to 10 walls each"
+    result: "second player wins with up to 3 walls, first player from 4"
+    strength: weak
+    credit: "Not-Ethan"
+    url: "https://github.com/Not-Ethan/barricades/blob/master/docs/superpowers/6x5-solved-results.md"
+sources:
+  - title: "Grant Slatton, Solving Quoridor (2026), with the full table of boards and wall counts"
+    url: "https://grantslatton.com/solving-quoridor"
+  - title: "Not-Ethan, 6×5 Quoridor, Weakly Solved for 0-10 Walls (2026)"
+    url: "https://github.com/Not-Ethan/barricades/blob/master/docs/superpowers/6x5-solved-results.md"
+resources:
+  code:
+    - title: "quoridor-solving: reproduces Slatton's table (MIT)"
+      url: "https://github.com/grantslatton/quoridor-solving"
+    - title: "barricades: the 6×5 solver (no licence stated)"
+      url: "https://github.com/Not-Ethan/barricades"
+notes: |
+  Quoridor was designed by Mirko Marchesi. The standard game, on 9×9 with 10
+  walls each, is unsolved.
+
+  On boards with an odd number of rows, jumping over the other pawn favours the
+  second player and moving first favours the first player. With few walls the
+  second player wins; on most of these boards the first player takes over once
+  there are enough walls. Slatton reports that every solved board with an even
+  number of rows is a first-player win at every wall count.
+
+  Some boards break the pattern. With 4 columns and 7 rows, the second player
+  wins with 0, 1 or 3 walls and the first player with 2, 4, 5 or 6; 7 to 10
+  walls are unsolved. With 7 columns and 3 rows the second player wins at every
+  wall count from 0 to 10.
+
+  Slatton's search is closely related to proof-number search. It looks up the
+  legality of each wall in a table of all 2,532,560 wall layouts of the 5×5
+  board. The 6×5 solver uses alpha-beta search and reports agreeing with the
+  published 5×5 results. Neither result has been refereed.

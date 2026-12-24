@@ -19,6 +19,8 @@ export default defineConfig({
 	// Tao's optimization-constants site); each old family page goes to its heading.
 	redirects: {
 		'/games/': '/',
+		// 4×4 Tak moved onto the 3×3 page when that got its own record (2026-12-24).
+		'/games/connection/tak-4x4/': '/games/connection/tak-3x3/',
 		...Object.fromEntries(
 			['alignment', 'morris', 'connection', 'mancala', 'capture', 'chess', 'hunt', 'cgt', 'shogi', 'go', 'imperfect-info'].map(
 				(g) => [`/genres/${g}/`, `/#${g}`],

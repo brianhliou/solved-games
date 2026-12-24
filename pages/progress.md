@@ -6,6 +6,7 @@ New results, corrections and re-checks, newest first, with credit.
 
 ## 2026
 
+- **2026-12-20** · [Chinese checkers (2 players, 6×6 board, 6 pieces each)](../games/chinese-checkers-2p.md): Two-player Chinese checkers on the 6×6 board (6 pieces each) solved a second time: a first-player win, matching Nathan Sturtevant's 2019 result · David Y. Liu · [source](https://arxiv.org/abs/2612.35534) · _solved, preprint_
 - **2026-12-17** · [Go (6×6)](../games/go-5x5.md#open-go-6x6): The first player wins 6×6 Go under positional superko by at least 4 points; the exact margin is open. First positional-superko values for 27 other boards · Sami Kharma and Florian Schintke · [source](https://arxiv.org/abs/2610.29414) · _partial, preprint_
 - **2026-12-15** · [Cercar la liebre](../games/cercar-la-liebre.md): Cercar la liebre (Alfonso X, 1283) strongly solved in all 18 rule variants: a win for the hunters with 12 hunters, checked by an independent second program · Victor Hasim Elexpe Ahamri · [source](https://doi.org/10.5281/zenodo.25241831) · _solved, self-archived_
 - **2026-10-30** · [Royal Game of Ur](../games/royal-game-of-ur.md): Royal Game of Ur strongly solved under the Finkel, Blitz and Masters rules: with perfect play the first player wins 51.54%, 50.41% and 50.48% of games · Jeroen Olieslagers and Padraig X. Lamont · [source](https://doi.org/10.1177/13896911261501817) · _solved_
@@ -14,7 +15,9 @@ New results, corrections and re-checks, newest first, with credit.
 - **2026-06-18** · [Six men's morris](../games/six-mens-morris.md): Six men's morris strongly solved: a draw over 42,372,745 reachable positions (no flying) · Brian Liou · [source](https://github.com/brianhliou/game-solver) · _solved, self-archived_
 - **2026-06-12** · [Micro Shogi (4×5)](../games/micro-shogi.md): Micro Shogi reduced game with king, pawn and gold a side solved: a draw over 869,287,068 positions; the full game is open · Brian Liou · [source](https://brianhliou.com/posts/micro-shogi/) · _partial, self-archived_
 - **2026-06-11** · [Chinese checkers (3 players, 37-cell star, 3 marbles each)](../games/chinese-checkers-3p.md): Three-player Chinese checkers strongly solved on the 13-cell and 37-cell stars (1 and 3 marbles each): no forced win; any two players can force the third out · Brian Liou · [source](https://github.com/brianhliou/chinese-checkers-3p/releases/tag/tablebase-v1) · _solved, self-archived_
+- **2026-06-10** · [Quoridor (5×5)](../games/quoridor-5x5.md): Quoridor weakly solved on a board 6 wide and 5 high for 0 to 10 walls each: the second player wins with up to 3 walls, the first player from 4 · Not-Ethan · [source](https://github.com/Not-Ethan/barricades/blob/master/docs/superpowers/6x5-solved-results.md) · _solved, self-archived_
 - **2026-06-08** · [Shogi4 (4×4, Oca Studios)](../games/shogi4.md): Shogi4 reduced game with two kings and one of each other piece solved over 2,100,849,024 positions; the full game is open · Brian Liou · [source](https://brianhliou.com/posts/shogi4/) · _partial, self-archived_
+- **2026-05-25** · [Quoridor (5×5)](../games/quoridor-5x5.md): Quoridor weakly solved on 5×5 and most boards of up to 28 squares, 0 to 10 walls each: on 5×5 the second player wins with up to 4 walls, the first player from 5 · Grant Slatton · [source](https://grantslatton.com/solving-quoridor) · _solved, self-archived_
 - **2026-03** · [Breakthrough (8×8)](../games/breakthrough-6x5.md#open-breakthrough-8x8): Breakthrough weakly solved on the 6×6 board: the first player wins from the starting position; 8×8 is open · Yngvi Björnsson, Kristinn Vikar Jónsson, Dagur Benjamínson, Steinþór Bjarni Steinarsson, Edouard Saussoy and Mark H. M. Winands · [source](https://journals.sagepub.com/doi/abs/10.1177/13896911261430592) · _partial_
 - **2026-02-07** · [Chess (8×8)](../games/chess-8x8.md): The first 8-piece endgame tables, for endings with at least one pair of opposing pawns on the same file, published and probeable on Lichess · Marc Bourzutschky and Niklas Fiekas, with Lichess · [source](https://github.com/lichess-org/op1) · _partial_
 
@@ -22,7 +25,8 @@ New results, corrections and re-checks, newest first, with credit.
 
 - **2025-11-10** · [Kōnane (8×7 and 8×8)](../games/konane.md): Kōnane weakly solved on all boards up to 7×7 and strongly up to 6×6; 8×7 and 8×8 stopped at a 21-day limit · Benedikt Siefke · [source](https://doc.neuro.tu-berlin.de/bachelor/2026-02-23-BA-BenediktSiefke.pdf) · _partial, thesis_
 - **2025-11** · [Pylos](../games/pylos.md): Pylos strongly solved under three rule sets; the second player wins under each · Yuki Sanno, Atsuya Yamamoto and Kunihito Hoki · [source](https://doi.org/10.1177/13896911261418683) · _solved, unverified_
-- **2025-09-06** · [Tak (4×4)](../games/tak-4x4.md): 3×3 Tak is a first-player forced win from every starting position, completing Joshua Achiam's 2016 solution of the corner opening · Joseph Marrow · [source](https://arxiv.org/abs/2509.05844) · _solved, preprint_
+- **2025-09-06** · [Tak (3×3)](../games/tak-3x3.md): 3×3 Tak is a first-player forced win from every starting position, completing Joshua Achiam's 2016 solution of the corner opening · Joseph Marrow · [source](https://arxiv.org/abs/2509.05844) · _solved, preprint_
+- **2025-07-01** · [Connect Four](../games/connect-four.md): Complete win, draw and loss table for every Connect Four position, built in 47 hours on one processor core (89.6 GB) · Markus Böck · [source](https://arxiv.org/abs/2507.05267) · _solved, preprint_
 
 ## 2024
 

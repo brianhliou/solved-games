@@ -3,7 +3,7 @@ name: Hex (10×10, remaining openings)
 genre: connection
 status: partially-solved
 related_game: hex-9x9
-solved_up_to: "9×9 all openings (weak); 10×10 one opening, f5"
+solved_up_to: "9×9 all openings (weak); 10×10 two openings, f5 (the centre) and b9"
 next_target: "The current table of solved 10×10 opening cells from Hayward's group"
 barrier:
   - compute
@@ -15,14 +15,17 @@ barrier_detail: >
 cite: "Pawlewicz & Hayward 2013"
 evidence: refereed
 unverified: >
-  Which 10×10 cells beyond f5 are solved. A Hayward talk (slides undated,
+  Which 10×10 cells beyond f5 and b9 are solved. A Hayward talk (slides undated,
   probably BIRS 2022) lists more cells with the goal of all 50, but its PDF could
-  not be read as text on 2026-10-17, so no cell beyond f5 is claimed here.
+  not be read as text on 2026-10-17. b9 rests on Hayward's course page, which
+  dates it to 2013 and names no paper.
 sources:
   - title: "Jakub Pawlewicz & Ryan B. Hayward, \"Scalable Parallel DFPN Search\", Computers and Games 2013 (LNCS 8427, 2014): all 9×9 openings and the first 10×10 opening (f5, 63 days)"
     url: "https://webdocs.cs.ualberta.ca/~hayward/papers/pawlhayw.pdf"
     date: "2013"
     primary: true
+  - title: "Ryan B. Hayward, Hex course page (University of Alberta): two 10×10 openings solved, the centre and b9, both wins"
+    url: "https://sites.ualberta.ca/~hayward/355/jem/hex.html"
   - title: "Ryan B. Hayward, Hex open problems talk (slides, undated; probably BIRS 2022): further 10×10 cells, goal of all 50"
     url: "https://webdocs.cs.ualberta.ca/~hayward/talks/hex.open.birs22.pdf"
 history:
@@ -49,7 +52,16 @@ history:
     result: "Black (first player) wins with f5; 63 days"
     credit: "Jakub Pawlewicz & Ryan B. Hayward"
     url: "https://webdocs.cs.ualberta.ca/~hayward/papers/pawlhayw.pdf"
-last_checked: "2026-10-17"
+  - date: "2013"
+    size_or_opening: "10×10, opening b9"
+    result: "first player wins with b9"
+    credit: "Jakub Pawlewicz, Ryan B. Hayward and colleagues"
+    url: "https://sites.ualberta.ca/~hayward/355/jem/hex.html"
+absence_search:
+  - date: "2026-12-24"
+    looked_for: "a complete 10×10 solution, after a December 2026 forum post said 10×10 without the swap rule is solved"
+    found: "no paper, program or proof newer than 2013; the post's claim already follows from the f5 result, since one winning opening settles the game without swap"
+last_checked: "2026-12-24"
 notes: >
   The 7×7 to 9×9 rows and the f5 row come from this repo's hex-9x9 record. Not
   checked: whether any 10×10 result after 2013 has appeared in a paper.

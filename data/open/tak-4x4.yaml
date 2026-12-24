@@ -2,6 +2,7 @@ id: tak-4x4
 name: Tak (4×4)
 genre: connection
 status: solved-smaller-board
+related_game: tak-3x3
 solved_up_to: "3×3: first player (White) forced win"
 next_target: "4×4"
 barrier:

@@ -1,0 +1,56 @@
+id: tak-3x3
+name: Tak (3×3)
+family: connection
+genre: connection
+board: 3×3, 10 stones a side, no capstones
+rules:
+  summary: "Players try to build a road: a connected line of their own stones joining two opposite sides of the board. A turn places a stone on an empty square, flat or standing, or moves a stack the player controls in a straight line, dropping at least one stone on each square. Flat stones count for a road and can be covered. Standing stones block and do not count. If the board fills or a player runs out of stones, the player with more flat stones on top wins."
+  choices:
+    - "Each player's first turn places one of the opponent's stones flat."
+  url: "https://arxiv.org/abs/2509.05844"
+result: first-player-win
+result_detail: "First player (White) wins from every starting position"
+strength: weak
+method:
+  - alpha-beta-search
+  - knowledge-based
+year: 2025
+solved_by: "Joshua Achiam (2016, Black started in a corner); Joseph E. Marrow (2025, every other start)"
+cite: "Achiam 2016; Marrow 2025"
+verified: true
+evidence: preprint
+history:
+  - date: "2016-05-10"
+    size_or_opening: "3×3, Black started in a corner"
+    result: "first player (White) forced win"
+    strength: weak
+    credit: "Joshua Achiam"
+    url: "https://github.com/jachiam/tak-ai/blob/master/3x3/black-in-corner/black-in-corner-soln.md"
+  - date: "2025-09-06"
+    size_or_opening: "3×3, every other starting position"
+    result: "first player (White) forced win"
+    strength: weak
+    credit: "Joseph E. Marrow"
+    url: "https://arxiv.org/abs/2509.05844"
+sources:
+  - title: "Joseph E. Marrow, The 3×3 Solution to the Game of Tak (preprint, 2025), Theorem 3"
+    url: "https://arxiv.org/abs/2509.05844"
+  - title: "Joshua Achiam, Solution to 3x3 Tak: Opening by Putting Black in a Corner (2016)"
+    url: "https://github.com/jachiam/tak-ai/blob/master/3x3/black-in-corner/black-in-corner-soln.md"
+resources:
+  writeup:
+    - title: "Achiam's solution, with the winning lines"
+      url: "https://github.com/jachiam/tak-ai/blob/master/3x3/black-in-corner/black-in-corner-soln.md"
+notes: |
+  Tak was designed by James Ernest and Patrick Rothfuss.
+
+  Achiam chose the first few moves by expert play and used an alpha-beta search
+  for the rest. The longest line runs 15 plies. Achiam notes that starting
+  Black in a corner wins but is not the fastest win.
+
+  Marrow solves the starting positions that Achiam left out and repeats
+  Achiam's solution in an appendix, so White wins wherever the first two
+  stones go.
+
+  Neither solution has been replayed by an independent program for this page.
+  The 4×4 board is an open problem.

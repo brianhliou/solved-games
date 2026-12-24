@@ -43,6 +43,8 @@ sources:
     url: "https://fai.cs.uni-saarland.de/kissmann/publications/ki08-ggpsolver.pdf"
   - title: "Van den Herik, Uiterwijk & van Rijswijck, Games Solved: Now and in the Future (2002), Table 6"
     url: "https://web.mit.edu/6.034/wwwbob/GamesSolved.pdf"
+  - title: "Markus Böck, Strongly Solving 7×6 Connect-Four on Consumer Grade Hardware (preprint, 2025)"
+    url: "https://arxiv.org/abs/2507.05267"
   - title: "Connect Four — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Connect_Four"
   - title: "Connect Four — Chessprogramming wiki"
@@ -50,7 +52,11 @@ sources:
 resources:
   writeup: "https://tromp.github.io/c4/connect4_thesis.pdf"
   explorer: "https://connect4.gamesolver.org/"
-  code: "https://github.com/PascalPons/connect4"
+  code:
+    - title: "PascalPons/connect4: solver behind the explorer"
+      url: "https://github.com/PascalPons/connect4"
+    - title: "Connect4-Strong-Solver: builds Böck's complete win, draw and loss table"
+      url: "https://github.com/markus7800/Connect4-Strong-Solver"
 notes: |
   Connect Four is played on a board 7 columns wide and 6 rows high. A man
   dropped into a column falls to the lowest empty square, the first player to
@@ -79,6 +85,12 @@ notes: |
   Tromp's account places the computation on CWI workstations. The UCI dataset
   release dates to 1995. Edelkamp and Kissmann (2008) enumerated the reachable
   positions, but did not finish classifying all their values.
+
+  Markus Böck completed that in 2025: an 89.6 GB table with the win, draw or
+  loss value of every position, built in 47 hours on one processor core with
+  128 GB of memory. The table is made of binary decision diagrams, the same
+  kind of compressed structure Edelkamp and Kissmann used. An added search finds
+  the fastest win or the slowest loss.
 
   The board has 4,531,985,219,092 legal reachable positions with 0-42 pieces.
   Allis's M.Sc. thesis gives a crude upper bound of 3^42 and a tighter bound
