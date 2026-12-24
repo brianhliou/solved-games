@@ -28,8 +28,29 @@ import home from '../generated/home.json';
 		<a href="https://github.com/brianhliou/solved-games">open an issue or a pull request</a>.
 	</p>
 
+	<h2 id="recent-progress">Recent progress</h2>
+	<ul class="progress">
+		{
+			home.progress.map((p) => (
+				<li>
+					<span class="muted">{p.date}</span> {p.what}. <span class="muted">{p.credit}</span>{' '}
+					(<a href={p.href}>data sheet</a>, <a href={p.url}>source</a>)
+				</li>
+			))
+		}
+	</ul>
+	<p><a href="/progress/">All progress</a></p>
+
 	<h2>Table of games</h2>
-	<table class="games">
+	<p class="families">
+		{home.families.map((f) => <><span><a href={`#${f.slug}`}>{f.title}</a> <small class="muted">{f.games.length}</small></span>{' '}</>)}
+	</p>
+	<p class="filter">
+		<input id="filter" type="search" placeholder="Filter by game, family, result or solver" aria-label="Filter the tables" autocomplete="off" spellcheck="false" />
+		<span id="filter-count" class="muted" role="status"></span>
+	</p>
+	<noscript><style is:inline>.filter { display: none; }</style></noscript>
+	<table class="games" id="games">
 		<thead>
 			<tr><th>Game</th><th>Result</th><th>Strength</th><th>Solved by</th></tr>
 		</thead>
@@ -41,8 +62,11 @@ import home from '../generated/home.json';
 							<th colspan="4" id={f.slug}>{f.title}</th>
 						</tr>
 						{f.games.map((g) => (
-							<tr>
-								<td><a href={g.href}>{g.name}</a></td>
+							<tr data-search={g.search}>
+								<td>
+									<a href={g.href}>{g.name}</a>
+									{g.explorer && <>{' '}<a class="explorer" href={g.explorer} aria-label={`${g.name} explorer`}>explorer</a></>}
+								</td>
 								<td>{g.result}</td>
 								<td>{g.strength}</td>
 								<td>{g.cite}{g.selfArchived && '*'}</td>
@@ -62,7 +86,7 @@ import home from '../generated/home.json';
 		<tbody>
 			{
 				home.open.map((e) => (
-					<tr>
+					<tr data-search={e.search}>
 						<td><a href={e.href}>{e.name}</a></td>
 						<td>{e.solvedUpTo}</td>
 					</tr>
@@ -72,18 +96,123 @@ import home from '../generated/home.json';
 	</table>
 
 	<p>
-		Also: the <a href="/engines/">engines</a> that play these games, and two family pages with a
-		perfect-play explorer you can play against, <a href="/families/y/">Y</a> and
-		<a href="/families/morris/">morris</a>.
+		Also: the <a href="/engines/">engines</a> that play these games.
 	</p>
 </Page>
 
+<script>
+	import { fold } from '../lib/fold';
+
+	const input = document.querySelector<HTMLInputElement>('#filter')!;
+	const count = document.querySelector('#filter-count')!;
+	const rows = [...document.querySelectorAll<HTMLElement>('tr[data-search]')];
+	const families = [...document.querySelectorAll<HTMLElement>('tr.family')];
+
+	/** Show the rows that hold every word typed, and the family headings that still have one. */
+	function apply() {
+		const words = fold(input.value).split(' ').filter(Boolean);
+		for (const r of rows) r.hidden = !words.every((w) => r.dataset.search!.includes(w));
+		for (const f of families) {
+			let r = f.nextElementSibling as HTMLElement | null;
+			while (r?.hidden && !r.classList.contains('family')) r = r.nextElementSibling as HTMLElement | null;
+			f.hidden = !r || r.classList.contains('family');
+		}
+		const shown = rows.filter((r) => !r.hidden);
+		const solved = shown.filter((r) => r.closest('#games')).length;
+		count.textContent = words.length ? `${solved} solved, ${shown.length - solved} open` : '';
+	}
+	input.addEventListener('input', apply);
+	// A family link must land on its heading even when the filter has hidden it.
+	document.querySelector('.families')!.addEventListener('click', () => {
+		input.value = '';
+		apply();
+	});
+	// The browser can restore typed text on reload or Back.
+	apply();
+</script>
+
 <style>
+	tr[hidden] {
+		display: none !important;
+	}
+	.families {
+		line-height: 1.75;
+	}
+	.families span {
+		margin-right: 12px;
+		white-space: nowrap;
+	}
+	.families small {
+		font-size: 14px;
+	}
+	.filter {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 4px 12px;
+	}
+	/* 16px text: iOS zooms the page into a smaller input. */
+	.filter input {
+		flex: 0 1 360px;
+		min-width: 0;
+		padding: 6px 12px;
+		font: inherit;
+		color: var(--text);
+		background: var(--bg);
+		border: 1px solid var(--border);
+		border-radius: 6px;
+	}
+	.explorer {
+		margin-left: 6px;
+		font-size: 13px;
+		color: var(--muted);
+	}
 	.games tbody tr:nth-child(2n) {
 		background: none;
 	}
 	.games tr.family th {
 		background: var(--stripe);
+	}
+	/* On a phone each game takes two lines in two columns: name over solver, result over strength. */
+	@media (max-width: 639px) {
+		.games,
+		.games thead,
+		.games tbody {
+			display: block;
+			width: 100%;
+		}
+		.games {
+			border: 1px solid var(--border);
+			border-bottom: 0;
+		}
+		.games tr {
+			display: grid;
+			grid-template-columns: minmax(0, 1fr) 144px;
+			column-gap: 12px;
+			padding: 6px 8px;
+			border-bottom: 1px solid var(--border);
+			font-size: 15px;
+		}
+		.games tr.family {
+			display: block;
+			background: var(--stripe);
+		}
+		.games th,
+		.games td {
+			padding: 0;
+			border: 0;
+		}
+		/* Third and fourth cells: strength under the result, solver under the name. */
+		.games tr > :nth-child(3) {
+			grid-area: 2 / 2;
+		}
+		.games tr > :nth-child(4) {
+			grid-area: 2 / 1;
+		}
+		.games tr > :nth-child(n + 3) {
+			font-size: 13px;
+			color: var(--muted);
+		}
 	}
 	/* On a phone a one-line name squeezes the second column to a strip. */
 	@media (min-width: 640px) {

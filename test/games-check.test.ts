@@ -74,6 +74,23 @@ test('duplicate ids across files are rejected', () => {
   assert.ok(errors.some((e) => e.includes('duplicate id')), errors.join('\n'))
 })
 
+test('a broken rules, variants or diagram field is rejected', () => {
+  const [{ file, data }] = loadGames(join(FIX, 'games-good'))
+  const url = 'https://example.org/'
+  const bad: [object, string][] = [
+    [{ rules: { choices: ['x'] } }, 'rules.summary is required'],
+    [{ variants: [{ rules: 'a', result: 'draw', strength: 'strong', credit: 'A 2026' }] }, 'a solved variant needs credit and url'],
+    [{ variants: [{ rules: 'a', result: 'draw', credit: 'A 2026', url }] }, 'strength must be one of'],
+    [{ variants: [{ rules: 'a', strength: 'strong' }] }, 'has a strength but no result'],
+    [{ diagram: { file: 'no-such-file.svg', alt: 'a', caption: 'c' } }, 'is not in data/diagrams/'],
+  ]
+  for (const [extra, message] of bad) {
+    const errors = validateGame({ ...data, ...extra }, file)
+    assert.ok(errors.some((e) => e.includes(message)), `${message}: ${errors.join('\n')}`)
+  }
+  assert.deepEqual(validateGame({ ...data, rules: { summary: 's' }, variants: [{ rules: 'a' }] }, file), [])
+})
+
 test('the real game data passes', () => {
   const r = runCheck([])
   assert.equal(r.code, 0, r.out)

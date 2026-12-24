@@ -21,14 +21,6 @@ The first player can force a win in 13 plies.
 
 \* Self-archived: the result is available only from its authors (a repository, a post, a deposit), not yet refereed, formally verified or reproduced by someone else. The mark comes off when one of those happens. It applies to this repo's own results too.
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2024 | standard game | first player wins | Strong | possiblywrong | [source](https://possiblywrong.wordpress.com/2024/06/11/strongly-solving-gobblet-gobblers-using-retrograde-analysis/) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [gobblet (Possibly Wrong)](../engines/gobblet-solver.md) (solver): perfect play, [source](https://possiblywrong.wordpress.com/2024/06/11/strongly-solving-gobblet-gobblers-using-retrograde-analysis/)

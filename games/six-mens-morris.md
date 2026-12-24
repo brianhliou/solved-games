@@ -42,6 +42,10 @@ _Superseded rows stay in the table._
 
 - [game-solver — generic retrograde-analysis engine (the game-solver repository); six men's morris is a plugin, solved and tested in CI](https://github.com/brianhliou/game-solver)
 
+**Explorers**
+
+- [Morris explorer (four, five and six men's)](https://solvedgames.brianhliou.com/families/morris/)
+
 **Write-ups**
 
 - [Six Men's Morris Is a Draw: Strongly Solved](https://brianhliou.com/posts/six-mens-morris/)

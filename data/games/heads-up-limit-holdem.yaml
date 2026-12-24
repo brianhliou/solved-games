@@ -47,10 +47,12 @@ sources:
     url: "https://poker.cs.ualberta.ca/publications/2015-ijcai-cfrplus.pdf"
   - title: "ADS bibliographic record (2015Sci...347..145B)"
     url: "https://ui.adsabs.harvard.edu/abs/2015Sci...347..145B/abstract"
-# The public Cepheus website (cepheus.cs.ualberta.ca) was unreachable (connection refused) at
-# verification time; it is retained as a resource link but was not directly confirmed.
+# The Cepheus site moved from cepheus.cs.ualberta.ca (no longer resolves) to poker.srv.ualberta.ca;
+# read 2026-12-24.
 resources:
-  explorer: "http://cepheus.cs.ualberta.ca/"
+  explorer:
+    - title: "Cepheus: query the strategy or play against it"
+      url: "http://poker.srv.ualberta.ca/"
   writeup: "https://johanson.ca/publications/poker/2015-science-hulhe/2015-science-hulhe.pdf"
 notes: |
   Heads-up limit Texas hold'em is two-player poker with fixed bet sizes, a fixed

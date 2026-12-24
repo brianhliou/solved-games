@@ -21,14 +21,6 @@ First player wins with perfect play (the player who cannot move loses).
 | Game tree | 10¹⁸ |
 | Distance to result | A typical game lasts ~10 plies; the minimum is 5 placements and the maximum is 12 (a full pack of all twelve pentominoes). No single principal-variation length is published; the forced win is established from the start position, not as a per-position ply count. |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 1994 | standard game | first player wins | Weak | Hilarie K. Orman | [source](https://library.slmath.org/books/Book29/files/orman.pdf) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## References
 
 - [Orman — "Pentominoes: A First Player Win", in Games of No Chance (R. J. Nowakowski, ed.), MSRI Publications 29, pp. 339–344 (Cambridge Univ. Press, 1996)](https://library.slmath.org/books/Book29/files/orman.pdf)

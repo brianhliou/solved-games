@@ -10,6 +10,9 @@ One YAML file per solved game, at `games/<id>.yaml`.
 | `family` | yes | abstract, chess-variant, shogi-variant, connection, go, mancala, combinatorial, imperfect-info, … |
 | `genre` | yes | grouping for the rendered tables; one of the slugs in **Genres** below. Distinct from `family` (a looser provenance tag) — `genre` is the display axis. |
 | `board` | no | size or shape (e.g. 3×4, 8×8) |
+| `rules` | no | `{summary, choices?, url?}`, the rules this record's result holds for. `summary` says how the game is played and won; `choices` lists the rulings that could change the answer; `url` is the full rule set. Renders as "Rules solved" |
+| `variants` | no | list of `{rules, result?, strength?, credit?, url?}`, one per rule set or board size, this page's own first. A solved one needs all five; leave `result` and `strength` out for one that is not solved. A variant gets its own record once it has its own solve and sources. |
+| `diagram` | no | `{file, alt, caption}`; `file` is an `.svg` in `diagrams/` |
 | `result` | yes | `first-player-win` \| `second-player-win` \| `draw` \| `no-forced-win`. `no-forced-win` is for a game of three or more players where no player can force a win alone against the rest; it needs `players` ≥ 3, and the coalition result (who can force what, together or alone) goes in `result_detail` in plain words |
 | `players` | no | integer ≥ 2; the number of players, default 2. The site shows it when it is more than 2 |
 | `result_detail` | no | human-readable, e.g. "Gote (second player) wins" |
@@ -34,8 +37,8 @@ Keep `verified: false` until a maintainer confirms result + year + citation.
 
 `npm run check` (`scripts/check-games.ts`) rejects a game record with a
 missing required field, a `result`, `strength` or `genre` outside the lists
-here, a `players` that is not an integer ≥ 2, or a `no-forced-win` result
-without `players` ≥ 3. The planted failure it must catch is
+here, a `players` that is not an integer ≥ 2, a `no-forced-win` result without
+`players` ≥ 3, a solved variant without a source, or a missing diagram. The planted failure it must catch is
 `test/fixtures/games-bad/`.
 
 ## Open entries
@@ -90,14 +93,15 @@ planted failure it must catch is `test/fixtures/engines-bad/`.
 `progress.yaml` is a list, newest first, of `{date, id, what, credit, url,
 labels?}`: one line per new result or merged correction, crediting whoever found
 it. `id` names a `games/` or `open/` record. The README's "Recent progress"
-shows the newest ten.
+shows the newest ten and the site's home page the newest three;
+`pages/progress.md` holds them all.
 
 ## Generated pages
 
 `npm run build` renders `games/<id>.md` (one per game record, and one per open
 entry without a `related_game`; an open entry with one renders on that game's
-page), `families/<genre>.md`, `pages/open-problems.md`, `pages/engines.md`, and
-the README's family index and recent-progress regions. `npm run check` fails
+page), `families/<genre>.md`, `pages/open-problems.md`, `pages/engines.md`,
+`pages/progress.md`, and the README's family index and recent-progress regions. `npm run check` fails
 when any of them is out of date or a stray `.md` file sits in `games/`,
 `families/` or `pages/`. Hand-written pages live in `guides/`.
 

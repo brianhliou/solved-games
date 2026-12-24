@@ -21,14 +21,6 @@ Perfect play by both players leads to a draw (32-32).
 | Game tree | 10⁵⁸ |
 | Distance to result | At most 60 disc placements from the four-disc start; passes add turns. The weak-solution proof resolved 1,505,367,525 selected proof subproblems with 36 empty squares, linked to the start through 2,587 critical proof positions with 50 empty squares. |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2023 | standard game | draw | Weak | Hiroki Takizawa | [source](https://arxiv.org/abs/2310.19387) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [Edax](../engines/edax.md) (engine): third-party assessment, [source](https://arxiv.org/abs/2310.19387)

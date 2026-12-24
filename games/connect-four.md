@@ -20,14 +20,6 @@ First player (White / X) wins with perfect play, but only by opening in the cent
 | State space | 4,531,985,219,092 |
 | Distance to result | First player can force the win on or before the 41st move (out of 42) when opening in the center column. |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 1993 | standard game | first player wins | Strong | John Tromp | [source](https://tromp.github.io/c4/connect4_thesis.pdf) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [Connect 4 Game Solver](../engines/pons-connect4.md) (solver): perfect play, [source](http://blog.gamesolver.org/)

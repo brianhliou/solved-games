@@ -20,14 +20,6 @@ The initial (empty-board) position is a draw with perfect play; White (first pla
 | State space | 7,673,759,269 |
 | Distance to result | Opening is exactly 18 plies deep; an 18-ply alpha-beta search over the opening on top of full mid-/endgame retrograde databases proves the draw. |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2014 | standard game | draw | Strong | Ralph Gasser | [source](https://arxiv.org/abs/1408.0032v1) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [Malom](../engines/malom.md) (solver): perfect play, [source](https://arxiv.org/abs/1408.0032)

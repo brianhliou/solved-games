@@ -17,14 +17,6 @@ First player (white) wins with perfect play
 | Board | 6×6 with four rotatable 3×3 quadrants |
 | State space | 3,009,081,623,421,558 |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2014 | standard game | first player wins | Strong | Geoffrey Irving | [source](https://arxiv.org/abs/1404.0743) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [pentago (Irving)](../engines/pentago.md) (solver): perfect play, [source](https://arxiv.org/abs/1404.0743)

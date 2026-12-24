@@ -23,14 +23,6 @@ Standard Teeko is a draw with perfect play (neither Black nor Red can force a wi
 
 \* Self-archived: the result is available only from its authors (a repository, a post, a deposit), not yet refereed, formally verified or reproduced by someone else. The mark comes off when one of those happens. It applies to this repo's own results too.
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 1998 | standard game | draw | Strong | Guy L. Steele Jr | [source](https://pcarrier.com/teeko/archives/text/teeko-analysis-gls.foo.html) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## References
 
 - [Guy L. Steele Jr. — "Re: Teeko, HAKMEM", Usenet posting, 23 Nov 1998 (primary writeup, preserved in a forwarded message)](https://pcarrier.com/teeko/archives/text/teeko-analysis-gls.foo.html)

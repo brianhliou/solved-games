@@ -18,14 +18,6 @@ First player (Black) wins
 | Source | [Allis et al. 1992](https://aaai.org/papers/0001-go-moku-solved-by-new-search-techniques/) |
 | Board | 15×15 |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 1992 | standard game | first player wins | Weak | L. Victor Allis, H. Jaap van den Herik, M. P. H. Huntjens | [source](https://aaai.org/papers/0001-go-moku-solved-by-new-search-techniques/) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [AlphaGomoku (Kozarzewski)](../engines/alphagomoku.md) (engine): competition result, [source](https://gomocup.org/results/gomocup-result-2026/)

@@ -54,6 +54,9 @@ sources:
   - title: "Mudcrack Y and Poly-Y (distributor; confirms the 1975 publication year)"
     url: "https://www.gamepuzzles.com/abstract.htm"
 resources:
+  explorer:
+    - title: "Y explorer, sides 3–5: every move labelled win or loss"
+      url: "https://solvedgames.brianhliou.com/families/y/"
   code:
     - title: "game-solver — generic retrograde engine (the game-solver repository); Y is a plugin (engine/src/games/y.rs), solved and tested in CI."
       url: "https://github.com/brianhliou/game-solver"

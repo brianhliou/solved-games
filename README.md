@@ -59,6 +59,8 @@ New results, corrections and re-checks, newest first, with credit. The full log 
 - **2026-02-07** · [Chess (8×8)](games/chess-8x8.md): The first 8-piece endgame tables, for endings with at least one pair of opposing pawns on the same file, published and probeable on Lichess · Marc Bourzutschky and Niklas Fiekas, with Lichess · [source](https://github.com/lichess-org/op1) · _partial_
 - **2025-11-10** · [Kōnane (8×7 and 8×8)](games/konane.md): Kōnane weakly solved on all boards up to 7×7 and strongly up to 6×6; 8×7 and 8×8 stopped at a 21-day limit · Benedikt Siefke · [source](https://doc.neuro.tu-berlin.de/bachelor/2026-02-23-BA-BenediktSiefke.pdf) · _partial, thesis_
 - **2025-09-06** · [Tak (4×4)](games/tak-4x4.md): 3×3 Tak is a first-player forced win from every starting position, completing Joshua Achiam's 2016 solution of the corner opening · Joseph Marrow · [source](https://arxiv.org/abs/2509.05844) · _solved, preprint_
+
+[All 13 entries](pages/progress.md)
 <!-- END GENERATED:recent-progress -->
 
 ## Guides

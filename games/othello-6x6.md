@@ -19,14 +19,6 @@ White wins 20–16 from the standard start under perfect play; the alternative R
 
 \* Self-archived: the result is available only from its authors (a repository, a post, a deposit), not yet refereed, formally verified or reproduced by someone else. The mark comes off when one of those happens. It applies to this repo's own results too.
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 1993 | 6×6 | second player wins | Weak | Joel Feinstein | [source](https://www.maths.nottingham.ac.uk/plp/pmzjff/Othello/6x6sol.html) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [Takizawa 6×6 Othello tablebase and query tool](../engines/takizawa-othello-6x6.md) (solver): perfect play, [source](https://arxiv.org/abs/2411.01029)

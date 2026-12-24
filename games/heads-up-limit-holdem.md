@@ -20,14 +20,6 @@ Essentially weakly solved (NOT exactly solved): an epsilon-Nash equilibrium with
 | State space | ≈ 3.16 × 10¹⁷ |
 | Distance to result | Computed strategy reached exploitability 0.986 mbb/g after 1579 CFR+ iterations (900 core-years). Game value bounded to dealer +87.7 to +89.7 mbb/g. |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2015 | standard game | first player wins (ε-Nash) | Weak | Michael Bowling, Neil Burch, Michael Johanson, Oskari Tammelin | [source](https://www.science.org/doi/10.1126/science.1259433) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [Cepheus / CFR+](../engines/cepheus.md) (solver): match result, [source](https://www.idi.ntnu.no/emner/it3105/materials/poker/poker-solved-2017.pdf)
@@ -44,7 +36,7 @@ _One row, derived from the record's year, solver and primary source; no fuller h
 
 **Explorers**
 
-- <http://cepheus.cs.ualberta.ca/>
+- [Cepheus: query the strategy or play against it](http://poker.srv.ualberta.ca/)
 
 **Write-ups**
 

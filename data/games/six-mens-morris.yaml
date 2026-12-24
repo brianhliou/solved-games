@@ -42,6 +42,9 @@ sources:
   - title: "Gévay & Danner, Calculating Ultra-Strong and Extended Solutions for Nine Men's Morris, Morabaraba, and Lasker Morris (arXiv:1408.0032) — covers nine/Lasker/Morabaraba; six men's is not treated"
     url: "https://arxiv.org/abs/1408.0032"
 resources:
+  explorer:
+    - title: "Morris explorer (four, five and six men's)"
+      url: "https://solvedgames.brianhliou.com/families/morris/"
   code:
     - title: "game-solver — generic retrograde-analysis engine (the game-solver repository); six men's morris is a plugin, solved and tested in CI"
       url: "https://github.com/brianhliou/game-solver"

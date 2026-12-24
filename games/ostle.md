@@ -18,14 +18,6 @@ The initial position is drawn with perfect play.
 | State space | 11,148,725,918 |
 | Evidence | refereed |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2022 | standard game | draw | Strong | Hiroki Takizawa | [source](https://pmc.ncbi.nlm.nih.gov/articles/PMC10557503/) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [ostle_solver](../engines/ostle-solver.md) (solver): perfect play, [source](https://pmc.ncbi.nlm.nih.gov/articles/PMC10557503/)

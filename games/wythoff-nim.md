@@ -19,14 +19,6 @@ First player wins from any starting position not on the golden-ratio P-position 
 | Board | Two heaps of counters (unbounded, non-negative integer sizes) |
 | Distance to result | Game ends in finitely many moves; no fixed ply count (depends on heap sizes), but the full P-position structure is known in closed form for all positions |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 1907 | standard game | first player wins | Strong | Willem Abraham Wythoff | [source](https://archive.org/details/nieuwarchiefvoo02genogoog/page/n220/mode/2up) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## References
 
 - [W. A. Wythoff, A modification of the game of Nim, Nieuw Archief voor Wiskunde, series 2, volume 7 (1907), pp. 199–202](https://archive.org/details/nieuwarchiefvoo02genogoog/page/n220/mode/2up)

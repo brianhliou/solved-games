@@ -19,14 +19,6 @@ First player (the player to move) wins on 11x11 (and on 2x2, 3x3, 4x4, 6x6, 7x7,
 | Board | Square and rectangular grids; headline result is 11x11. Solved instances range from 1x1 up to 11x11 squares plus many m x n rectangles. |
 | Distance to result | Up to 60 plies on 11x11 (a full 11x11 board holds at most 60 dominoes); exact principal-variation length not published as a single figure. |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2016 | standard game | first player wins | Weak | Jos W. H. M. Uiterwijk | [source](https://arxiv.org/abs/1602.05404) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 <a id="open-domineering-12x12"></a>
 
 ## Open problem: Domineering (12×12)

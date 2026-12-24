@@ -19,14 +19,6 @@ White (first player) wins; 1.e3 forces a win against every Black defense
 | Board | Standard 8x8 chessboard, orthodox starting position; captures compulsory, non-royal king, no castling, promotion to king allowed |
 | Distance to result | Watkins' proof has a maximal upper-level (best-first) tree depth of 94 ply, with endgame tablebases adding further plies; the hardest defenses originally ran very deep (e.g. 1.e3 e6 ~197 moves). A later refinement (tolius, 2025) shows White wins in under 80 moves with the 50-move rule applied (e.g. 1.e3 c5 mates in #79). |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2016 | standard game | first player wins | Weak | Mark Watkins | [source](https://content.iospress.com/articles/icga-journal/icg170017) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [Fairy-Stockfish](../engines/fairy-stockfish.md) (engine): competition result, [source](https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Tournament-results)

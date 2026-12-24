@@ -19,14 +19,6 @@ Draw with perfect play by both sides (Black to play and draw from the standard o
 | Board | 8x8 board, pieces on dark squares only (32 playable squares) |
 | State space | ≈ 5.01 × 10²⁰ |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2007 | standard game | draw | Weak | Jonathan Schaeffer, Neil Burch, Yngvi Björnsson, Akihiro Kishimoto, Martin Müller, Robert Lake, Paul Lu, Steve Sutphen | [source](https://www.science.org/doi/10.1126/science.1144079) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [Cake](../engines/cake.md) (engine): competition result, [source](https://www.fierz.ch/cake186.php)

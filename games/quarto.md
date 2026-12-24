@@ -21,14 +21,6 @@ Both players can force a draw with perfect play. Non-trivial forced wins first o
 | Game tree | ≈ 4.38 × 10²⁶ |
 | Distance to result | The start position (0+1) is a draw. All 2+1 positions are draws; 3+1 positions are draws or immediate wins. Non-trivial forced wins first occur at 4+1 (four pieces placed and one selected). |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2023 | standard game | draw | Strong | Luc Goossens | [source](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2023/Archive/EECS-2023-186.pdf) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [GamesmanUni](../engines/gamesmanuni.md) (solver): perfect play, [source](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2023/Archive/EECS-2023-186.pdf)

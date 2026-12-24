@@ -19,14 +19,6 @@ First-player win — the standard starting position is a win for the player to m
 | Board | Nine Men's Morris board with the four diagonal lines added (24 points / intersections, all corners of the three nested squares connected by diagonals); 12 men per player |
 | Distance to result | Win in 49 plies from the standard starting position with optimal depth-to-win play |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2014 | standard game | first player wins | Strong | Gábor E. Gévay | [source](https://arxiv.org/abs/1408.0032) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [Malom](../engines/malom.md) (solver): perfect play, [source](https://arxiv.org/abs/1408.0032)

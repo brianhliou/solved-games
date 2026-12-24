@@ -72,6 +72,12 @@ test('the README index carries counts and links, not the per-family tables', () 
   assert.doesNotMatch(readme, /Worked example/)
 })
 
+test('the progress page keeps every line of the log', () => {
+  const page = out.pages.get('pages/progress.md')!
+  assert.equal(page.match(/^- \*\*/gm)?.length, data.progress.length)
+  for (const p of data.progress) assert.ok(page.includes(`(${p.url})`), p.id)
+})
+
 test('counts past 2^53 print as powers of ten, never as false exact digits', () => {
   // Planted: checkers' exact count, which printed as ...338,700,000 before.
   assert.equal(num(500995484682338672639), '≈ 5.01 × 10²⁰')

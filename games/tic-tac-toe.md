@@ -21,14 +21,6 @@ Drawn under optimal play by both sides
 | Game tree | 255,168 |
 | Distance to result | at most 9 plies (the board fills after 9 moves) |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| — | standard game | draw | Strong | folklore | [source](https://web.archive.org/web/20130628112339/http://www.mathrec.org/old/2002jan/solutions.html) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## References
 
 - [MathRec — Solutions to Tic-Tac-Toe (reachable positions, completed games and the two symmetry conventions)](https://web.archive.org/web/20130628112339/http://www.mathrec.org/old/2002jan/solutions.html)

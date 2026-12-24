@@ -21,14 +21,6 @@ Black, moving first, can force a win; b6-b4 and c6-e4 are winning openings.
 | Game tree | 10³² |
 | Evidence | refereed |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2008 | 6×6 | first player wins | Weak | Mark H. M. Winands | [source](https://dke.maastrichtuniversity.nl/m.winands/documents/LoaNote.pdf) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 <a id="open-lines-of-action-8x8"></a>
 
 ## Open problem: Lines of Action (8×8)

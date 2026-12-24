@@ -5,7 +5,7 @@
 //                       no solved smaller case (an open entry with a
 //                       `related_game` renders on that game's page)
 //   families/<genre>.md one page per genre: solved table, open problems, engines
-//   pages/open-problems.md, pages/engines.md
+//   pages/open-problems.md, pages/engines.md, pages/progress.md
 //   engines/<id>.md     one page per engine record
 //
 // Pure functions over the loaded data; scripts/build-readme.ts writes the
@@ -21,6 +21,14 @@ import { type Engine, STRENGTH_KINDS, loadEngines } from './engines.ts'
 
 export interface Source { title: string; url: string; primary?: boolean; date?: string }
 type Links = string | Source | (string | Source)[]
+/** One rule set or board size of a game: solved (result, strength, credit, url) or not yet (no result). */
+export interface Variant {
+  rules: string
+  result?: Game['result']
+  strength?: Game['strength']
+  credit?: string
+  url?: string
+}
 export interface Game {
   id: string
   name: string
@@ -28,6 +36,12 @@ export interface Game {
   family: string
   genre: string
   board?: string
+  // The rules this record's result holds for: how the game is played and won,
+  // then the rulings that could change the answer.
+  rules?: { summary: string; choices?: string[]; url?: string }
+  variants?: Variant[]
+  // `file` is a name in data/diagrams/.
+  diagram?: { file: string; alt: string; caption: string }
   // `no-forced-win`: a game of three or more players in which no player can
   // force a win alone; the coalition detail goes in `result_detail`.
   result: 'first-player-win' | 'second-player-win' | 'draw' | 'no-forced-win'
@@ -289,6 +303,26 @@ function historyOf(g: Game): { rows: HistoryRow[]; derived: boolean } {
   }
 }
 
+/** "Rules solved", with the diagram, then the variants table; nothing for a record without them. */
+function rulesSections(g: Game): string[] {
+  const out: string[] = []
+  if (g.rules) out.push('## Rules solved', '', g.rules.summary.trim(), '')
+  if (g.diagram) out.push(`![${g.diagram.alt}](../data/diagrams/${g.diagram.file})`, '', `*${g.diagram.caption}*`, '')
+  if (g.rules?.choices?.length)
+    out.push('Rulings that could change the answer:', '', ...g.rules.choices.map((c) => `- ${c.replace(/\s+/g, ' ').trim()}`), '')
+  if (g.rules?.url) out.push(`[Full rules as solved](${g.rules.url})`, '')
+  if (g.variants?.length)
+    out.push(
+      '## Variants', '', '| Rules or board | Result | Strength | Source |', '|---|---|---|---|',
+      ...g.variants.map((v) =>
+        v.result
+          ? `| ${cell(v.rules)} | ${RESULT_PHRASE[v.result]} | ${cap(v.strength!)} | [${cell(v.credit!)}](${v.url}) |`
+          : `| ${cell(v.rules)} | Not solved | — | ${v.url ? `[${cell(v.credit ?? 'source')}](${v.url})` : '—'} |`),
+      '',
+    )
+  return out
+}
+
 function linkList(v: Links | undefined): string[] {
   if (!v) return []
   const items = Array.isArray(v) ? v : [v]
@@ -357,10 +391,11 @@ function gamePage(g: Game, ix: Index): string {
   out.push('| | |', '|---|---|', ...facts.map(([k, v]) => `| ${k} | ${k === 'Source' ? v : cell(v)} |`), '')
   if (g.evidence === 'self-archived') out.push(ASTERISK_NOTE, '')
 
+  out.push(...rulesSections(g))
+
   const { rows, derived } = historyOf(g)
-  out.push('## Solution history', '', HISTORY_HEADER, historyRows(rows), '')
-  if (derived) out.push("_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._", '')
-  else out.push('_Superseded rows stay in the table._', '')
+  // A derived history is one row repeating the facts above it, so it gets no section.
+  if (!derived) out.push('## Solution history', '', HISTORY_HEADER, historyRows(rows), '', '_Superseded rows stay in the table._', '')
 
   for (const e of ix.openFor(g.id)) out.push(...openBlock(e, ix, '## Open problem:'))
 
@@ -548,14 +583,35 @@ function indexRegion(ix: Index): string {
   return `\n${parts.join('\n\n')}`
 }
 
-function progressRegion(ix: Index): string {
-  const top = [...ix.d.progress].sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 10)
-  const items = top.map((p) => {
-    const what = ix.byId.has(p.id) ? `${ix.link(p.id, 0)}: ${cell(p.what)}` : cell(p.what)
+/** The newest `n` lines of the progress log, for the README and the site's home page. */
+export function newestProgress(d: Data, n: number): Data['progress'] {
+  return [...d.progress].sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, n)
+}
+
+function progressLines(ix: Index, n: number, depth: number): string[] {
+  return newestProgress(ix.d, n).map((p) => {
+    const what = ix.byId.has(p.id) ? `${ix.link(p.id, depth)}: ${cell(p.what)}` : cell(p.what)
     const labels = p.labels?.length ? ` · _${p.labels.join(', ')}_` : ''
     return `- **${p.date}** · ${what} · ${cell(p.credit)} · [source](${p.url})${labels}`
   })
-  return `\n${items.join('\n')}`
+}
+const progressRegion = (ix: Index) =>
+  `\n${progressLines(ix, 10, 0).join('\n')}\n\n[All ${ix.d.progress.length} entries](pages/progress.md)`
+
+/** Every line of the progress log, under a heading per year. */
+function progressPage(ix: Index): string {
+  const out: string[] = [GENERATED('data/progress.yaml'), '', '# Progress', '']
+  out.push('New results, corrections and re-checks, newest first, with credit.', '')
+  const all = newestProgress(ix.d, ix.d.progress.length)
+  const lines = progressLines(ix, all.length, 1)
+  let year = ''
+  all.forEach((p, i) => {
+    const y = String(p.date).slice(0, 4)
+    if (y !== year) out.push(...(year ? [''] : []), `## ${y}`, '')
+    year = y
+    out.push(lines[i])
+  })
+  return `${out.join('\n')}\n`
 }
 
 // ---- entry point ----------------------------------------------------------
@@ -584,6 +640,7 @@ export function render(d: Data, today: string): Rendered {
   if (ix.genres().includes('other')) warnings.push('records with an unrecognized genre render under families/other.md; add the slug to GENRE_ORDER')
   pages.set('pages/open-problems.md', openProblemsPage(ix))
   pages.set('pages/engines.md', enginesPage(ix))
+  pages.set('pages/progress.md', progressPage(ix))
   for (const e of d.engines) pages.set(`engines/${e.id}.md`, enginePage(e, ix))
   const regions = new Map([
     ['index', indexRegion(ix)],

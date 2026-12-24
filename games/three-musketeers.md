@@ -20,14 +20,6 @@ Win for the enemy/blue pieces (Cardinal Richelieu's men) with perfect play. The 
 | Source | [Laire 2009](https://github.com/jlaire/3M) |
 | Board | 5x5 square grid, 25 cells. Asymmetric ('unequal forces', Fox-and-Geese style): one player controls 3 musketeers (red/dark), the other controls 22 enemies (blue/light, 'Cardinal Richelieu's men'). Start: musketeers in two opposite corners and the centre; enemies fill the other 22 cells. |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2009 | standard game | second player wins | Strong | Johannes Laire | [source](https://github.com/jlaire/3M) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## References
 
 - [Johannes Laire — 3M solver (retrograde analysis, database-generation instructions and standard-start enemy-win example)](https://github.com/jlaire/3M)

@@ -21,14 +21,6 @@ The Sepoys (Black, the player with the full army) win with correct play
 | Board | Standard 8x8 chessboard. Black ("sepoys") has the full orthodox 16-piece army in the normal starting position; White has a single piece, the maharajah, starting on e1, that moves on its turn as either a queen or a knight (the "amazon" compound). The maharajah is royal (must escape check); Black's pawns cannot promote in the usual rendering. No castling for the lone maharajah. |
 | Distance to result | A line displayed by Wikipedia mates by Black's 24th move. Gardner reports William E. Rudge's strategy as a win within 25 moves, conditional on its correctness; neither bound establishes a minimal distance. |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 1892 | standard game | second player wins | Weak | Edward Falkener | [source](https://archive.org/details/gamesancientorie00falkuoft) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## References
 
 - [Edward Falkener, Games Ancient and Oriental, and how to Play Them, Longmans, Green and Co. (1892), 'The Game of the Maharajah and the Sepoys', pp. 217-224 (full text, Internet Archive)](https://archive.org/details/gamesancientorie00falkuoft)

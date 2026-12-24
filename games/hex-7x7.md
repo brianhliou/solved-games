@@ -19,14 +19,6 @@ First player wins with perfect play. All 49 opening moves are resolved: 27 win a
 | Board | 7×7 rhombus of hexagonal cells (49 cells); each player owns two opposite sides, first player connects their pair; no-swap (no pie rule) ruleset |
 | Distance to result | Longest line of play is given for each of the 49 openings; the hardest single opening took ~110 hours of search, ~615 hours total for all 49 (single-processor AMD Athlon, 2003). No single uniform ply count — proof depth varies by opening. |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2003 | 7×7 | first player wins | Weak | Jing Yang, Simon Liao & Mirek Pawlak | [source](https://webdocs.cs.ualberta.ca/~hayward/papers/solving7x7hex.pdf) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [KataHex](../engines/katahex.md) (engine): third-party assessment, [source](https://www.hexwiki.net/index.php/KataHex)
@@ -45,13 +37,10 @@ _One row, derived from the record's year, solver and primary source; no fuller h
 
 ## Resources
 
-**Explorers**
-
-- <https://webdocs.cs.ualberta.ca/~hayward/hex7trees/>
-
 **Write-ups**
 
-- <https://webdocs.cs.ualberta.ca/~hayward/publications.html>
+- [Winning reply and proof-tree size for the 7×7 openings (archived page; the proof files were not saved)](https://web.archive.org/web/20150525023937/http://webdocs.cs.ualberta.ca/~hayward/hex7trees/)
+- [Ryan Hayward's publications](https://webdocs.cs.ualberta.ca/~hayward/publications.html)
 
 ## Notes
 
@@ -79,7 +68,8 @@ connection-composition rules, in the H-search lineage of Anshelevich and
 Berge. New move-domination and cell fill-in reductions prune it, along with
 mustplay-region narrowing. For each opening the search emits an explicit proof
 tree for the winning player, and all 49 trees were published with a tree
-viewer at the hex7trees site. Runtime ranged from ~1 minute for the easiest
+viewer at the hex7trees site (now gone; an archived copy keeps the page but
+not the files). Runtime ranged from ~1 minute for the easiest
 openings to ~110 hours for the hardest, ~615 hours in total, on a single AMD
 Athlon 1800+ (gcc 3.1.1, Slackware Linux) in 2003.
 

@@ -19,14 +19,6 @@ South (the first player) wins. Kalah(6,4) is a win by 10 (kalahah difference) un
 | Board | Two rows of 6 holes plus two stores (kalahah); standard commercial game starts with 4 seeds per hole — Kalah(6,4). Notation Kalah(m,n) = m holes per side, n initial seeds per hole. |
 | State space | 13,100,000,000,000 |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2000 | standard game | first player wins | Weak | Geoffrey Irving, Jeroen Donkers, Jos Uiterwijk | [source](https://naml.us/paper/irving2000_kalah.pdf) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [kalah (Irving)](../engines/irving-kalah.md) (solver): perfect play, [source](https://naml.us/paper/irving2000_kalah.pdf)

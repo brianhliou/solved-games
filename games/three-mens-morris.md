@@ -19,14 +19,6 @@ First player wins with perfect play, and only by opening in the centre: the cent
 | Board | 3×3 grid of 9 points (3 horizontal + 3 vertical + 2 diagonal lines), 3 pieces per side |
 | Distance to result | At most 9 plies total; 8 further after the central opening; 7 after the opponent's first reply. |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| — | standard game | first player wins | Strong | Classical result | [source](https://en.wikipedia.org/wiki/Three_men's_morris) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## References
 
 - [Three men's morris (Wikipedia) — a winning strategy for the first player unless barred from the centre](https://en.wikipedia.org/wiki/Three_men's_morris)

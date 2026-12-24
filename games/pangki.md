@@ -20,14 +20,6 @@ Of the two openings distinct under symmetry, one draws and the other loses.
 
 \* Self-archived: the result is available only from its authors (a repository, a post, a deposit), not yet refereed, formally verified or reproduced by someone else. The mark comes off when one of those happens. It applies to this repo's own results too.
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2001 | standard game | draw | Strong | Jason Allen Doucette | [source](https://jasondoucette.com/ai.html#Pangki) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [Pangki God](../engines/pangki-god.md) (solver): perfect play, [source](https://jasondoucette.com/download/pangkigod.zip)

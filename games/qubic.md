@@ -21,14 +21,6 @@ First player wins
 | Game tree | 10³⁴ |
 | Distance to result | first player can force a win well before the board fills; Patashnik's strategy needed move choices for 2929 'strategic' positions, the rest finished by forcing-move sequences |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 1980 | standard game | first player wins | Weak | Oren Patashnik | [source](https://www.jstor.org/stable/2689613) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## References
 
 - [Patashnik — "Qubic: 4×4×4 Tic-Tac-Toe", Mathematics Magazine 53(4), pp. 202–216 (Sep. 1980)](https://www.jstor.org/stable/2689613)

@@ -50,8 +50,11 @@ sources:
   - title: "Hex (board game) — Wikipedia (secondary; summarizes solved sizes 7×7–10×10, the Hex theorem and Nash strategy-stealing)"
     url: "https://en.wikipedia.org/wiki/Hex_(board_game)"
 resources:
-  explorer: "https://webdocs.cs.ualberta.ca/~hayward/hex7trees/"
-  writeup: "https://webdocs.cs.ualberta.ca/~hayward/publications.html"
+  writeup:
+    - title: "Winning reply and proof-tree size for the 7×7 openings (archived page; the proof files were not saved)"
+      url: "https://web.archive.org/web/20150525023937/http://webdocs.cs.ualberta.ca/~hayward/hex7trees/"
+    - title: "Ryan Hayward's publications"
+      url: "https://webdocs.cs.ualberta.ca/~hayward/publications.html"
 notes: |
   On 7×7 Hex the first player wins, and every one of the 49 opening moves has a
   known value. Central openings, including the centre cell d4, and the
@@ -77,7 +80,8 @@ notes: |
   Berge. New move-domination and cell fill-in reductions prune it, along with
   mustplay-region narrowing. For each opening the search emits an explicit proof
   tree for the winning player, and all 49 trees were published with a tree
-  viewer at the hex7trees site. Runtime ranged from ~1 minute for the easiest
+  viewer at the hex7trees site (now gone; an archived copy keeps the page but
+  not the files). Runtime ranged from ~1 minute for the easiest
   openings to ~110 hours for the hardest, ~615 hours in total, on a single AMD
   Athlon 1800+ (gcc 3.1.1, Slackware Linux) in 2003.
 

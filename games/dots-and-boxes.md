@@ -22,14 +22,6 @@ On the 5x5 (25-box) board the first player wins 13-12 (margin +1). Outcome is bo
 
 \* Self-archived: the result is available only from its authors (a repository, a post, a deposit), not yet refereed, formally verified or reproduced by someone else. The mark comes off when one of those happens. It applies to this repo's own results too.
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2014 | standard game | first player wins | Weak | William Fraser | [source](https://groups.google.com/g/rec.games.abstract/c/-z5Y9JRlZJ8) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 <a id="open-dots-and-boxes-5x6"></a>
 
 ## Open problem: Dots and Boxes (5×6 boxes)
@@ -60,15 +52,11 @@ Searches for newer work:
 - [William Fraser, "Dots at 5x5 solved!" announcement (rec.games.abstract / Little Golem, Jan 2014) — the Shark, first player wins 13-12](https://groups.google.com/g/rec.games.abstract/c/-z5Y9JRlZJ8)
 - [Barker & Korf, "Solving Dots-And-Boxes," Proc. AAAI-12 (full paper; solves 4x5 as a tie, alpha-beta)](https://cdn.aaai.org/ojs/8144/8144-13-11671-1-2-20201228.pdf)
 - [Barker & Korf, "Solving 4x5 Dots-And-Boxes," Proc. AAAI-11 (short paper; 4x5 is a tie)](https://cdn.aaai.org/ojs/8046/8046-13-11574-1-2-20201228.pdf)
-- [David Wilson, Dots-and-Boxes Analysis Results (per-board margin tables: 3x3 = -3, 4x4 = 0, 5x5 = +1)](https://wilson.engr.wisc.edu/boxes/results.shtml)
+- [David Wilson, Dots-and-Boxes Analysis Results (per-board margin tables: 3x3 = -3, 4x4 = 0, 5x5 = +1); archived copy, the original site is gone](https://web.archive.org/web/20220819161638/https://wilson.engr.wisc.edu/boxes/results.shtml)
 - [5x5 Dots and Boxes solved (BoardGameGeek discussion, secondary)](https://boardgamegeek.com/thread/1105496/5x5-dots-and-boxes-solved)
 - [Dots and boxes — Wikipedia (secondary)](https://en.wikipedia.org/wiki/Dots_and_boxes)
 
 ## Resources
-
-**Explorers**
-
-- <https://wilson.engr.wisc.edu/boxes/results.shtml>
 
 **Write-ups**
 

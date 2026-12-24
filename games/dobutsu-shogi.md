@@ -20,14 +20,6 @@ Gote (the second player, 'white') wins
 | State space | 246,803,167 |
 | Distance to result | 78 plies from the start (the theoretical win takes 78 moves) |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2009 | standard game | second player wins | Strong | Tetsurō Tanaka | [source](https://ipsj.ixsq.nii.ac.jp/records/62415) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [dobutsu (Clausecker)](../engines/clausecker-dobutsu.md) (engine): perfect play, [source](https://github.com/clausecker/dobutsu)

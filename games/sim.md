@@ -20,14 +20,6 @@ Second player wins with perfect play (misère/avoidance: completing a monochroma
 | State space | 14,348,907 |
 | Distance to result | at most 15 plies (the 15 edges of K6); a monochromatic triangle is forced by move 15 at the latest since R(3,3)=6 |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 1999 | standard game | second player wins | Strong | Ernest Mead, Alexander Rosa & Charlotte Huang | [source](https://arxiv.org/abs/cs/9911004) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## References
 
 - [Wolfgang Slany, 'Graph Ramsey Games' (1999), arXiv:cs/9911004 - strongly/ultra-strongly solves Sim (Sections 7.1-7.2)](https://arxiv.org/abs/cs/9911004)

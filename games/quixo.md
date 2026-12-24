@@ -18,14 +18,6 @@ Neither player can force a win from the empty board; perfect play continues inde
 | State space | 847,288,609,443 |
 | Evidence | preprint |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2020 | standard game | draw | Strong | Satoshi Tanaka, François Bonnet, Sébastien Tixeuil and Yasumasa Tamura | [source](https://arxiv.org/abs/2007.15895v1) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## References
 
 - [Quixo Is Solved (arXiv:2007.15895v1, 31 July 2020)](https://arxiv.org/abs/2007.15895v1)

@@ -18,14 +18,6 @@ First player wins whenever the nim-sum (XOR of heap sizes) of the starting posit
 | Source | [Bouton 1901](https://www.jstor.org/stable/1967631) |
 | Board | Several heaps (piles) of counters; players alternately remove one or more counters from a single heap. Classic three-heap demonstration uses heaps of 3, 5, 7. |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 1901 | standard game | first player wins | Strong | Charles L. Bouton | [source](https://www.jstor.org/stable/1967631) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## References
 
 - [Charles L. Bouton, "Nim, A Game with a Complete Mathematical Theory," Annals of Mathematics (2nd series) 3:35-39, 1901-1902 (JSTOR 1967631)](https://www.jstor.org/stable/1967631)

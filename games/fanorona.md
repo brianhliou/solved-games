@@ -19,14 +19,6 @@ Draw under optimal play from the standard starting position (White moves first)
 | Board | 5x9 (Fanoron-Tsivy), 45 intersections of lines; 22 pieces per side at start |
 | State space | 10²¹ |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2007 | standard game | draw | Weak | Maarten P. D. Schadd, Mark H. M. Winands, Jos W. H. M. Uiterwijk, H. Jaap van den Herik, Maurice H. J. Bergsma | [source](https://dke.maastrichtuniversity.nl/m.winands/documents/Fanorona.pdf) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## References
 
 - [M.P.D. Schadd, M.H.M. Winands, J.W.H.M. Uiterwijk, H.J. van den Herik, M.H.J. Bergsma — Best Play in Fanorona Leads to Draw (New Mathematics and Natural Computation, 2008)](https://dke.maastrichtuniversity.nl/m.winands/documents/Fanorona.pdf)

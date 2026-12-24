@@ -17,14 +17,6 @@ The second player can force a win from the standard starting position.
 | Board | 6 columns × 5 rows; each player starts with two rows of pawns |
 | Evidence | refereed |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2011 | 6×5 | second player wins | Weak | Abdallah Saffidine, Nicolas Jouandeau and Tristan Cazenave | [source](https://www.lamsade.dauphine.fr/~cazenave/papers/solving.pdf) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 <a id="open-breakthrough-8x8"></a>
 
 ## Open problem: Breakthrough (8×8)

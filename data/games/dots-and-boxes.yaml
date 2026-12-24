@@ -39,14 +39,13 @@ sources:
     url: "https://cdn.aaai.org/ojs/8144/8144-13-11671-1-2-20201228.pdf"
   - title: "Barker & Korf, \"Solving 4x5 Dots-And-Boxes,\" Proc. AAAI-11 (short paper; 4x5 is a tie)"
     url: "https://cdn.aaai.org/ojs/8046/8046-13-11574-1-2-20201228.pdf"
-  - title: "David Wilson, Dots-and-Boxes Analysis Results (per-board margin tables: 3x3 = -3, 4x4 = 0, 5x5 = +1)"
-    url: "https://wilson.engr.wisc.edu/boxes/results.shtml"
+  - title: "David Wilson, Dots-and-Boxes Analysis Results (per-board margin tables: 3x3 = -3, 4x4 = 0, 5x5 = +1); archived copy, the original site is gone"
+    url: "https://web.archive.org/web/20220819161638/https://wilson.engr.wisc.edu/boxes/results.shtml"
   - title: "5x5 Dots and Boxes solved (BoardGameGeek discussion, secondary)"
     url: "https://boardgamegeek.com/thread/1105496/5x5-dots-and-boxes-solved"
   - title: "Dots and boxes — Wikipedia (secondary)"
     url: "https://en.wikipedia.org/wiki/Dots_and_boxes"
 resources:
-  explorer: "https://wilson.engr.wisc.edu/boxes/results.shtml"
   writeup: "https://groups.google.com/g/rec.games.abstract/c/-z5Y9JRlZJ8"
 notes: |
   Dots and Boxes (M. E. Lucas's 1889 "La Pipopipette") is an impartial scoring

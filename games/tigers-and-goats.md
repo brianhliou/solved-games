@@ -19,14 +19,6 @@ Draw under optimal play from the standard start (4 tigers on the corners, Goat t
 | Board | 5x5 grid of 25 points connected by horizontal, vertical and diagonal lines (Bagh-Chal board). Asymmetric: 4 tigers (start on the 4 corner points) face up to 20 goats. Goat moves first. |
 | Game tree | 10⁴¹ |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2007 | standard game | draw | Weak | Lim Yew Jin and Jürg Nievergelt | [source](https://web.archive.org/web/20090325093223if_/http://www.yewjin.com/papers/PhDThesisLimYewJin.pdf) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [GamesmanUni](../engines/gamesmanuni.md) (solver): perfect play, [source](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2023/Archive/EECS-2023-186.pdf)

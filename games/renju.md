@@ -21,14 +21,6 @@ Black (the first player) wins with perfect play, despite the forbidden-move rest
 | Game tree | 10⁷⁰ |
 | Distance to result | 47-ply winning line published (1. h8 ... 47. l10); iterative-deepening threat-sequence search reaching up to 17 plies of forced threats |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2000 | standard game | first player wins | Weak | János Wágner & István Virág | [source](https://journals.sagepub.com/doi/abs/10.3233/ICG-2001-24104) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [AlphaGomoku (Kozarzewski)](../engines/alphagomoku.md) (engine): competition result, [source](https://gomocup.org/results/gomocup-result-2026/)

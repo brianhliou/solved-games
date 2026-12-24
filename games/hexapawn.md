@@ -21,14 +21,6 @@ Black (second player) wins with perfect play
 | Board | 3x3 (standard); generalizes to n x m rectangular boards (e.g. 4x4 'octopawn') |
 | Distance to result | Example winning line for Black: 1.b2 axb2 2.cxb2 c2 3.a2 c1# (6 plies, three White moves) |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 1962 | standard game | second player wins | Strong | Martin Gardner | [source](https://people.csail.mit.edu/brooks/idocs/GardnerHexapawn.pdf) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## References
 
 - [Martin Gardner, 'Mathematical Games: How to build a game-learning machine and teach it to play and to win', Scientific American, March 1962 (Hexapawn / HER matchbox robot)](https://people.csail.mit.edu/brooks/idocs/GardnerHexapawn.pdf)

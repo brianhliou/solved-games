@@ -60,6 +60,10 @@ _Superseded rows stay in the table._
 
 - [game-solver — generic retrograde engine (the game-solver repository); Y is a plugin (engine/src/games/y.rs), solved and tested in CI.](https://github.com/brianhliou/game-solver)
 
+**Explorers**
+
+- [Y explorer, sides 3–5: every move labelled win or loss](https://solvedgames.brianhliou.com/families/y/)
+
 ## Notes
 
 Y is a connection game on a triangular grid. Players place stones in turn, and

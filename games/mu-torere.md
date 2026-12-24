@@ -20,14 +20,6 @@ Draw under optimal play from the standard start (authentic Rulesets D and E); no
 | Source | [Ascher 1987](https://doi.org/10.1080/0025570X.1987.11977281) |
 | Board | Eight-pointed star: 8 outer points (kewai) arranged in a ring, each joined to its two neighbours and to a central point (pūtahi); 9 cells total. Four pieces per player, placed on the eight outer points (the centre starts empty). |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 1987 | standard game | draw | Strong | Marcia Ascher | [source](https://doi.org/10.1080/0025570X.1987.11977281) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## References
 
 - [Marcia Ascher — Mu Torere: An Analysis of a Maori Game (Mathematics Magazine 60(2), 90-100, 1987) [foundational analysis; Straffin's full game-tree expansion shows the correct starting rule is what prevents a forced first-move win]](https://doi.org/10.1080/0025570X.1987.11977281)
@@ -38,10 +30,6 @@ _One row, derived from the record's year, solver and primary source; no fuller h
 - [Mū tōrere — Wikipedia](https://en.wikipedia.org/wiki/M%C5%AB_t%C5%8Drere)
 
 ## Resources
-
-**Explorers**
-
-- <https://gamescrafters.berkeley.edu/games.php?game=mutorere>
 
 **Write-ups**
 

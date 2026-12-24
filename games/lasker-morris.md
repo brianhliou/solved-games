@@ -19,14 +19,6 @@ Draw with perfect play — the initial position is a draw if both sides play cor
 | Board | Nine Men's Morris board (24 points / intersections, no diagonals); 10 men per player (both Stahlhacke's headline 136-billion-position database and Gévay & Danner solve the ten-men variant, per Lasker's "nine or better ten") |
 | Distance to result | Maximal win is 171 full moves (the deepest forced win for White-to-move in the database, per Stahlhacke 2003) |
 
-## Solution history
-
-| Date | Size or opening | Result | Strength | Credit | Source |
-|---|---|---|---|---|---|
-| 2003 | standard game | draw | Strong | Peter Stahlhacke | [source](https://althofer.de/stahlhacke-lasker-morris-2003.pdf) |
-
-_One row, derived from the record's year, solver and primary source; no fuller history is recorded yet._
-
 ## Engines
 
 - [Malom](../engines/malom.md) (solver): perfect play, [source](https://arxiv.org/abs/1408.0032)

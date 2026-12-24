@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218 218" width="218" height="218">
+<style>
+text { font: 600 18px -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; text-anchor: middle }
+.l { fill: #f0ece2 } .d { fill: #c9bfa8 } .h { fill: #5b9b5b; fill-opacity: .55 }
+.w { fill: #fff; stroke: #1f2328; stroke-width: 1.5 } .wt { fill: #1f2328 }
+.b { fill: #1f2328; stroke: #fff } .bt { fill: #fff }
+.c { font-size: 13px; font-weight: 400; fill: #59636e }
+@media (prefers-color-scheme: dark) { .l { fill: #8d8574 } .d { fill: #675f50 } .c { fill: #9198a1 } }
+</style>
+<rect class="l" x="22" y="4" width="48" height="48"/>
+<rect class="d" x="70" y="4" width="48" height="48"/>
+<rect class="l" x="118" y="4" width="48" height="48"/>
+<rect class="d" x="166" y="4" width="48" height="48"/>
+<rect class="d" x="22" y="52" width="48" height="48"/>
+<rect class="l" x="70" y="52" width="48" height="48"/>
+<rect class="d" x="118" y="52" width="48" height="48"/>
+<rect class="l" x="166" y="52" width="48" height="48"/>
+<rect class="l" x="22" y="100" width="48" height="48"/>
+<rect class="d" x="70" y="100" width="48" height="48"/>
+<rect class="l" x="118" y="100" width="48" height="48"/>
+<rect class="d" x="166" y="100" width="48" height="48"/>
+<rect class="d" x="22" y="148" width="48" height="48"/>
+<rect class="l" x="70" y="148" width="48" height="48"/>
+<rect class="d" x="118" y="148" width="48" height="48"/>
+<rect class="l" x="166" y="148" width="48" height="48"/>
+<rect class="h" x="22" y="148" width="48" height="48"/><rect class="h" x="70" y="100" width="48" height="48"/><rect class="h" x="118" y="52" width="48" height="48"/><rect class="h" x="166" y="4" width="48" height="48"/>
+<circle class="w" cx="46" cy="172" r="17"/><text class="wt" x="46" y="178.5">R</text>
+<circle class="w" cx="94" cy="124" r="17"/><text class="wt" x="94" y="130.5">P</text>
+<circle class="w" cx="142" cy="76" r="17"/><text class="wt" x="142" y="82.5">N</text>
+<circle class="w" cx="190" cy="28" r="17"/><text class="wt" x="190" y="34.5">B</text>
+<circle class="b" cx="46" cy="28" r="17"/><text class="bt" x="46" y="34.5">R</text>
+<circle class="b" cx="190" cy="124" r="17"/><text class="bt" x="190" y="130.5">N</text>
+<circle class="b" cx="94" cy="76" r="17"/><text class="bt" x="94" y="82.5">P</text>
+<text class="c" x="46" y="212">a</text><text class="c" x="11" y="177">1</text>
+<text class="c" x="94" y="212">b</text><text class="c" x="11" y="129">2</text>
+<text class="c" x="142" y="212">c</text><text class="c" x="11" y="81">3</text>
+<text class="c" x="190" y="212">d</text><text class="c" x="11" y="33">4</text>
+</svg>
