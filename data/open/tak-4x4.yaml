@@ -9,20 +9,29 @@ barrier:
 barrier_detail: >
   Stacks make positions hard to hash and the 4×4 state space is not known.
   Measure a sample before estimating the solve.
-cite: "Marrow 2025"
+cite: "Achiam 2016; Marrow 2025"
 evidence: preprint
 sources:
-  - title: "Joseph Marrow, \"The 3×3 Solution to the Game of Tak\", arXiv:2509.05844 (2025-09-06): 3×3 is a first-player forced win. The abstract names no larger board; the paper notes that much Tak analysis is unpublished, on forums."
+  - title: "Joseph Marrow, \"The 3×3 Solution to the Game of Tak\", arXiv:2509.05844 (2025-09-06): 3×3 is a first-player forced win from any starting position. Solves the openings Achiam left out and reproduces Achiam's solution in an appendix. The abstract names no larger board; the paper notes that much Tak analysis is unpublished, on forums."
     url: "https://arxiv.org/abs/2509.05844"
     date: "2025-09-06"
+    primary: true
+  - title: "Joshua Achiam, \"Solution to 3x3 Tak: Opening by Putting Black in a Corner\" (2016-05-10): a first-player forced win when White opens by placing Black's stone in a corner, by expert play for the first moves and computer search for the rest."
+    url: "https://github.com/jachiam/tak-ai/blob/master/3x3/black-in-corner/black-in-corner-soln.md"
+    date: "2016-05-10"
     primary: true
 absence_search:
   - date: "2026-10-17"
     looked_for: "web searches \"Tak 4x4 solved\" and \"Tak 5x5 solved\""
     found: "no solver or result for 4×4 or 5×5"
 history:
+  - date: "2016-05-10"
+    size_or_opening: "3×3, Black started in a corner"
+    result: "first player (White) forced win"
+    credit: "Joshua Achiam"
+    url: "https://github.com/jachiam/tak-ai/blob/master/3x3/black-in-corner/black-in-corner-soln.md"
   - date: "2025-09-06"
-    size_or_opening: "3×3"
+    size_or_opening: "3×3, every other starting position"
     result: "first player (White) forced win"
     credit: "Joseph Marrow"
     url: "https://arxiv.org/abs/2509.05844"
