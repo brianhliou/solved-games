@@ -121,7 +121,7 @@
 
 - date: "2025-09-06"
   id: tak-3x3
-  what: "3×3 Tak is a first-player forced win from every starting position, completing Joshua Achiam's 2016 solution of the corner opening"
+  what: "3×3 Tak is a first-player forced win from every starting position, extending Joshua Achiam's 2016 solution, which opens in a corner"
   credit: "Joseph Marrow"
   url: "https://arxiv.org/abs/2509.05844"
   labels: [solved, preprint]

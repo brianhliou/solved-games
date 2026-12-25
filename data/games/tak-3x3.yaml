@@ -14,8 +14,8 @@ strength: weak
 method:
   - alpha-beta-search
   - knowledge-based
-year: 2025
-solved_by: "Joshua Achiam (2016, Black started in a corner); Joseph E. Marrow (2025, every other start)"
+year: 2016
+solved_by: "Joshua Achiam (2016); extended to every starting position by Joseph E. Marrow (2025)"
 cite: "Achiam 2016; Marrow 2025"
 verified: true
 evidence: preprint
@@ -48,7 +48,9 @@ notes: |
   for the rest. The longest line runs 15 plies. Achiam notes that starting
   Black in a corner wins but is not the fastest win.
 
-  Marrow solves the starting positions that Achiam left out and repeats
+  White chooses where Black's first stone goes, and Achiam answers every Black
+  reply to the corner, so the 2016 result settles the game under the usual
+  rules. Marrow solves the starting positions that Achiam left out and repeats
   Achiam's solution in an appendix, so White wins wherever the first two
   stones go.
 

@@ -25,7 +25,7 @@ New results, corrections and re-checks, newest first, with credit.
 
 - **2025-11-10** · [Kōnane (8×7 and 8×8)](../games/konane.md): Kōnane weakly solved on all boards up to 7×7 and strongly up to 6×6; 8×7 and 8×8 stopped at a 21-day limit · Benedikt Siefke · [source](https://doc.neuro.tu-berlin.de/bachelor/2026-02-23-BA-BenediktSiefke.pdf) · _partial, thesis_
 - **2025-11** · [Pylos](../games/pylos.md): Pylos strongly solved under three rule sets; the second player wins under each · Yuki Sanno, Atsuya Yamamoto and Kunihito Hoki · [source](https://doi.org/10.1177/13896911261418683) · _solved, unverified_
-- **2025-09-06** · [Tak (3×3)](../games/tak-3x3.md): 3×3 Tak is a first-player forced win from every starting position, completing Joshua Achiam's 2016 solution of the corner opening · Joseph Marrow · [source](https://arxiv.org/abs/2509.05844) · _solved, preprint_
+- **2025-09-06** · [Tak (3×3)](../games/tak-3x3.md): 3×3 Tak is a first-player forced win from every starting position, extending Joshua Achiam's 2016 solution, which opens in a corner · Joseph Marrow · [source](https://arxiv.org/abs/2509.05844) · _solved, preprint_
 - **2025-07-01** · [Connect Four](../games/connect-four.md): Complete win, draw and loss table for every Connect Four position, built in 47 hours on one processor core (89.6 GB) · Markus Böck · [source](https://arxiv.org/abs/2507.05267) · _solved, preprint_
 
 ## 2024

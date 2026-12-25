@@ -12,7 +12,7 @@
 | [Hex (7×7)](../games/hex-7x7.md) | First player wins | Weak | Strategy-stealing | 2003 | [Yang et al. 2003](https://webdocs.cs.ualberta.ca/~hayward/papers/solving7x7hex.pdf) |
 | [Lines of Action (6×6)](../games/lines-of-action-6x6.md) | First player wins | Weak | Proof-number search | 2008 | [Winands 2008](https://dke.maastrichtuniversity.nl/m.winands/documents/LoaNote.pdf) |
 | [Hex (9×9, all openings)](../games/hex-9x9.md) | First player wins | Weak | Depth-first PNS | 2012 | [Pawlewicz et al. 2012](https://webdocs.cs.ualberta.ca/~hayward/papers/pawlhayw.pdf) |
-| [Tak (3×3)](../games/tak-3x3.md) | First player wins | Weak | Alpha Beta Search | 2025 | [Achiam 2016; Marrow 2025](https://arxiv.org/abs/2509.05844) |
+| [Tak (3×3)](../games/tak-3x3.md) | First player wins | Weak | Alpha Beta Search | 2016 | [Achiam 2016; Marrow 2025](https://arxiv.org/abs/2509.05844) |
 | [Y (side 6)](../games/y.md) | First player wins | Strong | Retrograde analysis | 2026 | [Liou 2026](https://github.com/brianhliou/game-solver/blob/447f644826998390e3fd9b494e5944a6bdc5e64f/README.md)\* |
 
 \* Self-archived: the result is available only from its authors (a repository, a post, a deposit), not yet refereed, formally verified or reproduced by someone else. The mark comes off when one of those happens. It applies to this repo's own results too.

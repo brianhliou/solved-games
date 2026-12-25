@@ -11,8 +11,8 @@ First player (White) wins from every starting position
 | Result | First player wins |
 | Strength | Weak |
 | Method | Alpha Beta Search, Knowledge-based |
-| Year | 2025 |
-| Solved by | Joshua Achiam (2016, Black started in a corner); Joseph E. Marrow (2025, every other start) |
+| Year | 2016 |
+| Solved by | Joshua Achiam (2016); extended to every starting position by Joseph E. Marrow (2025) |
 | Source | [Achiam 2016; Marrow 2025](https://arxiv.org/abs/2509.05844) |
 | Board | 3×3, 10 stones a side, no capstones |
 | Evidence | preprint |
@@ -77,7 +77,9 @@ Achiam chose the first few moves by expert play and used an alpha-beta search
 for the rest. The longest line runs 15 plies. Achiam notes that starting
 Black in a corner wins but is not the fastest win.
 
-Marrow solves the starting positions that Achiam left out and repeats
+White chooses where Black's first stone goes, and Achiam answers every Black
+reply to the corner, so the 2016 result settles the game under the usual
+rules. Marrow solves the starting positions that Achiam left out and repeats
 Achiam's solution in an appendix, so White wins wherever the first two
 stones go.
 
