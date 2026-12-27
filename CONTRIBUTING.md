@@ -16,6 +16,9 @@ citable source: a peer-reviewed paper, a thesis, or a solver with published
 verification. "Widely believed" results wait until someone has actually computed
 or proven them.
 
+A variant needs to be one people already play or study. A variant made up to be
+solved stays out, even when the solve is correct and public.
+
 An unsolved game belongs on the open list (`data/open/<id>.yaml`) only when a
 published partial result exists and the next target is named: a board size, an
 opening, a rule set. A game that is merely unsolved stays out.
