@@ -29,7 +29,8 @@ One YAML file per solved game, at `games/<id>.yaml`.
 | `verified` | yes | bool; true once checked against the primary source |
 | `sources` | yes | list of `{title, url}`; primary source first |
 | `resources` | no | `{tablebase, code, explorer, writeup}`, each a list of `{title, url}` |
-| `evidence` | no | `refereed` \| `preprint` \| `thesis` \| `self-archived`. `self-archived` (available only from its authors: a repository, a post, a deposit; not refereed, formally verified or replayed by someone else) puts a `*` on the README citation. Unset means not yet classified. |
+| `evidence` | no | `refereed` \| `preprint` \| `thesis` \| `self-archived` \| `reproduced`. `self-archived` (available only from its authors: a repository, a post, a deposit; not refereed, formally verified or replayed by someone else) puts a `*` on the README citation. `reproduced` is a self-archived result that someone else has since solved again with their own program; it needs `reproduced_by` and carries no `*`. Unset means not yet classified. |
+| `reproduced_by` | with `reproduced` | list of `{date, who, how, url}`: who solved it again, how independent the check was, and a link to code anyone can run |
 | `history` | no | list of dated results, one per board size or opening: `{date, size_or_opening, result, strength?, credit, url}` (same shape as on open entries, below) |
 | `notes` | no | anything that doesn't fit a field |
 

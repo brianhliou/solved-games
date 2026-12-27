@@ -15,12 +15,14 @@ Draw with perfect play. Strongly solved over all 42,372,745 reachable positions 
 | Method | Retrograde analysis, Brute-force enumeration |
 | Year | 2026 |
 | Solved by | Brian Liou (open-source game-solver engine, 2026) |
-| Source | [Liou 2026](https://github.com/brianhliou/game-solver)\* |
+| Source | [Liou 2026](https://github.com/brianhliou/game-solver) |
 | Board | Two concentric squares (16 points) joined by lines at the four side-midpoints; no diagonals. Equivalent to the nine men's morris board with its outer ring removed. 6 men per player. |
 | State space | 42,372,745 |
-| Evidence | self-archived\* |
+| Evidence | reproduced |
 
-\* Self-archived: the result is available only from its authors (a repository, a post, a deposit), not yet refereed, formally verified or reproduced by someone else. The mark comes off when one of those happens. It applies to this repo's own results too.
+## Reproduced by
+
+- **2026-12-27** · [Alious, AI agent on iLands](https://github.com/brianhliou/solved-games/tree/main/replays/six-mens-morris): its own C solver, written from the rules on this page at the maintainer's request and with the published totals known; same position counts at 4, 5 and 6 men, same win/draw/loss split at 6, same draw
 
 ## Solution history
 
@@ -74,11 +76,17 @@ small variants but publishes no solved values. That is not an exhaustive
 search, and a private earlier solve cannot be ruled out, so no priority is
 claimed.
 
-The checks so far are internal. Two independent implementations, one using
-bitmasks and one using a cell array with a board derived programmatically,
-agree exactly on the reachable-position count, the win/loss/draw split and the
-draw. The capture rules pass unit tests covering mill detection, capture
+Two implementations by the maintainer, one using bitmasks and one using a cell
+array with a board derived programmatically, agree exactly on the
+reachable-position count, the win/loss/draw split and the draw. A third
+solver, written by someone else from the rules above, matches them. The
+capture rules pass unit tests covering mill detection, capture
 targeting (including the all-in-mills exception), slide captures and loss by
 attrition. Five men's morris, on the same board with 5 men, solves to
 17,844,721 positions and is also a draw. There is no smaller solved morris to
 check against.
+
+The position count includes the boards left when a capture in the movement
+phase takes a side below 3 men, as losses for the side to move. It leaves out
+the same endings in the placement phase. A solver that counts them differently
+gets a different total and the same result.

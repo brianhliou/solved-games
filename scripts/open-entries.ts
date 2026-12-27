@@ -15,6 +15,8 @@ export const MAX_AGE_DAYS = 90
 export const OPEN_STATUSES = ['open', 'partially-solved', 'solved-smaller-board'] as const
 export const BARRIERS = ['compute', 'storage', 'memory', 'branching', 'algorithmic'] as const
 export const EVIDENCE = ['refereed', 'preprint', 'thesis', 'self-archived'] as const
+/** A solved game can also be `reproduced`: self-archived, then solved again by someone else. */
+export const GAME_EVIDENCE = [...EVIDENCE, 'reproduced'] as const
 export const STRENGTHS = ['ultra-weak', 'weak', 'strong'] as const
 export const GENRES = [
   'alignment', 'morris', 'connection', 'mancala', 'race', 'capture', 'chess',
@@ -215,8 +217,18 @@ export function validateProgress(lines: any[], knownIds: Set<string>): string[] 
 export function validateGameExtras(g: any, file: string): string[] {
   const errors: string[] = []
   const where = `data/games/${file}`
-  if (g?.evidence !== undefined && !(EVIDENCE as readonly string[]).includes(g.evidence))
-    errors.push(`${where}: evidence must be one of ${EVIDENCE.join(', ')}`)
+  if (g?.evidence !== undefined && !(GAME_EVIDENCE as readonly string[]).includes(g.evidence))
+    errors.push(`${where}: evidence must be one of ${GAME_EVIDENCE.join(', ')}`)
+  const by = g?.reproduced_by
+  if (g?.evidence === 'reproduced' && (!Array.isArray(by) || by.length === 0))
+    errors.push(`${where}: evidence "reproduced" needs a reproduced_by row`)
+  if (by !== undefined && !Array.isArray(by)) errors.push(`${where}.reproduced_by must be a list`)
+  for (const [i, r] of (Array.isArray(by) ? by : []).entries()) {
+    const at = `${where}.reproduced_by[${i}]`
+    if (!r || !PARTIAL_DATE.test(String(r.date))) errors.push(`${at}.date must be YYYY, YYYY-MM or YYYY-MM-DD`)
+    for (const k of ['who', 'how'] as const) if (!r || !isStr(r[k])) errors.push(`${at}.${k} is required`)
+    if (!r || !isUrl(r.url)) errors.push(`${at}.url must be an http(s) URL`)
+  }
   checkHistory(where, g?.history, errors, false)
   return errors
 }

@@ -5,7 +5,14 @@
 #
 # Fields: date (YYYY, YYYY-MM or YYYY-MM-DD), id (a data/games or data/open
 # record), what, credit, url, labels (optional: solved, partial, correction,
-# unverified, self-archived, preprint, thesis).
+# unverified, self-archived, preprint, thesis, reproduced).
+
+- date: "2026-12-27"
+  id: six-mens-morris
+  what: "Six men's morris solved again by a separate program: the same draw over the same 42,372,745 positions, so the entry loses its asterisk"
+  credit: "Alious, AI agent on iLands"
+  url: "https://github.com/brianhliou/solved-games/tree/main/replays/six-mens-morris"
+  labels: [reproduced]
 
 - date: "2026-12-20"
   id: chinese-checkers-2p

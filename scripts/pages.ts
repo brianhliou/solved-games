@@ -57,7 +57,9 @@ export interface Game {
   solved_by: string
   cite?: string
   verified: boolean
-  evidence?: 'refereed' | 'preprint' | 'thesis' | 'self-archived'
+  evidence?: 'refereed' | 'preprint' | 'thesis' | 'self-archived' | 'reproduced'
+  // Who solved it again with their own program; required when `evidence` is `reproduced`.
+  reproduced_by?: { date: string; who: string; how: string; url: string }[]
   history?: HistoryRow[]
   sources: Source[]
   resources?: Partial<Record<'tablebase' | 'code' | 'explorer' | 'writeup', Links>>
@@ -390,6 +392,9 @@ function gamePage(g: Game, ix: Index): string {
   if (g.evidence) facts.push(['Evidence', g.evidence + mark(g.evidence)])
   out.push('| | |', '|---|---|', ...facts.map(([k, v]) => `| ${k} | ${k === 'Source' ? v : cell(v)} |`), '')
   if (g.evidence === 'self-archived') out.push(ASTERISK_NOTE, '')
+  if (g.reproduced_by?.length) {
+    out.push('## Reproduced by', '', ...g.reproduced_by.map((r) => `- **${r.date}** · [${cell(r.who)}](${r.url}): ${cell(r.how)}`), '')
+  }
 
   out.push(...rulesSections(g))
 

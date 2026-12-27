@@ -16,7 +16,7 @@ import { dirname, join } from 'node:path'
 import { parse } from 'yaml'
 import { readFileSync } from 'node:fs'
 import {
-  MAX_AGE_DAYS, daysBetween, findStale, loadOpenEntries, staleness, validateOpenEntry,
+  MAX_AGE_DAYS, daysBetween, findStale, loadOpenEntries, staleness, validateGameExtras, validateOpenEntry,
 } from '../scripts/open-entries.ts'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
@@ -97,9 +97,24 @@ test('the real data fails once any entry is 91 days unchecked', () => {
 
 test('self-archived results carry the asterisk in the README', () => {
   const readme = readFileSync(join(ROOT, 'README.md'), 'utf8')
-  for (const id of ['y', 'six-mens-morris']) {
+  for (const id of ['y', 'tic-tac-chec']) {
     const g = parse(readFileSync(join(ROOT, 'data', 'games', `${id}.yaml`), 'utf8'))
     assert.equal(g.evidence, 'self-archived', id)
   }
   assert.match(readme, /\\\* Self-archived:/)
+})
+
+test('a reproduced result names who reproduced it, and loses the asterisk', () => {
+  const g = parse(readFileSync(join(ROOT, 'data', 'games', 'six-mens-morris.yaml'), 'utf8'))
+  assert.equal(g.evidence, 'reproduced')
+  assert.deepEqual(validateGameExtras(g, 'six-mens-morris.yaml'), [])
+  const page = readFileSync(join(ROOT, 'games', 'six-mens-morris.md'), 'utf8')
+  assert.doesNotMatch(page, /Self-archived:/)
+  assert.match(page, /## Reproduced by/)
+
+  // Planted failures: the claim with nobody named, and a row with no code link.
+  const bare = validateGameExtras({ ...g, reproduced_by: undefined }, 'x.yaml')
+  assert.ok(bare.some((e) => e.includes('needs a reproduced_by row')))
+  const noUrl = validateGameExtras({ ...g, reproduced_by: [{ date: '2026-12-27', who: 'A', how: 'B' }] }, 'x.yaml')
+  assert.ok(noUrl.some((e) => e.includes('url must be')))
 })

@@ -56,6 +56,8 @@ opening, a rule set. A game that is merely unsolved stays out.
    self-archived result (a repository, a post, a deposit nobody else has
    checked) gets a `*` in the README, including this repo's own results, until
    it is refereed, formally verified, or replayed by someone else.
+   A solved game that someone else has solved again takes `reproduced` instead,
+   with a `reproduced_by` row linking code anyone can run.
 4. If part of an entry could not be checked, say what in `unverified`; the
    README shows the tag.
 5. Re-checking an entry means reading its sources again and searching for newer
