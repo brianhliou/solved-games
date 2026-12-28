@@ -64,9 +64,9 @@ notes: |
   The smaller square boards are solved too: 1x1 and 5x5 are second-player wins,
   and 2x2, 3x3, 4x4, 6x6, 7x7, 8x8, 9x9 and 10x10 are first-player wins. 8x8 was
   solved by Breuker, Uiterwijk and van den Herik (2000, alpha-beta with
-  transposition tables, Theoretical Computer Science 230:195-206), 9x9 by the
-  same group shortly after with an improved program, and 10x10 by Nathan Bullock
-  (2002, ICGA Journal 25(2):67–84).
+  transposition tables, Theoretical Computer Science 230:195-206), 9x9
+  around 2000 with an improved version of Domi, the program that group
+  developed, and 10x10 by Nathan Bullock (2002, ICGA Journal 25(2):67–84).
 
   For rectangles, Lachmann, Moore and Rapaport ("Who Wins Domineering on
   Rectangular Boards?", More Games of No Chance, 2002) classified the winners

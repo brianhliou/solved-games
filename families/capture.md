@@ -23,7 +23,7 @@
 | Problem | Status | Next target | Latest result | Last checked |
 |---|---|---|---|---|
 | [Breakthrough (8×8)](../games/breakthrough-6x5.md#open-breakthrough-8x8) | Smaller board solved | The standard 8×8 starting position, with two rows of pawns per player | [Björnsson et al. 2026](https://journals.sagepub.com/doi/abs/10.1177/13896911261430592) (2026-03-25) | 2026-12-28 |
-| [International draughts (10×10)](../games/international-draughts-10x10.md) | Partially solved | every ending of five men against five men, no kings; 44.9% of its non-capture positions have an exact value | [Grimminck 2026](https://damforum.nl/viewtopic.php?p=149669) (2026-11-02)\* | 2026-12-28 |
+| [International draughts (10×10)](../games/international-draughts-10x10.md) | Partially solved | every ending of five men against five men, no kings; 44.9% of its non-capture positions have an exact value | [MichelG 2026](https://damforum.nl/viewtopic.php?p=149669) (2026-11-02)\* | 2026-12-28 |
 | [Kōnane (8×7 and 8×8)](../games/konane.md) | Smaller board solved | 8×7: whether Black wins by opening in a corner, the one opening left | [Siefke 2025](https://doc.neuro.tu-berlin.de/bachelor/2026-02-23-BA-BenediktSiefke.pdf) (2025-11-10) | 2026-12-28 |
 
 ## Engines

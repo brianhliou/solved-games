@@ -54,13 +54,13 @@ New results, corrections and re-checks, newest first, with credit. The full log 
 - **2026-12-20** · [Chinese checkers (2 players, 6×6 board, 6 pieces each)](games/chinese-checkers-2p.md): Two-player Chinese checkers on the 6×6 board (6 pieces each) solved a second time: a first-player win, matching Nathan Sturtevant's 2019 result · David Y. Liu · [source](https://arxiv.org/abs/2612.35534) · _solved, preprint_
 - **2026-12-17** · [Go (6×6)](games/go-5x5.md#open-go-6x6): The first player wins 6×6 Go under positional superko by at least 4 points; the exact margin is open. First positional-superko values for 27 other boards · Sami Kharma and Florian Schintke · [source](https://arxiv.org/abs/2610.29414) · _partial, preprint_
 - **2026-12-15** · [Cercar la liebre](games/cercar-la-liebre.md): Cercar la liebre (Alfonso X, 1283) strongly solved in all 18 rule variants: a win for the hunters with 12 hunters, checked by an independent second program · Victor Hasim Elexpe Ahamri · [source](https://doi.org/10.5281/zenodo.25241831) · _solved, self-archived_
-- **2026-11-02** · [International draughts (10×10)](games/international-draughts-10x10.md): International draughts endings: exact values for 92% of five men v four men and 45% of five men v five men, not counting positions with a capture · Michel Grimminck · [source](https://damforum.nl/viewtopic.php?p=149669) · _partial, self-archived, unverified_
 - **2026-10-30** · [Royal Game of Ur](games/royal-game-of-ur.md): Royal Game of Ur strongly solved under the Finkel, Blitz and Masters rules: with perfect play the first player wins 51.54%, 50.41% and 50.48% of games · Jeroen Olieslagers and Padraig X. Lamont · [source](https://doi.org/10.1177/13896911261501817) · _solved_
 - **2026-07-14** · [Tic Tac Chec (4×4, original 1998 rules)](games/tic-tac-chec.md): Tic Tac Chec strongly solved under the original 1998 rules: a draw from the empty board over 2,476,597,610 indexed positions; the outbound-only pawn reading is also a draw · Brian Liou · [source](https://github.com/brianhliou/tic-tac-chec/releases/tag/tablebase-v1) · _solved, self-archived_
 - **2026-06-19** · [Y (side 6)](games/y.md): Y strongly solved for sides 1-6; the first player wins at every size and no position is a draw · Brian Liou · [source](https://github.com/brianhliou/game-solver) · _solved, self-archived_
 - **2026-06-18** · [Six men's morris](games/six-mens-morris.md): Six men's morris strongly solved: a draw over 42,372,745 reachable positions (no flying) · Brian Liou · [source](https://github.com/brianhliou/game-solver) · _solved, self-archived_
+- **2026-06-12** · [Micro Shogi (4×5)](games/micro-shogi.md): Micro Shogi reduced game with king, pawn and gold a side solved: a draw over 869,287,068 positions; the full game is open · Brian Liou · [source](https://brianhliou.com/posts/micro-shogi/) · _partial, self-archived_
 
-[All 29 entries](pages/progress.md)
+[All 28 entries](pages/progress.md)
 <!-- END GENERATED:recent-progress -->
 
 ## Guides

@@ -11,14 +11,14 @@
 | | |
 |---|---|
 | Status | Partially solved (unverified) |
-| Solved so far | 12 three-move openings solved in a 2010 paper and 12 in a 2013 paper, including Mickey Mouse, a win for Black; how far the two sets overlap is not stated |
+| Solved so far | 12 three-move openings solved in a 2010 paper and 12 openings in a 2013 paper, including Mickey Mouse, a win for Black; how far the two sets overlap is not stated |
 | Next target | the value of the game from Black's first stone at the centre, covering every White reply |
 | Barrier | branching, compute, algorithmic: Placing two stones per turn creates many candidate pairs. Relevance zones cut down the replies a proof has to search, but the published proofs cover selected openings. In 2010 Wu and Lin still could not solve tens of common openings, many of which experts believed to be well balanced, and wrote that whether 19×19 Connect6 will be solved is unknown. |
 | Latest result | [Wu et al. 2013](https://ir.lib.nycu.edu.tw/handle/11536/21399/1/11536-21399-1.pdf) (2013-03) |
 | Last checked | 2026-12-28 |
 | Record | [data/open/connect6.yaml](../data/open/connect6.yaml) |
 
-**Unverified:** The 2013 paper does not name the winner of each opening. The 2010 conference paper could not be opened, and is described here from the 2013 journal paper. Pages 194–200 of Wu and Lin's 2010 paper were not reread on 2026-12-28. No source names the next target; it is this list's own framing of what solving the game requires.
+**Unverified:** The 2013 paper does not name the winner of each opening. The 2010 conference paper could not be opened, and is described here from the 2013 journal paper. No source names the next target; it is this list's own framing of what solving the game requires.
 
 Searches for newer work:
 
@@ -29,9 +29,9 @@ Searches for newer work:
 
 | Date | Size or opening | Result | Strength | Credit | Source |
 |---|---|---|---|---|---|
-| 2010 | 19×19, 12 three-move openings among up to 65 positions solved | solved by job-level proof-number search with relevance zones; ten of the 12 could not be solved by the simpler VCDT-for-null scheme, and six of those ten are shown as wins for Black, including Mickey Mouse and the straight opening | — | I-Chen Wu and Ping-Hung Lin | [source](https://ir.lib.nycu.edu.tw/handle/11536/32262/1/11536-32262-1.pdf) |
+| 2010 | 19×19, 12 three-move openings among 65 positions solved | solved by relevance-zone-oriented proof (RZOP) search together with job-level proof-number search; ten of the 12 could not be solved by the simpler VCDT-for-null scheme, and six of those ten are shown as wins for Black, including Mickey Mouse and the straight opening | — | I-Chen Wu and Ping-Hung Lin | [source](https://ir.lib.nycu.edu.tw/handle/11536/32262/1/11536-32262-1.pdf) |
 | 2010 | 19×19, 35 benchmark positions, ten of them three-move openings | solved by job-level proof-number search on a desktop grid, as described in the 2013 journal paper | — | I-Chen Wu, Hung-Hsuan Lin, Ping-Hung Lin, Der-Johng Sun, Yi-Chih Chan and Bo-Ting Chen | [source](https://ir.lib.nycu.edu.tw/handle/11536/21399/1/11536-21399-1.pdf) |
-| 2013 | 19×19, 12 three-move openings | ten from the 35-position benchmark, and two solved after the 2010 conference paper in about 7 and 35 hours on 16 cores | — | I-Chen Wu, Hung-Hsuan Lin, Der-Johng Sun, Kuo-Yuan Kao, Ping-Hung Lin, Yi-Chih Chan and Po-Ting Chen | [source](https://ir.lib.nycu.edu.tw/handle/11536/21399/1/11536-21399-1.pdf) |
+| 2013 | 19×19, 12 openings | ten three-move openings from the 35-position benchmark, and two more openings solved after the 2010 conference paper in about 7 and 35 hours on 16 cores | — | I-Chen Wu, Hung-Hsuan Lin, Der-Johng Sun, Kuo-Yuan Kao, Ping-Hung Lin, Yi-Chih Chan and Po-Ting Chen | [source](https://ir.lib.nycu.edu.tw/handle/11536/21399/1/11536-21399-1.pdf) |
 
 _Superseded rows stay in the table._
 
