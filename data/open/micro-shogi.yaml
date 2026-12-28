@@ -2,7 +2,7 @@ id: micro-shogi
 name: Micro Shogi (4×5)
 genre: shogi
 status: open
-solved_up_to: "Reduced-material sibling games only: king and pawn a side (457,993 canonical reachable positions) and king, pawn and gold a side (869,287,068), both draws from the start. For the full game, the Fairy-Stockfish wiki reports from an engine search that Sente wins with 1.G34, without claiming a proof"
+solved_up_to: "Reduced-material sibling games only: king and pawn a side (457,993 canonical reachable positions) and king, pawn and gold a side (869,287,068), both draws from the start; no proven value for the full game (an engine result that claims no proof is listed in the history)"
 next_target: "Full Micro Shogi (about 5×10^14 reachable positions), after a smaller distributed rehearsal"
 barrier:
   - compute
@@ -11,8 +11,9 @@ barrier:
 barrier_detail: >
   For a table of every position: reachable positions from the start are
   estimated at 3.0×10^14 to 6.2×10^14
-  (point estimate about 5×10^14). A dense-rank solver must index every
-  arrangement, about 3.9×10^15 slots after the left-right fold, so the working
+  (point estimate about 5×10^14). The size and cost figures are not on that
+  basis: a dense-rank solver must index every arrangement, about 3.9×10^15
+  slots after the left-right fold, and on that arrangement basis the working
   value table alone is about 1 PB, with about 660 to 1,200 core-years of compute
   and $40,000 to $70,000 on bare metal ($150,000 to $280,000 in the cloud).
   Memory was already the wall on the K+P+G rung: the stored-predecessor solver needed about 60.5 GiB on a 64 GB
@@ -58,7 +59,7 @@ history:
     url: "https://brianhliou.com/posts/micro-shogi/"
   - date: "2026-06-11"
     size_or_opening: "reduced game: king, pawn and gold a side"
-    result: "draw from the start; 606,922,331 wins, 142,074,547 losses, 120,290,190 draws for the side to move (869,287,068 canonical reachable positions), longest mate 155 plies; matched by the author's own dense-rank rerun on 2026-06-12"
+    result: "draw from the start; 606,922,331 wins, 142,074,547 losses, 120,290,190 draws for the side to move (869,287,068 canonical reachable positions), longest mate 155 plies; matched by the author's own dense-rank rerun, dated 2026-06-12/13 in the repository"
     credit: "Brian Liou"
     url: "https://brianhliou.com/posts/micro-shogi/"
 last_checked: "2026-12-28"
@@ -78,14 +79,16 @@ notes: >
   capture, which gives the same win and loss values. Neither source states a
   repetition rule, so positions unresolved after the win/loss fixpoint are
   draws, with no perpetual-check rule; whether to model orthodox shogi's
-  perpetual-check loss is left open. The spec marks two points as inferred
-  rather than stated: each piece's exact move, given only as the same as in
-  shogi, and that the King does not flip when it captures.
+  perpetual-check loss is left open. The spec lists one point as inferred,
+  that the King does not flip when it captures. It tags each piece's move as
+  standard: the sources say only that the pieces move as in shogi, so the spec
+  uses the usual shogi move for each.
   The Fairy-Stockfish wiki lists games the engine can solve in practice,
   without claiming a game-theoretical proof. Its rules for Micro Shogi differ
   from the solver's at least on repetition: the engine's current definition
-  starts from the same position but has a perpetual-check rule. That result
-  has not been checked here.
+  starts from the same position but sets a four-fold repetition rule and makes
+  perpetual check illegal, while the solver by default counts repetition as a
+  draw and has no perpetual-check rule. That result has not been checked here.
   The solved rungs are reduced games with fewer pieces on the same board and
   rules, not endgames of the real game, since drops recycle material; they
   give no value for Micro Shogi from the start. The post and the repository

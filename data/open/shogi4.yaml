@@ -14,7 +14,8 @@ barrier_detail: >
   1.6×10^13 to 3.2×10^13 reachable positions); at two bits a slot the value table is about 100 TB,
   or 50 TB after the left-right fold. From the measured 697 ns per edge out of
   cache on the 2.1-billion-position run, the full solve projects to 130 to 190
-  core-years. The post puts that at about $10,000 to $15,000 in cloud terms;
+  core-years in the README and the post; the repository's findings file also
+  gives a wider 60 to 190. The post puts the cost at about $10,000 to $15,000 in cloud terms;
   the repository's findings file says about $5,000 to $15,000 on bare metal and
   $15,000 to $50,000 in the cloud. A sharded external-memory design has been
   simulated on one machine for the small closed games, with the same results at

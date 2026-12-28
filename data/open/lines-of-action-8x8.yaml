@@ -56,8 +56,8 @@ notes: >
   third repetition, and require a pass when no move is available.
 
   Winands used two-level proof-number search, PN², which needs less memory
-  than the plain form. Most 6×6 games end with many pieces still on the board,
-  11 on average, so small endgame databases do not help much there. For 7×7
+  than the plain form. Terminal 6×6 positions have 11 pieces left on the board on
+  average, so small endgame databases do not help much there. For 7×7
   the paper looks to faster processors, parallel search, longer runs and better
   search; for 8×8 it says forward search alone is probably not enough, and that
   databases of at least 16 pieces would help.

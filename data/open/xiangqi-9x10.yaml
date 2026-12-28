@@ -9,8 +9,9 @@ barrier:
   - memory
 barrier_detail: >
   Material classes require the subgames reached by captures. Wu and Beal's
-  2002 results include a selected 10-piece class with 1,004,157,000 indexed
-  entries. Their retrograde algorithm reduces memory use, but larger classes
+  2002 paper gives a database size of 1,004,157,000 for one 10-piece ending:
+  king, advisor, elephant, cannon and pawn against king, two advisors and two
+  elephants. Their retrograde algorithm reduces memory use, but larger classes
   still require more positions to be indexed and evaluated. Repetition is
   not simply a draw: Felicity's README counts perpetual check and perpetual
   chase as losses, and the cloud database's documentation says its tables
@@ -22,9 +23,9 @@ unverified: >
   count is a row count of those pages on 2026-10-25, not repeated on
   2026-12-28. Completion dates and independent correctness of the tables are
   not established, and no source says that any piece count is covered
-  completely. Felicity's tables are checked by its own verifier. No source
-  names the next target; it is
-  this catalog's framing, by analogy with chess.
+  completely. Felicity's README says that its own
+  verifier works for xiangqi. No source names the next target; it is this
+  catalog's framing, by analogy with chess.
 sources:
   - title: "Chinese Chess Cloud Database, DTC endgame-table inventory; undated, checked 2026-10-25"
     url: "https://www.chessdb.cn/egtb_info.html"
@@ -36,7 +37,7 @@ sources:
   - title: "Ren Wu and Donald F. Beal, A Memory Efficient Retrograde Algorithm and Its Application To Chinese Chess Endgames, More Games of No Chance"
     url: "https://library.slmath.org/books/Book42/files/wu.pdf"
     date: "2002"
-  - title: "Nguyen Hong Pham, Felicity EGTB README: the xiangqi sets, their rules and what is verified"
+  - title: "Nguyen Hong Pham, Felicity EGTB README: the xiangqi sets and their rules"
     url: "https://github.com/nguyenpham/FelicityEgtb"
   - title: "phhnguyen, Why Felicity EGTB?, TalkChess: the three downloadable xiangqi sets"
     url: "https://talkchess.com/viewtopic.php?p=1000730"
@@ -77,7 +78,7 @@ history:
     url: "https://www.chessdb.cn/egtb_info.html"
   - date: "2026-12-10"
     size_or_opening: "endings with one attacking piece (rook, cannon, horse or pawn) against none, one against one, and two against none, with advisors and elephants"
-    result: "324, 666 and 810 endings, with exact distance to mate, released for download in Felicity EGTB 1.0; the README says all 666 one-against-one endings were generated and verified"
+    result: "324, 666 and 810 endings, with exact distance to mate, released for download in Felicity EGTB 1.0; the README says the program generates all 666 one-against-one endings"
     credit: "Nguyen Hong Pham"
     url: "https://talkchess.com/viewtopic.php?p=1000730"
 last_checked: "2026-12-28"
