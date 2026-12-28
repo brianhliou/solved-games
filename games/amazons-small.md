@@ -48,6 +48,7 @@ Searches for newer work:
 ## References
 
 - [J. Song and M. Müller, An Enhanced Solver for The Game of Amazons (preprint PDF), IEEE TCIAIG 7(1):16-27, 2015](https://webdocs.cs.ualberta.ca/~mmueller/ps/2014/2014-TCIAIG-amazons_solver-preprint.pdf)
+- [OpenAlex record of the same paper, with its abstract: the winner on each board except 4x4 (IEEE TCIAIG 7(1), pp. 16–27)](https://api.openalex.org/works/doi:10.1109/TCIAIG.2014.2309077)
 - [An Enhanced Solver for the Game of Amazons, IEEE Transactions on Computational Intelligence and AI in Games (IEEE Xplore)](https://ieeexplore.ieee.org/document/6766782/)
 - [J. Song, An Enhanced Solver for the Game of Amazons (MSc thesis, University of Alberta, 2013)](https://ualberta.scholaris.ca/items/6175488e-cf76-4e98-b51c-799cf1c9e9fc)
 - [M. Müller and T. Tegos, Experiments in Computer Amazons (2002)](https://library.slmath.org/books/Book42/files/muller.pdf)
@@ -74,14 +75,13 @@ strategy proved by the search tree, which is a weak solution; there is no
 tablebase of all reachable positions. The headline board is 5x6 (4 amazons a
 side, standard corner setup), a first-player win proved by Jiaxing Song and
 Martin Müller in 2012, described in their 2015 IEEE TCIAIG paper and Song's
-2013 MSc thesis. The first player has 410 legal moves at the 5x6 start.
+2013 MSc thesis. Song and Müller give 410 first moves at the 5x6 start.
 
 On the standard 4-amazon corner setup, 4x4 is a second-player win, reported
 by Müller and Tegos in 2002. 5x5 is a first-player
 win (Müller, GPW 2001, proven 4 Jan 2001). Song and Müller (2012/2015) found
-4x5, 5x4, 4x6, 4x7 and 5x6 first-player wins and 6x4 a second-player win;
-refuting all 256 starting moves on 6x4 took about 1 CPU day. Narrow, tall
-boards such as 4x5 favour the first player through an early blocking move,
+4x5, 5x4, 4x6, 4x7 and 5x6 first-player wins and 6x4 a second-player win.
+Narrow, tall boards such as 4x5 favour the first player through an early blocking move,
 while their transposes (5x4, 6x4) are harder and can flip the result. The
 authors state that no other board sizes, queen counts or starting setups had
 published solutions as of 2015.
@@ -93,3 +93,10 @@ df-pn (depth-first proof-number) solver over the full board. Generalized n x n
 Amazons from an arbitrary position is PSPACE-complete (Furtak, Kiyomi, Uno and
 Buro, 2005), and deciding simple Amazons endgames is NP-equivalent (Buro,
 2001), which is why only tiny boards are solved.
+
+The 2015 paper, Song's thesis and Müller's pages could not be opened on
+28 December 2026. That day the winner on each board was checked against the
+paper's abstract in the OpenAlex record (all but 4x4) and Müller and Tegos's
+paper (4x4 and 5x5, p. 259). The 410 first moves come from search-indexed text
+of the 2015 paper. The amazons a side, the setup, the day of the 5x5 proof and
+the remarks on board shape were not checked again.

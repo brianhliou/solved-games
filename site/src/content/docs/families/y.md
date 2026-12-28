@@ -1,14 +1,19 @@
 ---
 title: "Y: the connection family"
-description: Y is a first-player win at every board size and can never be drawn. Sides 1–6 are strongly solved; play perfect moves against the solver below.
+description: Y can never be drawn. Sides 1–6 are strongly solved, each a first-player win; play perfect moves against the solver below.
 ---
 
-Y is a connection game (Schensted–Titus, 1953) played on a triangular board of
-side *n*: *n* rows, *n*(*n*+1)/2 cells. Each move places one stone, and you win
+Y is a connection game played on a triangular board of side *n*: *n* rows,
+*n*(*n*+1)/2 cells. [Jack van Rijswijck's 2006 thesis](https://sites.ualberta.ca/~hayward/theses/jack.pdf)
+says it was introduced in the early 1950s by Milnor and Shannon and,
+independently, by Schensted (p. 28). Each move places one stone, and you win
 by connecting all three sides of the triangle with a single group. A filled
-board always has exactly one winner, so Y can never be drawn, and a
-strategy-stealing argument shows the first player wins at every size. Hex
-reduces to Y.
+board always has exactly one winner, so Y can never be drawn. Hex reduces to Y.
+
+On every board size the first player wins, by a strategy-stealing argument that
+names no moves. The thesis gives the theorem (p. 41) and says that Y is isotone,
+meaning an extra stone never hurts (p. 163), but applies the theorem to Hex;
+applying it to Y is [this list's own step](/games/connection/y/).
 
 Sides 1 through 6 were strongly solved in 2026 by Brian Liou's game-solver, a
 retrograde solve that computes the value of every position. Three

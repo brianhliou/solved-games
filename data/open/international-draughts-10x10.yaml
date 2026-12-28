@@ -9,7 +9,7 @@ barrier:
   - storage
 barrier_detail: >
   MichelG reported 171 GB for the partial five-men-a-side database in October
-  2026, and 1.192 TiB for all the databases together in November. Going on to
+  2026, and a total disk size of 1.192 TiB in November. Going on to
   6 v 5 and perhaps 6 v 6 would, MichelG says, need a different indexing
   scheme and give lower percentages. Gilbert's 2009
   4-versus-4 and 5-versus-3 build covered 16.5 trillion positions, used

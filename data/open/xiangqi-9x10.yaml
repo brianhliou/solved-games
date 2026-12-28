@@ -24,7 +24,13 @@ unverified: >
   2026-12-28. Completion dates and independent correctness of the tables are
   not established, and no source says that any piece count is covered
   completely. Felicity's README says that its own
-  verifier works for xiangqi. No source names the next target; it is this
+  verifier works for xiangqi, and its documentation says that all 666
+  one-against-one endings pass, by its own verifier. That is the author's
+  check, not an independent one. The same document says 15 of the 666 are not
+  proven exact at some positions: 2,224 starts of the perpetual-check search
+  were left out, and the verifier cannot see a missing perpetual. For the two-against-none set with its
+  smaller endings (1,134), one document says all are verified and another says
+  845 are (324 with one attacker, 521 with two). No source names the next target; it is this
   catalog's framing, by analogy with chess.
 sources:
   - title: "Chinese Chess Cloud Database, DTC endgame-table inventory; undated, checked 2026-10-25"
@@ -39,6 +45,12 @@ sources:
     date: "2002"
   - title: "Nguyen Hong Pham, Felicity EGTB README: the xiangqi sets and their rules"
     url: "https://github.com/nguyenpham/FelicityEgtb"
+  - title: "Felicity EGTB docs, One attacker against one attacker: all 666 endings pass its own verifier, and 15 are not proven exact at some positions (section 7.2)"
+    url: "https://github.com/nguyenpham/FelicityEgtb/blob/5b6b637ddab23a6fcf5274ae340a6c06c059dbe4/docs/XqOneVsOneSizes.md"
+  - title: "Felicity EGTB docs, What's new in version 1.0: the three xiangqi sets, 'all verified'"
+    url: "https://github.com/nguyenpham/FelicityEgtb/blob/5b6b637ddab23a6fcf5274ae340a6c06c059dbe4/docs/WhatsNew.md"
+  - title: "Felicity EGTB docs, The xiangqi two-attacker set: 845 of its 1,134 endings generated and verified (section 2)"
+    url: "https://github.com/nguyenpham/FelicityEgtb/blob/5b6b637ddab23a6fcf5274ae340a6c06c059dbe4/docs/XqTwoAttackers.md"
   - title: "phhnguyen, Why Felicity EGTB?, TalkChess: the three downloadable xiangqi sets"
     url: "https://talkchess.com/viewtopic.php?p=1000730"
     date: "2026-12-10"
@@ -78,7 +90,7 @@ history:
     url: "https://www.chessdb.cn/egtb_info.html"
   - date: "2026-12-10"
     size_or_opening: "endings with one attacking piece (rook, cannon, horse or pawn) against none, one against one, and two against none, with advisors and elephants"
-    result: "324, 666 and 810 endings, with exact distance to mate, released for download in Felicity EGTB 1.0; the README says the program generates all 666 one-against-one endings"
+    result: "324, 666 and 810 endings, with distance to mate, released for download in Felicity EGTB 1.0; its documentation says all 666 one-against-one endings pass, by its own verifier, and that 15 of them are not proven exact at some positions"
     credit: "Nguyen Hong Pham"
     url: "https://talkchess.com/viewtopic.php?p=1000730"
 last_checked: "2026-12-28"
