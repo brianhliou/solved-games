@@ -86,7 +86,7 @@ absence_search:
 history:
   - date: "2012"
     size_or_opening: "7-piece endings with 4 pieces against 3 (525 tables) and 5 against 2 (350 tables)"
-    result: "distance-to-mate tables computed on Moscow State University's Lomonosov supercomputer; 6 pieces against a lone king left out"
+    result: "tables computed on Moscow State University's Lomonosov supercomputer, which for a won position show the line with the fewest moves; 6 pieces against a lone king left out"
     credit: "Zakharov and Makhnichev, as Chessdom names them; release announced in March 2013, which fits the 2012 in ChessBase (2022) and not the 2021 it also gives"
     url: "https://www.chessdom.com/7-men-tablebases/"
   - date: "2018-08"
