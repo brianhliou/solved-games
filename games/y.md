@@ -6,7 +6,7 @@
 
 *Also known as: Game of Y, Y-game.*
 
-First player wins. Strongly solved for board sides 1-6 — the game-theoretic value of every position is known — and the first player wins from the start at every size. Y can never draw (the Y theorem), confirmed: every position is a win or a loss.
+First player wins. Strongly solved for board sides 1-6 — the game-theoretic value of every position is known — and the first player wins from the start at each of these sizes. For larger sides, that the first player wins is this list's own step from a published theorem (see the notes). Y can never draw (the Y theorem), confirmed: every position is a win or a loss.
 
 | | |
 |---|---|
@@ -25,7 +25,7 @@ First player wins. Strongly solved for board sides 1-6 — the game-theoretic va
 
 | Date | Size or opening | Result | Strength | Credit | Source |
 |---|---|---|---|---|---|
-| 1975 | all sizes | first player wins (strategy stealing, names no moves); date records the book's publication, not a verified proof date | Ultra-weak | Craige Schensted & Charles Titus | [source](https://en.wikipedia.org/wiki/Y_(game)) |
+| 2006 | all sizes | first player wins (strategy stealing, names no moves) | Ultra-weak | this list's own step, applying to Y a theorem in Jack van Rijswijck's thesis; the argument is older | [source](https://sites.ualberta.ca/~hayward/theses/jack.pdf) |
 | 2026-06-19 | sides 1-6 | first player wins at every size; no position is a draw | Strong | Brian Liou | [source](https://github.com/brianhliou/game-solver) |
 
 _Superseded rows stay in the table._
@@ -55,8 +55,8 @@ Searches for newer work:
 - [Committed Y implementation: count-legal indexing and sequential slice-by-slice solver](https://github.com/brianhliou/game-solver/blob/891f85ef94d3e58f2784d5d16c4cc680f3d3a748/engine/src/games/y.rs)
 - [Side-6 solver commit (2026-06-19): estimated memory requirement of about 800 MB](https://github.com/brianhliou/game-solver/commit/891f85ef94d3e58f2784d5d16c4cc680f3d3a748)
 - [GamesCrafters (UC Berkeley), GamesmanClassic mgameofy.c (Andrew Esteban, 2023): Y solver code supporting board dimensions 4–7](https://github.com/GamesCrafters/GamesmanClassic/blob/master/src/mgameofy.c)
-- [Craige Schensted & Charles Titus, Mudcrack Y and Poly-Y (Neo Press, published 1975); the publication year does not establish the date of the strategy-stealing proof](https://en.wikipedia.org/wiki/Y_(game))
-- [Mudcrack Y and Poly-Y (distributor; confirms the 1975 publication year)](https://www.gamepuzzles.com/abstract.htm)
+- [Jack van Rijswijck, "Set Colouring Games", PhD thesis, University of Alberta, 2006: who introduced Y, and a full Y board has exactly one winner (p. 28); Y is isotone, meaning an extra stone never hurts (p. 163); and an isotone game with a colour-swapping symmetry is a first-player win from any position the symmetry leaves unchanged (p. 41, corollary to Theorem 5.6.2, which the thesis applies to Hex)](https://sites.ualberta.ca/~hayward/theses/jack.pdf)
+- [Kadon Enterprises, seller of a Y board: names Charles Titus and Craige Schensted as the inventors of Y and dates the original edition of their book Mudcrack Y & Poly-Y to 1975 (the book itself was not read)](https://www.gamepuzzles.com/abstract.htm)
 
 ## Resources
 
@@ -77,10 +77,17 @@ theorem a full board always has exactly one player connecting all three sides,
 and both players can never connect at once.
 
 On every board size the first player wins, by a Hex-style strategy-stealing
-argument commonly attributed to Schensted and Titus, after Nash. That
-ultra-weak result is non-constructive and names no moves. Their book
-"Mudcrack Y and Poly-Y" was published in 1975; that dates the book, while
-the proof's date has not been verified.
+argument that names no moves (an ultra-weak result). Jack van Rijswijck's 2006
+thesis gives the theorem (p. 41) and says that Y is isotone, meaning an extra
+stone never hurts (p. 163), but applies the theorem to Hex. Applying it to Y is
+this list's own step: both players have the same goal, so swapping the colours
+is a symmetry, and it leaves the empty board unchanged.
+
+This page used to credit that result to Craige Schensted and Charles Titus's
+1975 book "Mudcrack Y and Poly-Y", linking Wikipedia. The book was not read and
+the Wikipedia page does not state the result. On the game's origin, the thesis
+says Y was introduced in the early 1950s by Milnor and Shannon and,
+independently, by Schensted (p. 28).
 
 For sides 1-6 the game-solver engine computed the value of every position by
 retrograde analysis. The first player wins from the start at every size and no
