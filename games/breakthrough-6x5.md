@@ -23,17 +23,20 @@ The second player can force a win from the standard starting position.
 
 | | |
 |---|---|
-| Status | Smaller board solved |
-| Solved so far | 6×6 starting position: first-player win (published 2026); 6×5: second-player win (2011) |
+| Status | Smaller board solved (unverified) |
+| Solved so far | 6×6 starting position: first-player win (published 2026); 5×6 and 4×7: first-player wins (2024); 6×5: second-player win (2011) |
 | Next target | The standard 8×8 starting position, with two rows of pawns per player |
-| Barrier | compute, storage: Considine's April 2025 revision estimated 1.3×10^11 positions outside the sets settled by 16-ply retrograde analysis on 6×6. This illustrates the scale of endgame coverage below the target size. Growth in that coverage and in the starting-position proof is the scaling obstacle for 8×8. |
+| Barrier | compute, storage: Saffidine, Jouandeau and Cazenave bound the number of positions on a board m wide and n high by 2^(2m) × 3^((n−2)m), and call the bound loose on larger boards. Worked out here, it is about 1.2×10^15 for 6×6 and 5.2×10^27 for 8×8. The 6×6 proof already combined endgame tablebases, race patterns and parallel proof-number search. |
 | Latest result | [Björnsson et al. 2026](https://journals.sagepub.com/doi/abs/10.1177/13896911261430592) (2026-03-25) |
-| Last checked | 2026-10-25 |
+| Last checked | 2026-12-28 |
 | Record | [data/open/breakthrough-8x8.yaml](../data/open/breakthrough-8x8.yaml) |
+
+**Unverified:** The 2026 paper could not be opened, and neither could the publisher's page or Maastricht University's record. Its result, methods, authors and dates were checked in the Crossref and OpenAlex records, which carry the abstract. Wikipedia lists a May 2025 Reykjavik University thesis by Kristinn Vikar Jónsson with the same title; it could not be opened, so whether it already gave the 6×6 result is not known here.
 
 Searches for newer work:
 
 - 2026-10-25: looked for Breakthrough solved 8x8 6x5 7x7 solution; Solving Breakthrough for the 6×6 Board; Breakthrough solved 7x7 2026; Breakthrough 8x8 solved Björnsson. Checked the 2026 journal abstract and university record.; found Found the refereed 2026 publication proving a first-player win on 6×6, beyond the catalog's 6×5 record. No subsequent solution of 7×7 or 8×8 was found..
+- 2026-12-28: looked for a solution of 7×7, 8×8 or any board larger than 6×6, by web search and in OpenAlex for Breakthrough papers since 2025; found none; the 2026 paper's abstract calls 6×6 the largest board solved to date.
 
 ## Engines
 

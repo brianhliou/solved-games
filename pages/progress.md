@@ -21,7 +21,7 @@ New results, corrections and re-checks, newest first, with credit.
 - **2026-06-08** · [Shogi4 (4×4, Oca Studios)](../games/shogi4.md): Shogi4 reduced game with two kings and one of each other piece solved over 2,100,849,024 positions; the full game is open · Brian Liou · [source](https://brianhliou.com/posts/shogi4/) · _partial, self-archived_
 - **2026-05-25** · [Quoridor (5×5)](../games/quoridor-5x5.md): Quoridor weakly solved on 5×5 and most boards of up to 28 squares, 0 to 10 walls each: on 5×5 the second player wins with up to 4 walls, the first player from 5 · Grant Slatton · [source](https://grantslatton.com/solving-quoridor) · _solved, self-archived_
 - **2026-03** · [Breakthrough (8×8)](../games/breakthrough-6x5.md#open-breakthrough-8x8): Breakthrough weakly solved on the 6×6 board: the first player wins from the starting position; 8×8 is open · Yngvi Björnsson, Kristinn Vikar Jónsson, Dagur Benjamínson, Steinþór Bjarni Steinarsson, Edouard Saussoy and Mark H. M. Winands · [source](https://journals.sagepub.com/doi/abs/10.1177/13896911261430592) · _partial_
-- **2026-02-07** · [Chess (8×8)](../games/chess-8x8.md): The first 8-piece endgame tables, for endings with at least one pair of opposing pawns on the same file, published and probeable on Lichess · Marc Bourzutschky and Niklas Fiekas, with Lichess · [source](https://github.com/lichess-org/op1) · _partial_
+- **2026-02-07** · [Chess (8×8)](../games/chess-8x8.md): 8-piece endgame tables for endings with at least one pair of opposing pawns on the same file, published and probeable on Lichess · Marc Bourzutschky and Niklas Fiekas, with Lichess · [source](https://github.com/lichess-org/op1) · _partial_
 
 ## 2025
 
@@ -32,6 +32,7 @@ New results, corrections and re-checks, newest first, with credit.
 
 ## 2024
 
+- **2024-11-10** · [Breakthrough (8×8)](../games/breakthrough-6x5.md#open-breakthrough-8x8): Breakthrough solved on six more small boards (columns × rows): the first player wins on 5×6, 4×7, 2×8 and 3×8, the second player on 7×4 and 8×4 · Jeffrey Considine · [source](https://arxiv.org/abs/2411.07273v1) · _partial, preprint_
 - **2024-10** · [Misère Connect Four](../games/misere-connect-four.md): Misère Connect Four solved: the second player wins on the standard board with a strategy simple enough to memorise · Robert J. Steele and Daniel B. Larremore · [source](https://arxiv.org/abs/2410.05551) · _solved_
 - **2024** · [Go (6×6)](../games/go-5x5.md#open-go-6x6): 5×5 Go solved under positional superko: the first player wins the whole board · Owen Randall, Martin Müller, Ting-Han Wei & Ryan Hayward · [source](https://www.ijcai.org/proceedings/2024/774) · _solved_
 - **2024** · [Kōnane (8×7 and 8×8)](../games/konane.md): Kōnane solved on the 7×7 board, as reported in Siefke's 2025 thesis; the 2024 thesis itself is not public · Sheng-Yu Wu · [source](https://doc.neuro.tu-berlin.de/bachelor/2026-02-23-BA-BenediktSiefke.pdf) · _partial, thesis, unverified_

@@ -3,29 +3,36 @@ name: Amazons (10×10)
 genre: cgt
 status: solved-smaller-board
 related_game: amazons-small
-solved_up_to: "5×6 and several smaller rectangles with four amazons per side (published 2015); 5×5 (2001)"
+solved_up_to: "5×6 (first player wins), with 4×5, 5×4, 4×6, 6×4 and 4×7 (journal issue March 2015); 5×5 (2001)"
 next_target: "The standard 10×10 start, with the 6×5 and 6×6 starts as intermediate targets"
 barrier:
   - branching
   - compute
 barrier_detail: >
-  Song and Müller report 410 legal moves at the 5×6 start. Their proof
-  fixes one opening and refutes all 157 replies. Larger boards leave
-  more interacting regions to search before local endgame bounds can
-  settle the winner.
+  Müller and Tegos count over 2,000 possible first moves on the 10×10 board and
+  several hundred legal moves during most of the game. They call 6×6 much harder
+  than 5×5. The largest published proof is for 5×6, where Song and Müller give
+  410 first moves.
 cite: "Song & Müller 2015"
 evidence: refereed
 unverified: >
-  Direct retrieval of the author-hosted 2015 journal PDF failed. Its
-  results, opening counts and proof method were checked in search-indexed
-  text of that PDF, but the complete file could not be reread. The 2002
-  paper was read directly.
+  The 2015 paper itself could not be opened. Its results were checked against
+  the abstract in the OpenAlex record and its date against the Crossref record.
+  The 410 first moves, the proof-tree checker and the four amazons a side on
+  these boards come from earlier readings of search-indexed text. Müller's pages
+  moved in September 2026 and the paper, his Amazons pages and the 2023 slides
+  were not at the new address on 2026-12-28; the links here go to archived
+  copies, which were not opened.
 sources:
   - title: "Jiaxing Song and Martin Müller, An Enhanced Solver for the Game of Amazons (IEEE TCIAIG, March 2015)"
     url: "https://web.archive.org/web/2025/https://webdocs.cs.ualberta.ca/~mmueller/ps/2015/2015-Solve-Amazons.pdf"
     date: "2015-03"
     primary: true
-  - title: "Martin Müller and Theodore Tegos, Experiments in Computer Amazons (More Games of No Chance, 2002)"
+  - title: "OpenAlex record of the same paper, with its abstract: the winner on each board (IEEE TCIAIG 7(1), pp. 16–27)"
+    url: "https://api.openalex.org/works/doi:10.1109/TCIAIG.2014.2309077"
+  - title: "Crossref record of the same paper: print issue March 2015, and a reference to Müller, Solving 5×5 Amazons (GPW 2001)"
+    url: "https://api.crossref.org/works/10.1109/TCIAIG.2014.2309077"
+  - title: "Martin Müller and Theodore Tegos, Experiments in Computer Amazons (More Games of No Chance, 2002): first-move count (p. 257), 4×4, 5×5 and 6×6 (p. 259)"
     url: "https://library.slmath.org/books/Book42/files/muller.pdf"
     date: "2002"
   - title: "Martin Müller, Research Related to the Game of Amazons"
@@ -44,26 +51,34 @@ absence_search:
       Müller's research page describes an unfinished 6×5 attempt, and his
       2023 challenge slides still name 6×5 and 6×6 as targets. Direct access
       to these author-hosted pages and slides failed.
+  - date: "2026-12-28"
+    looked_for: >
+      a solution of the 6×5, 6×6 or 10×10 start, by web search and in OpenAlex
+      for papers on Amazons since 2023
+    found: >
+      none; the papers since 2023 are about playing programs. Search-indexed text
+      of Müller's pages still describes 6×5 as an unfinished attempt and 6×6 as
+      out of reach
 history:
   - date: "2001"
-    size_or_opening: "5×5, four amazons per player"
+    size_or_opening: "5×5"
     result: "first player wins"
     strength: weak
-    credit: "Martin Müller; dated to 2001 by Song and Müller"
-    url: "https://web.archive.org/web/2025/https://webdocs.cs.ualberta.ca/~mmueller/ps/2015/2015-Solve-Amazons.pdf"
+    credit: "Martin Müller (GPW 2001); reported by Müller and Tegos (2002)"
+    url: "https://library.slmath.org/books/Book42/files/muller.pdf"
   - date: "2002"
-    size_or_opening: "4×4, four amazons per player (published report)"
-    result: "second player wins by exhaustive search"
+    size_or_opening: "4×4 (published report)"
+    result: "second player wins, by brute-force search"
     strength: weak
     credit: "Martin Müller and Theodore Tegos"
     url: "https://library.slmath.org/books/Book42/files/muller.pdf"
   - date: "2015-03"
-    size_or_opening: "4×5, 5×4, 4×6, 6×4, 4×7 and 5×6, standard small-board setup"
+    size_or_opening: "4×5, 5×4, 4×6, 6×4, 4×7 and 5×6"
     result: "first player wins on each listed board except 6×4, where the second player wins"
     strength: weak
     credit: "Jiaxing Song and Martin Müller; journal publication of the proofs"
     url: "https://web.archive.org/web/2025/https://webdocs.cs.ualberta.ca/~mmueller/ps/2015/2015-Solve-Amazons.pdf"
-last_checked: "2026-10-25"
+last_checked: "2026-12-28"
 notes: >
   Each player controls four queen-moving amazons. A turn moves one amazon
   and fires an arrow from its destination, permanently blocking a square.

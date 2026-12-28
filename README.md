@@ -60,7 +60,7 @@ New results, corrections and re-checks, newest first, with credit. The full log 
 - **2026-06-18** · [Six men's morris](games/six-mens-morris.md): Six men's morris strongly solved: a draw over 42,372,745 reachable positions (no flying) · Brian Liou · [source](https://github.com/brianhliou/game-solver) · _solved, self-archived_
 - **2026-06-12** · [Micro Shogi (4×5)](games/micro-shogi.md): Micro Shogi reduced game with king, pawn and gold a side solved: a draw over 869,287,068 positions; the full game is open · Brian Liou · [source](https://brianhliou.com/posts/micro-shogi/) · _partial, self-archived_
 
-[All 27 entries](pages/progress.md)
+[All 28 entries](pages/progress.md)
 <!-- END GENERATED:recent-progress -->
 
 ## Guides

@@ -2,8 +2,8 @@ id: backgammon
 name: Backgammon
 genre: chance
 status: partially-solved
-solved_up_to: "every bearoff with up to 15 checkers a side in the home board; Hypergammon (3 checkers a side) completely"
-next_target: "every race with up to 15 checkers a side anywhere on the first 12 points, in all four cube states (Sconyers, 2014)"
+solved_up_to: "every bearoff with up to 15 checkers a side in the home board; Hypergammon (3 checkers a side) completely; some longer races and 4- and 5-checker games reported by Hugh Sconyers (2014)"
+next_target: "every race with up to 15 checkers a side anywhere on the first 12 points, in all four cube states; before that, races with 1–6 checkers a side on points 7–12 and 1–12 on points 1–6 (both named by Sconyers, 2014)"
 barrier:
   - compute
   - storage
@@ -16,13 +16,13 @@ barrier_detail: >
 cite: "Sconyers 2014"
 evidence: self-archived
 unverified: >
-  Sconyers' extended race tables and four- and five-checker solutions are
-  documented here by his statement reproduced with permission in 2014;
-  their data, implementation and numerical error bounds were not inspected.
-  No strength label is assigned to those reports. The 1995 history dates
-  establish documented availability, not original completion dates.
-  The 2003 date follows Fang, Glenn and Kruskal's bibliographic citation;
-  the original dated announcement was not recovered.
+  Sconyers' extended race tables and his one-, two-, four- and five-checker
+  solutions are documented here by his statement reproduced with permission in
+  2014; their data, implementation and numerical error bounds were not
+  inspected. No strength label is assigned to those reports. The date of the
+  complete home-board database is uncertain: 2003 is the year in Fang, Glenn and
+  Kruskal's citation, which was not reread on 2026-12-28, and Sconyers' own pages
+  give no year. The December 1995 FAQ lists only the smaller volumes.
 sources:
   - title: "Hugh Sconyers, email reproduced with permission by Phil Simborg: extended race databases and further targets"
     url: "https://www.bgonline.org/forums/webbbs_config.pl?noframes%3Bread=166254"
@@ -32,9 +32,12 @@ sources:
     url: "https://back-gammon.info/sconyers/index.html"
   - title: "Hugh Sconyers, database documentation: BearOff 15x15 and HyperBackgammon"
     url: "https://back-gammon.info/sconyers/support.html"
-  - title: "Mark Damish, Backgammon FAQ: Sconyers' database documentation and Kit Woolsey's Hyper-Backgammon review"
+  - title: "Mark Damish, Backgammon FAQ: Sconyers' three bearoff volumes, and a Hyper-Backgammon review signed Kit"
     url: "https://www.bkgm.com/articles/Damish/backgammon-faq.html"
     date: "1995-12-18"
+  - title: "Tom Keith, Hyper Fun 04: Sconyers was the first to write a program that plays Hypergammon perfectly, in 1991"
+    url: "https://bkgm.com/articles/Keith/Hyper04/index.html"
+    date: "2018"
   - title: "Haw-ren Fang, James Glenn and Clyde P. Kruskal, Retrograde Approximation Algorithms for Jeopardy Stochastic Games, ICGA Journal 31(2), 2008; author-uploaded text"
     url: "https://www.researchgate.net/publication/220174525_RETROGRADE_APPROXIMATION_ALGORITHMS_FOR_JEOPARDY_STOCHASTIC_GAMES1"
     date: "2008"
@@ -59,21 +62,31 @@ absence_search:
       race estimates, rather than establishing the proposed database's
       completion. blunderDB's 2026 documentation describes GNU Backgammon
       two-sided tables covering six or eleven checkers per side.
+  - date: "2026-12-28"
+    looked_for: >
+      results after the 2014 report that extend exact race coverage or solve
+      standard Backgammon, by web search and in OpenAlex for backgammon papers
+      since 2024
+    found: >
+      none. By its abstract, Benjamin, Heinrich and Chotichurangkul's 2026 paper
+      estimates winning chances for doubling decisions in races. blunderDB's
+      version history describes GNU Backgammon two-sided tables for up to six or
+      eleven checkers a side
 history:
+  - date: "1991"
+    size_or_opening: "Hypergammon, three checkers per side"
+    result: "a program that plays perfectly, from a database of equities for all positions"
+    credit: "Hugh Sconyers; year given by Tom Keith (2018), database described in the December 1995 FAQ"
+    url: "https://bkgm.com/articles/Keith/Hyper04/index.html"
   - date: "1995"
     size_or_opening: "home-board bearoffs, Sconyers Volumes 1–3; documented by December 1995"
-    result: "equities and best moves for up to 10 checkers per side on six points, and up to 15 per side on the first four points, in all four cube cases"
-    credit: "Hugh Sconyers"
-    url: "https://www.bkgm.com/articles/Damish/backgammon-faq.html"
-  - date: "1995"
-    size_or_opening: "Hypergammon, three checkers per side; documented by December 1995"
-    result: "complete position-equity database and a program described by Kit Woolsey as playing perfectly"
+    result: "equities for up to 10 checkers per side on six points, and up to 15 per side on the first four points, in all four cube cases"
     credit: "Hugh Sconyers"
     url: "https://www.bkgm.com/articles/Damish/backgammon-faq.html"
   - date: "2003"
     size_or_opening: "all home-board bearoffs, up to 15 checkers per side"
-    result: "equities for cubeless play, a centered cube and either player's ownership of the cube, with a best-move lookup"
-    credit: "Hugh Sconyers; date cited by Fang, Glenn and Kruskal (2008)"
+    result: "exact equities for cubeless play, a centered cube and either player's ownership of the cube, with a best-move lookup"
+    credit: "Hugh Sconyers; year uncertain, cited by Fang, Glenn and Kruskal (2008)"
     url: "https://back-gammon.info/sconyers/support.html"
   - date: "2014-09-03"
     size_or_opening: "extended races: each side has 1–3 checkers on points 7–12 and 1–12 on points 1–6"
@@ -81,11 +94,11 @@ history:
     credit: "Hugh Sconyers"
     url: "https://www.bgonline.org/forums/webbbs_config.pl?noframes%3Bread=166254"
   - date: "2014-09-03"
-    size_or_opening: "four- and five-checker variants extending Hypergammon's starting arrangement"
-    result: "Sconyers reports solutions, adding starting checkers on the 21- and 20-points"
+    size_or_opening: "one-, two-, four- and five-checker versions of Hypergammon, and Hyper-Nack"
+    result: "Sconyers reports solutions; the four- and five-checker games add starting checkers on the 21- and 20-points, and Hyper-Nack starts with two checkers a side on each of the 23- and 24-points"
     credit: "Hugh Sconyers"
     url: "https://www.bgonline.org/forums/webbbs_config.pl?noframes%3Bread=166254"
-last_checked: "2026-10-25"
+last_checked: "2026-12-28"
 notes: >
   Backgammon is a dice-driven race in which each player moves fifteen checkers
   around a board of twenty-four points and then removes them. The doubling

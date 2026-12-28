@@ -22,7 +22,7 @@
 
 | Problem | Status | Next target | Latest result | Last checked |
 |---|---|---|---|---|
-| [Amazons (10×10)](../games/amazons-small.md#open-amazons-10x10) | Smaller board solved | The standard 10×10 start, with the 6×5 and 6×6 starts as intermediate targets | [Song & Müller 2015](https://web.archive.org/web/2025/https://webdocs.cs.ualberta.ca/~mmueller/ps/2015/2015-Solve-Amazons.pdf) (2015-03) | 2026-10-25 |
+| [Amazons (10×10)](../games/amazons-small.md#open-amazons-10x10) | Smaller board solved | The standard 10×10 start, with the 6×5 and 6×6 starts as intermediate targets | [Song & Müller 2015](https://web.archive.org/web/2025/https://webdocs.cs.ualberta.ca/~mmueller/ps/2015/2015-Solve-Amazons.pdf) (2015-03) | 2026-12-28 |
 | [Domineering (12×12)](../games/domineering.md#open-domineering-12x12) | Smaller board solved | The empty 12×12 square under normal play | [Uiterwijk 2016](https://link.springer.com/chapter/10.1007/978-3-319-50935-8_12) (2016) | 2026-10-25 |
 | [Dots and Boxes (5×6 boxes)](../games/dots-and-boxes.md#open-dots-and-boxes-5x6) | Smaller board solved | The empty 5×6-box board: determine its perfect-play score and a strategy attaining it | [Fraser 2014](https://groups.google.com/g/rec.games.abstract/c/-z5Y9JRlZJ8) (2014-01-17)\* | 2026-10-25 |
 

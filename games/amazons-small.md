@@ -25,18 +25,19 @@ First player wins on 5x6 (and on 5x5, 4x5, 5x4, 4x6, 4x7); 6x4 and 4x4 are secon
 | | |
 |---|---|
 | Status | Smaller board solved (unverified) |
-| Solved so far | 5×6 and several smaller rectangles with four amazons per side (published 2015); 5×5 (2001) |
+| Solved so far | 5×6 (first player wins), with 4×5, 5×4, 4×6, 6×4 and 4×7 (journal issue March 2015); 5×5 (2001) |
 | Next target | The standard 10×10 start, with the 6×5 and 6×6 starts as intermediate targets |
-| Barrier | branching, compute: Song and Müller report 410 legal moves at the 5×6 start. Their proof fixes one opening and refutes all 157 replies. Larger boards leave more interacting regions to search before local endgame bounds can settle the winner. |
+| Barrier | branching, compute: Müller and Tegos count over 2,000 possible first moves on the 10×10 board and several hundred legal moves during most of the game. They call 6×6 much harder than 5×5. The largest published proof is for 5×6, where Song and Müller give 410 first moves. |
 | Latest result | [Song & Müller 2015](https://web.archive.org/web/2025/https://webdocs.cs.ualberta.ca/~mmueller/ps/2015/2015-Solve-Amazons.pdf) (2015-03) |
-| Last checked | 2026-10-25 |
+| Last checked | 2026-12-28 |
 | Record | [data/open/amazons-10x10.yaml](../data/open/amazons-10x10.yaml) |
 
-**Unverified:** Direct retrieval of the author-hosted 2015 journal PDF failed. Its results, opening counts and proof method were checked in search-indexed text of that PDF, but the complete file could not be reread. The 2002 paper was read directly.
+**Unverified:** The 2015 paper itself could not be opened. Its results were checked against the abstract in the OpenAlex record and its date against the Crossref record. The 410 first moves, the proof-tree checker and the four amazons a side on these boards come from earlier readings of search-indexed text. Müller's pages moved in September 2026 and the paper, his Amazons pages and the 2023 slides were not at the new address on 2026-12-28; the links here go to archived copies, which were not opened.
 
 Searches for newer work:
 
 - 2026-10-25: looked for Amazons solved 6x6; Amazons 6x6 solving Müller; Amazons solved 2025; Amazons solved 2026; Amazons 10×10 solved. Checked indexed text of Müller's research page and later solving-challenge slides.; found No later solution of the standard 6×5, 6×6 or 10×10 start was found. Müller's research page describes an unfinished 6×5 attempt, and his 2023 challenge slides still name 6×5 and 6×6 as targets. Direct access to these author-hosted pages and slides failed..
+- 2026-12-28: looked for a solution of the 6×5, 6×6 or 10×10 start, by web search and in OpenAlex for papers on Amazons since 2023; found none; the papers since 2023 are about playing programs. Search-indexed text of Müller's pages still describes 6×5 as an unfinished attempt and 6×6 as out of reach.
 
 ## Engines
 
