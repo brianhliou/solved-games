@@ -20,7 +20,7 @@
 | [Quarto!](../games/quarto.md) | Draw | Strong | Alpha-beta + DB | 2023 | [Goossens 2023](https://www2.eecs.berkeley.edu/Pubs/TechRpts/2023/Archive/EECS-2023-186.pdf) |
 | [Gobblet Gobblers](../games/gobblet-gobblers.md) | First player wins | Strong | Retrograde analysis | 2024 | [possiblywrong 2024](https://possiblywrong.wordpress.com/2024/06/11/strongly-solving-gobblet-gobblers-using-retrograde-analysis/)\* |
 | [Misère Connect Four](../games/misere-connect-four.md) | Second player wins | Weak | Mathematical proof | 2024 | [Steele & Larremore 2025](https://doi.org/10.1177/13896911251342484) |
-| [Tic Tac Chec (4×4, original 1998 rules)](../games/tic-tac-chec.md) | Draw | Strong | Retrograde analysis | 2026 | [Liou 2026](https://github.com/brianhliou/tic-tac-chec/blob/4346eb61ff283c568ea4e0971fb85f5e419838ca/research/runs/production-2026-07-13/summary.md)\* |
+| [Tic Tac Chec (4×4, original 1998 rules)](../games/tic-tac-chec.md) | Draw | Strong | Retrograde analysis | 2026 | [Liou 2026](https://github.com/brianhliou/tic-tac-chec/blob/4346eb61ff283c568ea4e0971fb85f5e419838ca/research/runs/production-2026-07-13/summary.md) |
 
 \* Self-archived: the result is available only from its authors (a repository, a post, a deposit), not yet refereed, formally verified or reproduced by someone else. The mark comes off when one of those happens. It applies to this repo's own results too.
 

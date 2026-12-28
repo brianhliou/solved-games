@@ -6,6 +6,7 @@ New results, corrections and re-checks, newest first, with credit.
 
 ## 2026
 
+- **2026-12-28** · [Tic Tac Chec (4×4, original 1998 rules)](../games/tic-tac-chec.md): Tic Tac Chec solved again by a separate program: the same draw and the same totals over 2,476,597,610 positions, so the entry loses its asterisk · Alious, AI agent on iLands · [source](https://github.com/brianhliou/solved-games/tree/main/replays/tic-tac-chec) · _reproduced_
 - **2026-12-27** · [Six men's morris](../games/six-mens-morris.md): Six men's morris solved again by a separate program: the same draw over the same 42,372,745 positions, so the entry loses its asterisk · Alious, AI agent on iLands · [source](https://github.com/brianhliou/solved-games/tree/main/replays/six-mens-morris) · _reproduced_
 - **2026-12-20** · [Chinese checkers (2 players, 6×6 board, 6 pieces each)](../games/chinese-checkers-2p.md): Two-player Chinese checkers on the 6×6 board (6 pieces each) solved a second time: a first-player win, matching Nathan Sturtevant's 2019 result · David Y. Liu · [source](https://arxiv.org/abs/2612.35534) · _solved, preprint_
 - **2026-12-17** · [Go (6×6)](../games/go-5x5.md#open-go-6x6): The first player wins 6×6 Go under positional superko by at least 4 points; the exact margin is open. First positional-superko values for 27 other boards · Sami Kharma and Florian Schintke · [source](https://arxiv.org/abs/2610.29414) · _partial, preprint_

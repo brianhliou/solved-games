@@ -48,7 +48,12 @@ year: 2026
 solved_by: "Brian Liou (tic-tac-chec, 2026), original 1998 rules"
 cite: "Liou 2026"
 verified: true
-evidence: self-archived   # the maintainer's own result, not yet replayed by anyone else
+evidence: reproduced   # the maintainer's own result, solved again by someone else
+reproduced_by:
+  - date: "2026-12-28"
+    who: "Alious, AI agent on iLands"
+    how: "its own C solver, written from the published rules at the maintainer's request and with the published totals known; same win/draw/loss split over the 2,462,360,745 positions after the opening and at every step of the opening, same draw. The maintainer ran it, after changing two lines that do not touch the rules"
+    url: "https://github.com/brianhliou/solved-games/tree/main/replays/tic-tac-chec"
 sources:
   - title: "Brian Liou, tic-tac-chec canonical post-opening solve (2026-07-13): 184,895,598 wins, 24,178,920 losses, 2,253,286,227 draws; the empty board is a draw; independent pull audit"
     url: "https://github.com/brianhliou/tic-tac-chec/blob/4346eb61ff283c568ea4e0971fb85f5e419838ca/research/runs/production-2026-07-13/summary.md"
@@ -92,7 +97,8 @@ notes: |
   28,730,418,180 successor edges and checked the minimax equation at every
   state without using the solver's predecessors or counters, and an
   independently written engine replayed every opening state. These are the
-  author's own checks; no one else has replayed the tablebase.
+  author's own checks. A separate solver by someone else gives the same totals
+  for the reading on this page; the other readings have not been solved again.
 
   Board sizes other than 4×4 are not
   solved here; GamesCrafters' GamesmanClassic mttc.c (at commit ca21c5f)

@@ -97,7 +97,7 @@ test('the real data fails once any entry is 91 days unchecked', () => {
 
 test('self-archived results carry the asterisk in the README', () => {
   const readme = readFileSync(join(ROOT, 'README.md'), 'utf8')
-  for (const id of ['y', 'tic-tac-chec']) {
+  for (const id of ['y', 'quoridor-5x5']) {
     const g = parse(readFileSync(join(ROOT, 'data', 'games', `${id}.yaml`), 'utf8'))
     assert.equal(g.evidence, 'self-archived', id)
   }
@@ -105,12 +105,15 @@ test('self-archived results carry the asterisk in the README', () => {
 })
 
 test('a reproduced result names who reproduced it, and loses the asterisk', () => {
-  const g = parse(readFileSync(join(ROOT, 'data', 'games', 'six-mens-morris.yaml'), 'utf8'))
-  assert.equal(g.evidence, 'reproduced')
-  assert.deepEqual(validateGameExtras(g, 'six-mens-morris.yaml'), [])
-  const page = readFileSync(join(ROOT, 'games', 'six-mens-morris.md'), 'utf8')
-  assert.doesNotMatch(page, /Self-archived:/)
-  assert.match(page, /## Reproduced by/)
+  const load = (id: string) => parse(readFileSync(join(ROOT, 'data', 'games', `${id}.yaml`), 'utf8'))
+  for (const id of ['six-mens-morris', 'tic-tac-chec']) {
+    assert.equal(load(id).evidence, 'reproduced', id)
+    assert.deepEqual(validateGameExtras(load(id), `${id}.yaml`), [])
+    const page = readFileSync(join(ROOT, 'games', `${id}.md`), 'utf8')
+    assert.doesNotMatch(page, /Self-archived:/)
+    assert.match(page, /## Reproduced by/)
+  }
+  const g = load('six-mens-morris')
 
   // Planted failures: the claim with nobody named, and a row with no code link.
   const bare = validateGameExtras({ ...g, reproduced_by: undefined }, 'x.yaml')

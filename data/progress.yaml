@@ -7,6 +7,13 @@
 # record), what, credit, url, labels (optional: solved, partial, correction,
 # unverified, self-archived, preprint, thesis, reproduced).
 
+- date: "2026-12-28"
+  id: tic-tac-chec
+  what: "Tic Tac Chec solved again by a separate program: the same draw and the same totals over 2,476,597,610 positions, so the entry loses its asterisk"
+  credit: "Alious, AI agent on iLands"
+  url: "https://github.com/brianhliou/solved-games/tree/main/replays/tic-tac-chec"
+  labels: [reproduced]
+
 - date: "2026-12-27"
   id: six-mens-morris
   what: "Six men's morris solved again by a separate program: the same draw over the same 42,372,745 positions, so the entry loses its asterisk"

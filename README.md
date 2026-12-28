@@ -24,7 +24,7 @@ Three strengths, from weakest to strongest ([Wikipedia](https://en.wikipedia.org
 
 | Family | Solved | Open | Engines | Games |
 |---|---|---|---|---|
-| [Alignment & *m,n,k* games](families/alignment.md) | 13 | [1](families/alignment.md#open-problems) | [10](families/alignment.md#engines) | [Tic-tac-toe](games/tic-tac-toe.md), [Qubic](games/qubic.md), [Gomoku (free-style)](games/gomoku-freestyle.md), [Connect Four](games/connect-four.md), [Teeko](games/teeko.md)\*, [Renju (連珠)](games/renju.md), [Pentago](games/pentago.md), [Quixo](games/quixo.md), [Mijnlieff](games/mijnlieff.md), [Quarto!](games/quarto.md), [Gobblet Gobblers](games/gobblet-gobblers.md)\*, [Misère Connect Four](games/misere-connect-four.md), [Tic Tac Chec (4×4, original 1998 rules)](games/tic-tac-chec.md)\* |
+| [Alignment & *m,n,k* games](families/alignment.md) | 13 | [1](families/alignment.md#open-problems) | [10](families/alignment.md#engines) | [Tic-tac-toe](games/tic-tac-toe.md), [Qubic](games/qubic.md), [Gomoku (free-style)](games/gomoku-freestyle.md), [Connect Four](games/connect-four.md), [Teeko](games/teeko.md)\*, [Renju (連珠)](games/renju.md), [Pentago](games/pentago.md), [Quixo](games/quixo.md), [Mijnlieff](games/mijnlieff.md), [Quarto!](games/quarto.md), [Gobblet Gobblers](games/gobblet-gobblers.md)\*, [Misère Connect Four](games/misere-connect-four.md), [Tic Tac Chec (4×4, original 1998 rules)](games/tic-tac-chec.md) |
 | [Morris / mill family](families/morris.md) | 5 | 0 | [2](families/morris.md#engines) | [Three men's morris](games/three-mens-morris.md), [Lasker Morris](games/lasker-morris.md), [Morabaraba](games/morabaraba.md), [Nine Men's Morris](games/nine-mens-morris.md), [Six men's morris](games/six-mens-morris.md) |
 | [Connection games](families/connection.md) | 6 | [4](families/connection.md#open-problems) | [4](families/connection.md#engines) | [Bridg-It](games/bridg-it.md), [Hex (7×7)](games/hex-7x7.md), [Lines of Action (6×6)](games/lines-of-action-6x6.md), [Hex (9×9, all openings)](games/hex-9x9.md), [Tak (3×3)](games/tak-3x3.md), [Y (side 6)](games/y.md)\* |
 | [Mancala](families/mancala.md) | 2 | 0 | [3](families/mancala.md#engines) | [Kalah](games/kalah.md), [Awari (Oware)](games/awari.md) |
@@ -49,6 +49,7 @@ New results, corrections and re-checks, newest first, with credit. The full log 
 
 <!-- BEGIN GENERATED:recent-progress — source of truth is data/progress.yaml; regenerate with `npm run build`. Do not hand-edit this list. -->
 
+- **2026-12-28** · [Tic Tac Chec (4×4, original 1998 rules)](games/tic-tac-chec.md): Tic Tac Chec solved again by a separate program: the same draw and the same totals over 2,476,597,610 positions, so the entry loses its asterisk · Alious, AI agent on iLands · [source](https://github.com/brianhliou/solved-games/tree/main/replays/tic-tac-chec) · _reproduced_
 - **2026-12-27** · [Six men's morris](games/six-mens-morris.md): Six men's morris solved again by a separate program: the same draw over the same 42,372,745 positions, so the entry loses its asterisk · Alious, AI agent on iLands · [source](https://github.com/brianhliou/solved-games/tree/main/replays/six-mens-morris) · _reproduced_
 - **2026-12-20** · [Chinese checkers (2 players, 6×6 board, 6 pieces each)](games/chinese-checkers-2p.md): Two-player Chinese checkers on the 6×6 board (6 pieces each) solved a second time: a first-player win, matching Nathan Sturtevant's 2019 result · David Y. Liu · [source](https://arxiv.org/abs/2612.35534) · _solved, preprint_
 - **2026-12-17** · [Go (6×6)](games/go-5x5.md#open-go-6x6): The first player wins 6×6 Go under positional superko by at least 4 points; the exact margin is open. First positional-superko values for 27 other boards · Sami Kharma and Florian Schintke · [source](https://arxiv.org/abs/2610.29414) · _partial, preprint_
@@ -58,9 +59,8 @@ New results, corrections and re-checks, newest first, with credit. The full log 
 - **2026-06-19** · [Y (side 6)](games/y.md): Y strongly solved for sides 1-6; the first player wins at every size and no position is a draw · Brian Liou · [source](https://github.com/brianhliou/game-solver) · _solved, self-archived_
 - **2026-06-18** · [Six men's morris](games/six-mens-morris.md): Six men's morris strongly solved: a draw over 42,372,745 reachable positions (no flying) · Brian Liou · [source](https://github.com/brianhliou/game-solver) · _solved, self-archived_
 - **2026-06-12** · [Micro Shogi (4×5)](games/micro-shogi.md): Micro Shogi reduced game with king, pawn and gold a side solved: a draw over 869,287,068 positions; the full game is open · Brian Liou · [source](https://brianhliou.com/posts/micro-shogi/) · _partial, self-archived_
-- **2026-06-11** · [Chinese checkers (3 players, 37-cell star, 3 marbles each)](games/chinese-checkers-3p.md): Three-player Chinese checkers strongly solved on the 13-cell and 37-cell stars (1 and 3 marbles each): no forced win; any two players can force the third out · Brian Liou · [source](https://github.com/brianhliou/chinese-checkers-3p/releases/tag/tablebase-v1) · _solved, self-archived_
 
-[All 24 entries](pages/progress.md)
+[All 25 entries](pages/progress.md)
 <!-- END GENERATED:recent-progress -->
 
 ## Guides

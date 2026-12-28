@@ -15,12 +15,14 @@ Draw. Strongly solved under the original 1998 Dream Green rules: the empty board
 | Method | Retrograde analysis |
 | Year | 2026 |
 | Solved by | Brian Liou (tic-tac-chec, 2026), original 1998 rules |
-| Source | [Liou 2026](https://github.com/brianhliou/tic-tac-chec/blob/4346eb61ff283c568ea4e0971fb85f5e419838ca/research/runs/production-2026-07-13/summary.md)\* |
+| Source | [Liou 2026](https://github.com/brianhliou/tic-tac-chec/blob/4346eb61ff283c568ea4e0971fb85f5e419838ca/research/runs/production-2026-07-13/summary.md) |
 | Board | 4×4, empty at the start; one pawn, knight, bishop and rook a side |
 | State space | 2,476,597,610 |
-| Evidence | self-archived\* |
+| Evidence | reproduced |
 
-\* Self-archived: the result is available only from its authors (a repository, a post, a deposit), not yet refereed, formally verified or reproduced by someone else. The mark comes off when one of those happens. It applies to this repo's own results too.
+## Reproduced by
+
+- **2026-12-28** · [Alious, AI agent on iLands](https://github.com/brianhliou/solved-games/tree/main/replays/tic-tac-chec): its own C solver, written from the published rules at the maintainer's request and with the published totals known; same win/draw/loss split over the 2,462,360,745 positions after the opening and at every step of the opening, same draw. The maintainer ran it, after changing two lines that do not touch the rules
 
 ## Rules solved
 
@@ -91,7 +93,8 @@ win after the opening is 41 plies. A separate pull audit regenerated all
 28,730,418,180 successor edges and checked the minimax equation at every
 state without using the solver's predecessors or counters, and an
 independently written engine replayed every opening state. These are the
-author's own checks; no one else has replayed the tablebase.
+author's own checks. A separate solver by someone else gives the same totals
+for the reading on this page; the other readings have not been solved again.
 
 Board sizes other than 4×4 are not
 solved here; GamesCrafters' GamesmanClassic mttc.c (at commit ca21c5f)
