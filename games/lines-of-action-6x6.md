@@ -28,16 +28,17 @@ Black, moving first, can force a win; b6-b4 and c6-e4 are winning openings.
 | | |
 |---|---|
 | Status | Smaller board solved |
-| Solved so far | 6×6 starting position: Black wins with b6-b4 or c6-e4 (2008) |
+| Solved so far | 6×6 weakly solved from the starting position: Black, moving first, wins with b6-b4 or c6-e4 (2008) |
 | Next target | The standard 8×8 start under Computer Olympiad rules, with 7×7 as an intermediate target |
-| Barrier | compute, memory: Winands reports 220,375,986,787 searched nodes for the 6×6 opening b6-b4. His estimates for 8×8 are a state space of order 10^23 and a game tree of order 10^64. Proof-number search also faces memory limits because it retains its search tree. |
+| Barrier | compute, memory: Winands reports 220,375,986,787 nodes investigated to prove the 6×6 opening b6-b4, and estimates that 7×7 would take at least 10^6 times more nodes than 6×6. The paper's estimates for 8×8 are a state space of order 10^23 and a game tree of order 10^64. Plain proof-number search keeps its whole search tree in memory. |
 | Latest result | [Winands 2008](https://dke.maastrichtuniversity.nl/m.winands/documents/LoaNote.pdf) (2008-12) |
-| Last checked | 2026-10-25 |
+| Last checked | 2026-12-28 |
 | Record | [data/open/lines-of-action-8x8.yaml](../data/open/lines-of-action-8x8.yaml) |
 
 Searches for newer work:
 
 - 2026-10-25: looked for Lines of Action solved 7x7 8x8 Winands; Lines of Action 7x7 solved 2025 2026; Lines of Action 8x8 solved 2025 2026. Also inspected Winands's publication list.; found No later starting-position proof for 7×7 or 8×8 was found. Searches continued to return the 2008 6×6 paper. The author's publication list inspected is not a complete bibliography through 2026..
+- 2026-12-28: looked for a solution of 7×7 or 8×8 Lines of Action, by web search, in OpenAlex for works since 2009 that mention Lines of Action and solving (first 50 results), and on Winands's publication list; found none. The publication list names no later solving paper on Lines of Action than the 2008 note, and its newest items are from 2022..
 
 ## Engines
 

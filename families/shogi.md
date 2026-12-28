@@ -14,8 +14,8 @@
 
 | Problem | Status | Next target | Latest result | Last checked |
 |---|---|---|---|---|
-| [Micro Shogi (4×5)](../games/micro-shogi.md) | Open | Full Micro Shogi (about 5×10^14 reachable positions), after a smaller distributed rehearsal | [Liou 2026](https://brianhliou.com/posts/micro-shogi/) (2026-06-12)\* | 2026-10-25 |
-| [Shogi4 (4×4, Oca Studios)](../games/shogi4.md) | Open | Full Shogi4 from the start: about 3×10^13 reachable positions over a dense-rank index of 410,297,064,507,360 slots | [Liou 2026](https://brianhliou.com/posts/shogi4/) (2026-06-08)\* | 2026-10-25 |
+| [Micro Shogi (4×5)](../games/micro-shogi.md) | Open | Full Micro Shogi (about 5×10^14 reachable positions), after a smaller distributed rehearsal | [Liou 2026](https://brianhliou.com/posts/micro-shogi/) (2026-06-12)\* | 2026-12-28 |
+| [Shogi4 (4×4, Oca Studios)](../games/shogi4.md) | Open | Full Shogi4 from the start: an estimated 3×10^13 reachable positions over a dense-rank index of 410,297,064,507,360 slots | [Liou 2026](https://brianhliou.com/posts/shogi4/) (2026-06-08)\* | 2026-12-28 |
 
 ## Engines
 

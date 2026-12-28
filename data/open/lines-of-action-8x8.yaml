@@ -3,16 +3,17 @@ name: Lines of Action (8×8)
 genre: connection
 status: solved-smaller-board
 related_game: lines-of-action-6x6
-solved_up_to: "6×6 starting position: Black wins with b6-b4 or c6-e4 (2008)"
+solved_up_to: "6×6 weakly solved from the starting position: Black, moving first, wins with b6-b4 or c6-e4 (2008)"
 next_target: "The standard 8×8 start under Computer Olympiad rules, with 7×7 as an intermediate target"
 barrier:
   - compute
   - memory
 barrier_detail: >
-  Winands reports 220,375,986,787 searched nodes for the 6×6 opening b6-b4.
-  His estimates for 8×8 are a state space of order 10^23 and a game tree
-  of order 10^64. Proof-number search also faces memory limits because it
-  retains its search tree.
+  Winands reports 220,375,986,787 nodes investigated to prove the 6×6 opening
+  b6-b4, and estimates that 7×7 would take at least 10^6 times more nodes than
+  6×6. The paper's estimates for 8×8 are a state space of order 10^23 and a
+  game tree of order 10^64. Plain proof-number search keeps its whole search
+  tree in memory.
 cite: "Winands 2008"
 evidence: refereed
 sources:
@@ -32,6 +33,14 @@ absence_search:
       No later starting-position proof for 7×7 or 8×8 was found. Searches
       continued to return the 2008 6×6 paper. The author's publication list
       inspected is not a complete bibliography through 2026.
+  - date: "2026-12-28"
+    looked_for: >
+      a solution of 7×7 or 8×8 Lines of Action, by web search, in OpenAlex for
+      works since 2009 that mention Lines of Action and solving (first 50
+      results), and on Winands's publication list
+    found: >
+      none. The publication list names no later solving paper on Lines of
+      Action than the 2008 note, and its newest items are from 2022.
 history:
   - date: "2008-12"
     size_or_opening: "6×6 starting position, Computer Olympiad rules"
@@ -39,14 +48,16 @@ history:
     strength: weak
     credit: "Mark H. M. Winands"
     url: "https://dke.maastrichtuniversity.nl/m.winands/documents/LoaNote.pdf"
-last_checked: "2026-10-25"
+last_checked: "2026-12-28"
 notes: >
   Pieces move by the number of pieces of either colour on their line of
   travel. Each player tries to connect all surviving pieces; diagonal
   contact counts. The proof's rules draw simultaneous connection and a
   third repetition, and require a pass when no move is available.
 
-  Winands used two-level proof-number search, PN². Games often end with
-  many pieces still present, limiting the usefulness of small endgame
-  databases. Larger-board proofs must address search growth and the
-  memory needed to retain useful search information.
+  Winands used two-level proof-number search, PN², which needs less memory
+  than the plain form. Most 6×6 games end with many pieces still on the board,
+  11 on average, so small endgame databases do not help much there. For 7×7
+  the paper looks to faster processors, parallel search, longer runs and better
+  search; for 8×8 it says forward search alone is probably not enough, and that
+  databases of at least 16 pieces would help.

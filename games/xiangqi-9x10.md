@@ -11,25 +11,27 @@
 | | |
 |---|---|
 | Status | Partially solved (unverified) |
-| Solved so far | selected endgames: 8,705 material combinations, up to 13 pieces, in a public database |
+| Solved so far | selected endgames: 8,705 material combinations, up to 13 pieces, listed in a public online database (counted 2026-10-25); in 2026 Felicity EGTB 1.0 released downloadable tables for one attacking piece against none, one against one, and two against none |
 | Next target | every ending up to a fixed piece count, as chess has through 7 pieces |
-| Barrier | compute, memory: Material classes require the subgames reached by captures. Wu and Beal's 2002 results include a selected 10-piece class with 1,004,157,000 indexed entries. Their retrograde algorithm reduces memory use, but larger classes still require more positions to be indexed and evaluated. Repetition is decided by rules on chasing and checking rather than a simple draw, which the cloud database's documentation handles as Asian rules. |
+| Barrier | compute, memory: Material classes require the subgames reached by captures. Wu and Beal's 2002 results include a selected 10-piece class with 1,004,157,000 indexed entries. Their retrograde algorithm reduces memory use, but larger classes still require more positions to be indexed and evaluated. Repetition is not simply a draw: Felicity's README counts perpetual check and perpetual chase as losses, and the cloud database's documentation says its tables follow Asian rules. |
 | Latest result | [Chinese Chess Cloud Database](https://www.chessdb.cn/egtb_info.html)\* |
-| Last checked | 2026-10-25 |
+| Last checked | 2026-12-28 |
 | Record | [data/open/xiangqi-9x10.yaml](../data/open/xiangqi-9x10.yaml) |
 
-**Unverified:** The database's inventory pages are undated and name no author; the 8,705 count is a row count of those pages on 2026-10-25. Completion dates and independent correctness of the tables are not established, nor whether any piece count is covered completely. No source names the next target; it is this catalog's framing, by analogy with chess.
+**Unverified:** The database's inventory pages are undated and name no author; the 8,705 count is a row count of those pages on 2026-10-25, not repeated on 2026-12-28. Completion dates and independent correctness of the tables are not established, and no source says that any piece count is covered completely. Felicity's tables are checked by its own verifier. No source names the next target; it is this catalog's framing, by analogy with chess.
 
 Searches for newer work:
 
 - 2026-10-25: looked for "xiangqi endgame tablebases seven eight pieces solved 2025", "Chinese chess tablebases complete 2026", and "象棋 残局库"; read both chessdb.cn inventories.; found No published complete set of xiangqi endgame tables for any piece count, and no solution of the starting position. Felicity EGTB (restarted 2024) is a work in progress..
+- 2026-12-28: looked for a complete set of xiangqi tables for any piece count, or a solution of the starting position, by web search in English and Chinese, in OpenAlex for papers on Chinese chess endgame databases, and on the cloud database's front page, documentation and both inventories; found Felicity EGTB 1.0, now released with tables for three classes of xiangqi endings. No source claims every ending of a given piece count, and no solution of the starting position was found..
 
 ## Solution history
 
 | Date | Size or opening | Result | Strength | Credit | Source |
 |---|---|---|---|---|---|
-| 2002 | selected attacking-force versus defensive-force endgames and their subgames | 378 databases, about 35 billion entries, including a 10-piece ending that is a theoretical win | — | Ren Wu and Donald F. Beal | [source](https://library.slmath.org/books/Book42/files/wu.pdf) |
-| 2026-10-25 | public database of endgame tables | 8,705 material combinations listed, up to 13 pieces (counted on this date; the pages are undated) | — | Chinese Chess Cloud Database; its documentation credits Cyclone for the integrated tables | [source](https://www.chessdb.cn/egtb_info.html) |
+| 2002 | selected endgames in which one side has only defensive pieces, and their subgames | 378 databases counting all subgames, about 35 billion entries; they include the 10-piece ending of king, advisor, elephant, cannon and pawn against king, two advisors and two elephants, which the paper calls a theoretical win, provided the pawn has crossed or can safely cross the river and is not an 'old pawn' | — | Ren Wu and Donald F. Beal | [source](https://library.slmath.org/books/Book42/files/wu.pdf) |
+| 2026-10-25 | public database of endgame tables | 8,705 material combinations listed, up to 13 pieces (counted on this date; the pages are undated) | — | Chinese Chess Cloud Database; its documentation says it integrates the endgame tables of the program Cyclone (象棋旋风) | [source](https://www.chessdb.cn/egtb_info.html) |
+| 2026-12-10 | endings with one attacking piece (rook, cannon, horse or pawn) against none, one against one, and two against none, with advisors and elephants | 324, 666 and 810 endings, with exact distance to mate, released for download in Felicity EGTB 1.0; the README says all 666 one-against-one endings were generated and verified | — | Nguyen Hong Pham | [source](https://talkchess.com/viewtopic.php?p=1000730) |
 
 _Superseded rows stay in the table._
 
@@ -44,6 +46,8 @@ _Superseded rows stay in the table._
 - [Chinese Chess Cloud Database, DTM endgame-table inventory; undated](https://www.chessdb.cn/egtb_info_dtm.html)
 - [Chinese Chess Cloud Database documentation: integrated Cyclone tables and Asian rules](https://www.chessdb.cn/cloudbook_info.html)
 - [Ren Wu and Donald F. Beal, A Memory Efficient Retrograde Algorithm and Its Application To Chinese Chess Endgames, More Games of No Chance](https://library.slmath.org/books/Book42/files/wu.pdf) (2002)
+- [Nguyen Hong Pham, Felicity EGTB README: the xiangqi sets, their rules and what is verified](https://github.com/nguyenpham/FelicityEgtb)
+- [phhnguyen, Why Felicity EGTB?, TalkChess: the three downloadable xiangqi sets](https://talkchess.com/viewtopic.php?p=1000730) (2026-12-10)
 - [Xiangqi.com, How to Play Chinese Chess: board dimensions and pieces](https://www.xiangqi.com/how-to-play-xiangqi)
 
 \* Self-archived: the result is available only from its authors (a repository, a post, a deposit), not yet refereed, formally verified or reproduced by someone else. The mark comes off when one of those happens. It applies to this repo's own results too.
@@ -55,7 +59,9 @@ wide and ten deep. Published retrograde analyses solve selected endgames by
 working backward from wins and losses, using the smaller endings reached by
 captures to evaluate larger ones.
 
-Wu and Beal's 2002 work built 378 such databases. The Chinese Chess Cloud
-Database now lists tables for 8,705 combinations of material, from 3 to 13
-pieces, most of them between 7 and 10. Neither amounts to every ending of
-a given size, the step chess reached for seven pieces in 2018.
+Wu and Beal's 2002 work built 378 such databases. On 25 October 2026 the
+Chinese Chess Cloud Database listed tables for 8,705 combinations of
+material, from 3 to 13 pieces, most of them between 7 and 10. In December
+2026 Felicity EGTB 1.0 released tables that can be downloaded, for endings
+with one or two attacking pieces on the board. None of these is presented as
+every ending of a given size, which chess has through seven pieces.

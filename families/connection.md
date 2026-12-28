@@ -24,7 +24,7 @@ Hex is also *ultra-weakly* solved for every board size: the first player wins by
 | Problem | Status | Next target | Latest result | Last checked |
 |---|---|---|---|---|
 | [Hex (10×10, remaining openings)](../games/hex-9x9.md#open-hex-10x10) | Partially solved | The other 46 openings on 10×10 | [Pawlewicz & Hayward 2013](https://sites.ualberta.ca/~hayward/papers/pawlhayw.pdf) (2013) | 2026-12-28 |
-| [Lines of Action (8×8)](../games/lines-of-action-6x6.md#open-lines-of-action-8x8) | Smaller board solved | The standard 8×8 start under Computer Olympiad rules, with 7×7 as an intermediate target | [Winands 2008](https://dke.maastrichtuniversity.nl/m.winands/documents/LoaNote.pdf) (2008-12) | 2026-10-25 |
+| [Lines of Action (8×8)](../games/lines-of-action-6x6.md#open-lines-of-action-8x8) | Smaller board solved | The standard 8×8 start under Computer Olympiad rules, with 7×7 as an intermediate target | [Winands 2008](https://dke.maastrichtuniversity.nl/m.winands/documents/LoaNote.pdf) (2008-12) | 2026-12-28 |
 | [Tak (4×4)](../games/tak-3x3.md#open-tak-4x4) | Smaller board solved | 4×4 | [Achiam 2016; Marrow 2025](https://arxiv.org/abs/2509.05844) (2025-09-06) | 2026-12-28 |
 | [Y (side 7)](../games/y.md#open-y-side-7) | Smaller board solved | Side 7 (28 cells), slice by slice | [Liou 2026](https://github.com/brianhliou/game-solver) (2026-06-19)\* | 2026-12-28 |
 

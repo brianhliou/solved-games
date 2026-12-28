@@ -16,7 +16,7 @@
 | Problem | Status | Next target | Latest result | Last checked |
 |---|---|---|---|---|
 | [Chess (8×8)](../games/chess-8x8.md) | Partially solved | Complete 8-piece win/draw/loss and DTZ50 tables, without castling rights | [Bourzutschky & Fiekas 2026](https://github.com/lichess-org/op1) (2026)\* | 2026-12-28 |
-| [Xiangqi (Chinese chess)](../games/xiangqi-9x10.md) | Partially solved | every ending up to a fixed piece count, as chess has through 7 pieces | [Chinese Chess Cloud Database](https://www.chessdb.cn/egtb_info.html)\* | 2026-10-25 |
+| [Xiangqi (Chinese chess)](../games/xiangqi-9x10.md) | Partially solved | every ending up to a fixed piece count, as chess has through 7 pieces | [Chinese Chess Cloud Database](https://www.chessdb.cn/egtb_info.html)\* | 2026-12-28 |
 
 ## Engines
 

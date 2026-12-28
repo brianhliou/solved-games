@@ -2,18 +2,19 @@ id: micro-shogi
 name: Micro Shogi (4×5)
 genre: shogi
 status: open
-solved_up_to: "Reduced-material sibling games only: king and pawn a side (457,993 positions) and king, pawn and gold a side (869,287,068 positions), both draws from the start; no value for the full game"
+solved_up_to: "Reduced-material sibling games only: king and pawn a side (457,993 canonical reachable positions) and king, pawn and gold a side (869,287,068), both draws from the start. For the full game, the Fairy-Stockfish wiki reports from an engine search that Sente wins with 1.G34, without claiming a proof"
 next_target: "Full Micro Shogi (about 5×10^14 reachable positions), after a smaller distributed rehearsal"
 barrier:
   - compute
   - storage
   - memory
 barrier_detail: >
-  Reachable positions from the start are estimated at 3.0×10^14 to 6.2×10^14
+  For a table of every position: reachable positions from the start are
+  estimated at 3.0×10^14 to 6.2×10^14
   (point estimate about 5×10^14). A dense-rank solver must index every
   arrangement, about 3.9×10^15 slots after the left-right fold, so the working
-  value table is about 1 PB, with about 660 to 1,200 core-years of compute and
-  $40,000 to $70,000 on bare metal. Memory was already the wall on the K+P+G
+  value table alone is about 1 PB, with about 660 to 1,200 core-years of compute
+  and $40,000 to $70,000 on bare metal ($150,000 to $280,000 in the cloud). Memory was already the wall on the K+P+G
   rung: the stored-predecessor solver needed about 60.5 GiB on a 64 GB
   machine, and a dense-rank rerun that generates predecessors on demand cut
   that to about 6.86 GiB.
@@ -30,26 +31,37 @@ sources:
     url: "https://github.com/brianhliou/micro-shogi/blob/6225f4a1ff0cd69a50f27154a6b597cfdaeeef63/research/rules.md"
   - title: "micro-shogi findings: the state-space estimate, the calibration runs and the arrangement-basis cost"
     url: "https://github.com/brianhliou/micro-shogi/blob/6225f4a1ff0cd69a50f27154a6b597cfdaeeef63/research/findings.md"
+  - title: "Fairy-Stockfish wiki, Solved games: Micro shogi, an engine search the page does not call a proof (last edited 3 March 2023)"
+    url: "https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Solved-games"
+    date: "2023-03-03"
+  - title: "Fairy-Stockfish variant definitions: the rules of its micro variant (read as of 2026-12-28)"
+    url: "https://github.com/fairy-stockfish/Fairy-Stockfish/blob/master/src/variant.cpp"
   - title: "Wikipedia, Micro shogi"
     url: "https://en.wikipedia.org/wiki/Micro_shogi"
 absence_search:
   - date: "2026-10-25"
     looked_for: "web search for a solution, tablebase or perfect-play result for Micro Shogi"
     found: "none; the nearest result was a 2024 estimate of the reachable positions of Minishogi (5×5), which is also unsolved"
+  - date: "2026-12-28"
+    looked_for: "web search for a solution, tablebase or perfect-play result for Micro Shogi; newer commits in the micro-shogi repository"
+    found: "the Fairy-Stockfish wiki's engine result for the full game, which the October search missed; no proof and no table of the full game, and no newer commit"
 history:
+  - date: "2023-03-03"
+    size_or_opening: "full game, after 1.G34 (b1b2)"
+    result: "engine search, not claimed as a proof: Sente wins, and all other first moves lose; the output shown gives mate in 42 against Gote at depth 73, after about 245 billion nodes (date of the page's last edit)"
+    credit: "Fairy-Stockfish wiki, which names no one for this result"
+    url: "https://github.com/fairy-stockfish/Fairy-Stockfish/wiki/Solved-games"
   - date: "2026-06-05"
     size_or_opening: "reduced game: king and pawn a side"
-    result: "draw from the start; 135,804 wins, 2,956 losses, 319,233 draws (457,993 positions), longest mate 29 plies"
-    strength: strong
-    credit: "Brian Liou"
-    url: "https://github.com/brianhliou/micro-shogi/blob/6225f4a1ff0cd69a50f27154a6b597cfdaeeef63/research/findings.md"
-  - date: "2026-06-11"
-    size_or_opening: "reduced game: king, pawn and gold a side"
-    result: "draw from the start; 606,922,331 wins, 142,074,547 losses, 120,290,190 draws (869,287,068 positions), longest mate 155 plies; reproduced by a dense-rank rerun on 2026-06-12"
-    strength: strong
+    result: "draw from the start; 135,804 wins, 2,956 losses, 319,233 draws for the side to move (457,993 canonical reachable positions), longest mate 29 plies"
     credit: "Brian Liou"
     url: "https://brianhliou.com/posts/micro-shogi/"
-last_checked: "2026-10-25"
+  - date: "2026-06-11"
+    size_or_opening: "reduced game: king, pawn and gold a side"
+    result: "draw from the start; 606,922,331 wins, 142,074,547 losses, 120,290,190 draws for the side to move (869,287,068 canonical reachable positions), longest mate 155 plies; matched by the author's own dense-rank rerun on 2026-06-12"
+    credit: "Brian Liou"
+    url: "https://brianhliou.com/posts/micro-shogi/"
+last_checked: "2026-12-28"
 notes: >
   Rules as solved (the repo's rules spec, from English Wikipedia's Micro
   shogi and Japanese Wikipedia's 五分摩訶将棋, which agree on every
@@ -66,9 +78,17 @@ notes: >
   capture, which gives the same win and loss values. Neither source states a
   repetition rule, so positions unresolved after the win/loss fixpoint are
   draws, with no perpetual-check rule; whether to model orthodox shogi's
-  perpetual-check loss is left open.
+  perpetual-check loss is left open. The spec marks two points as inferred
+  rather than stated: each piece's exact move, given only as the same as in
+  shogi, and that the King does not flip when it captures.
+  The Fairy-Stockfish wiki lists games the engine can solve in practice,
+  without claiming a game-theoretical proof. Its rules for Micro Shogi differ
+  from the solver's at least on repetition: the engine's current definition
+  starts from the same position but has a perpetual-check rule. That result has not been checked here.
   The solved rungs are reduced games with fewer pieces on the same board and
   rules, not endgames of the real game, since drops recycle material; they
-  give no value for Micro Shogi from the start. This is the maintainer's own
-  work, available only from the micro-shogi repository and the post, so it
-  carries the self-archived mark.
+  give no value for Micro Shogi from the start. The post and the repository
+  give every position in them a value but use no strength word for them, so
+  none is given here; the run dates are the repository's. This is the
+  maintainer's own work, available only from the micro-shogi repository and
+  the post, so it carries the self-archived mark.
