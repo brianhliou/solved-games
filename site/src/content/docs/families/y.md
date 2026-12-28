@@ -16,8 +16,12 @@ meaning an extra stone never hurts (p. 163), but applies the theorem to Hex;
 applying it to Y is [this list's own step](/games/connection/y/).
 
 Sides 1 through 6 were strongly solved in 2026 by Brian Liou's game-solver, a
-retrograde solve that computes the value of every position. Three
-independent solve paths agree on every value. The explorer below plays perfect moves for sides 3–5, solving each board in your browser.
+retrograde solve that computes the value of every position. The committed tests
+compare the reachable and dense solvers' values for every reachable side-4
+position, and the sliced and dense solvers' win/loss totals and start value for
+sides 1–5. These solve paths share the same rules code, and the tests do not
+establish agreement on every position for side 6.
+The explorer below plays perfect moves for sides 3–5, solving each board in your browser.
 [Sources and prior art](/games/connection/y/).
 
 ## The family, by size

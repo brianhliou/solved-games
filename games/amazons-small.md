@@ -25,14 +25,14 @@ First player wins on 5x6 (and on 5x5, 4x5, 5x4, 4x6, 4x7); 6x4 and 4x4 are secon
 | | |
 |---|---|
 | Status | Smaller board solved (unverified) |
-| Solved so far | 5×6 (first player wins), with 4×5, 5×4, 4×6 and 4×7 (first player) and 6×4 (second player) (journal issue March 2015); 5×5 (2001) |
+| Solved so far | 5×6 (first player wins), with 4×5, 5×4, 4×6 and 4×7 (first player) and 6×4 (second player) (paper dated March 2014, print issue March 2015); 5×5 (2001) |
 | Next target | The standard 10×10 start, with the 6×5 and 6×6 starts as intermediate targets |
-| Barrier | branching, compute: Müller and Tegos count over 2,000 possible first moves on the 10×10 board and several hundred legal moves during most of the game. They call 6×6 much harder than 5×5. The largest published proof is for 5×6, where Song and Müller give 410 first moves. |
+| Barrier | branching, compute: Müller and Tegos count over 2,000 possible first moves on the 10×10 board and several hundred legal moves during most of the game. They call 6×6 much harder than 5×5. The largest published proof is for 5×6. |
 | Latest result | [Song & Müller 2015](https://web.archive.org/web/2025/https://webdocs.cs.ualberta.ca/~mmueller/ps/2015/2015-Solve-Amazons.pdf) (2015-03) |
 | Last checked | 2026-12-28 |
 | Record | [data/open/amazons-10x10.yaml](../data/open/amazons-10x10.yaml) |
 
-**Unverified:** The 2015 paper itself could not be opened. Its results were checked against the abstract in the OpenAlex record and its date against the Crossref record. The 410 first moves, the proof-tree checker and the four amazons a side on these boards come from earlier readings of search-indexed text. Müller's pages moved in September 2026 and the paper, his Amazons pages and the 2023 slides were not at the new address on 2026-12-28; the links here go to archived copies, which were not opened.
+**Unverified:** Song and Müller's paper itself could not be opened. Its results were checked against the abstract in the OpenAlex record, which dates it 13 March 2014, and its print issue, March 2015, against the Crossref record. The proof-tree checker and the four amazons a side on these boards come from earlier readings of search-indexed text. Müller's pages moved in September 2026 and the paper, his Amazons pages and the 2023 slides were not at the new address on 2026-12-28; the links here go to archived copies, which were not opened.
 
 Searches for newer work:
 
@@ -47,8 +47,9 @@ Searches for newer work:
 
 ## References
 
-- [J. Song and M. Müller, An Enhanced Solver for The Game of Amazons (preprint PDF), IEEE TCIAIG 7(1):16-27, 2015](https://webdocs.cs.ualberta.ca/~mmueller/ps/2014/2014-TCIAIG-amazons_solver-preprint.pdf)
-- [OpenAlex record of the same paper, with its abstract: the winner on each board except 4x4 (IEEE TCIAIG 7(1), pp. 16–27)](https://api.openalex.org/works/doi:10.1109/TCIAIG.2014.2309077)
+- [J. Song and M. Müller, An Enhanced Solver for The Game of Amazons (preprint PDF), IEEE TCIAIG 7(1):16-27, dated March 2014, print issue March 2015](https://webdocs.cs.ualberta.ca/~mmueller/ps/2014/2014-TCIAIG-amazons_solver-preprint.pdf)
+- [OpenAlex record of the same paper, with its abstract: the winner on each board except 4x4 (IEEE TCIAIG 7(1), pp. 16–27, dated 13 March 2014)](https://api.openalex.org/works/doi:10.1109/TCIAIG.2014.2309077)
+- [Crossref record of the same paper: print issue March 2015](https://api.crossref.org/works/10.1109/TCIAIG.2014.2309077)
 - [An Enhanced Solver for the Game of Amazons, IEEE Transactions on Computational Intelligence and AI in Games (IEEE Xplore)](https://ieeexplore.ieee.org/document/6766782/)
 - [J. Song, An Enhanced Solver for the Game of Amazons (MSc thesis, University of Alberta, 2013)](https://ualberta.scholaris.ca/items/6175488e-cf76-4e98-b51c-799cf1c9e9fc)
 - [M. Müller and T. Tegos, Experiments in Computer Amazons (2002)](https://library.slmath.org/books/Book42/files/muller.pdf)
@@ -74,17 +75,17 @@ combinatorial game theory. Each gives the value of the start with a winning
 strategy proved by the search tree, which is a weak solution; there is no
 tablebase of all reachable positions. The headline board is 5x6 (4 amazons a
 side, standard corner setup), a first-player win proved by Jiaxing Song and
-Martin Müller in 2012, described in their 2015 IEEE TCIAIG paper and Song's
-2013 MSc thesis. Song and Müller give 410 first moves at the 5x6 start.
+Martin Müller in 2012, described in their IEEE TCIAIG paper (dated March 2014;
+volume 7, issue 1, printed March 2015) and Song's 2013 MSc thesis.
 
 On the standard 4-amazon corner setup, 4x4 is a second-player win, reported
 by Müller and Tegos in 2002. 5x5 is a first-player
-win (Müller, GPW 2001, proven 4 Jan 2001). Song and Müller (2012/2015) found
+win (Müller, GPW 2001, proven 4 Jan 2001). Song and Müller found
 4x5, 5x4, 4x6, 4x7 and 5x6 first-player wins and 6x4 a second-player win.
 Narrow, tall boards such as 4x5 favour the first player through an early blocking move,
 while their transposes (5x4, 6x4) are harder and can flip the result. The
 authors state that no other board sizes, queen counts or starting setups had
-published solutions as of 2015.
+published solutions when they wrote.
 
 The solver uses combinatorial-game-theory bounds (thermographs,
 infinitesimals) to prune and to find wins early, endgame databases for
@@ -94,9 +95,10 @@ Amazons from an arbitrary position is PSPACE-complete (Furtak, Kiyomi, Uno and
 Buro, 2005), and deciding simple Amazons endgames is NP-equivalent (Buro,
 2001), which is why only tiny boards are solved.
 
-The 2015 paper, Song's thesis and Müller's pages could not be opened on
+Song and Müller's paper, Song's thesis and Müller's pages could not be opened on
 28 December 2026. That day the winner on each board was checked against the
 paper's abstract in the OpenAlex record (all but 4x4) and Müller and Tegos's
-paper (4x4 and 5x5, p. 259). The 410 first moves come from search-indexed text
-of the 2015 paper. The amazons a side, the setup, the day of the 5x5 proof and
-the remarks on board shape were not checked again.
+paper (4x4 and 5x5, p. 259). The 2012 date of the 5x6 proof, the statement
+that no other board sizes, queen counts or starting setups had published
+solutions, the amazons a side, the setup, the day of the 5x5 proof and the
+remarks on board shape were not checked again.

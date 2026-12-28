@@ -3,7 +3,7 @@ name: Amazons (10×10)
 genre: cgt
 status: solved-smaller-board
 related_game: amazons-small
-solved_up_to: "5×6 (first player wins), with 4×5, 5×4, 4×6 and 4×7 (first player) and 6×4 (second player) (journal issue March 2015); 5×5 (2001)"
+solved_up_to: "5×6 (first player wins), with 4×5, 5×4, 4×6 and 4×7 (first player) and 6×4 (second player) (paper dated March 2014, print issue March 2015); 5×5 (2001)"
 next_target: "The standard 10×10 start, with the 6×5 and 6×6 starts as intermediate targets"
 barrier:
   - branching
@@ -11,24 +11,24 @@ barrier:
 barrier_detail: >
   Müller and Tegos count over 2,000 possible first moves on the 10×10 board and
   several hundred legal moves during most of the game. They call 6×6 much harder
-  than 5×5. The largest published proof is for 5×6, where Song and Müller give
-  410 first moves.
+  than 5×5. The largest published proof is for 5×6.
 cite: "Song & Müller 2015"
 evidence: refereed
 unverified: >
-  The 2015 paper itself could not be opened. Its results were checked against
-  the abstract in the OpenAlex record and its date against the Crossref record.
-  The 410 first moves, the proof-tree checker and the four amazons a side on
+  Song and Müller's paper itself could not be opened. Its results were checked
+  against the abstract in the OpenAlex record, which dates it 13 March 2014, and
+  its print issue, March 2015, against the Crossref record.
+  The proof-tree checker and the four amazons a side on
   these boards come from earlier readings of search-indexed text. Müller's pages
   moved in September 2026 and the paper, his Amazons pages and the 2023 slides
   were not at the new address on 2026-12-28; the links here go to archived
   copies, which were not opened.
 sources:
-  - title: "Jiaxing Song and Martin Müller, An Enhanced Solver for the Game of Amazons (IEEE TCIAIG, March 2015)"
+  - title: "Jiaxing Song and Martin Müller, An Enhanced Solver for the Game of Amazons (IEEE TCIAIG 7(1), dated March 2014, print issue March 2015)"
     url: "https://web.archive.org/web/2025/https://webdocs.cs.ualberta.ca/~mmueller/ps/2015/2015-Solve-Amazons.pdf"
     date: "2015-03"
     primary: true
-  - title: "OpenAlex record of the same paper, with its abstract: the winner on each board (IEEE TCIAIG 7(1), pp. 16–27)"
+  - title: "OpenAlex record of the same paper, with its abstract: the winner on each board (IEEE TCIAIG 7(1), pp. 16–27, dated 13 March 2014)"
     url: "https://api.openalex.org/works/doi:10.1109/TCIAIG.2014.2309077"
   - title: "Crossref record of the same paper: print issue March 2015, and a reference to Müller, Solving 5×5 Amazons (GPW 2001)"
     url: "https://api.crossref.org/works/10.1109/TCIAIG.2014.2309077"
@@ -76,7 +76,7 @@ history:
     size_or_opening: "4×5, 5×4, 4×6, 6×4, 4×7 and 5×6"
     result: "first player wins on each listed board except 6×4, where the second player wins"
     strength: weak
-    credit: "Jiaxing Song and Martin Müller; journal publication of the proofs"
+    credit: "Jiaxing Song and Martin Müller; print issue of the paper with the proofs, which is dated March 2014"
     url: "https://web.archive.org/web/2025/https://webdocs.cs.ualberta.ca/~mmueller/ps/2015/2015-Solve-Amazons.pdf"
 last_checked: "2026-12-28"
 notes: >
