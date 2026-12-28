@@ -6,7 +6,7 @@
 
 *Also known as: Nash, John, Con-Tac-Tix, Polygon.*
 
-First player (Black) wins with perfect play. All 81 opening moves on the 9×9 board are now resolved: the most-central openings win for the first player, while losing openings exist near the obtuse corners — so the first player wins simply by opening on a central cell.
+First player (Black) wins with perfect play. All 81 opening moves on the 9×9 board are now resolved: the most-central openings win for the first player, while losing openings lie mostly along the first player's own edges and include the acute corners — so the first player wins simply by opening on a central cell.
 
 | | |
 |---|---|
@@ -24,10 +24,12 @@ First player (Black) wins with perfect play. All 81 opening moves on the 9×9 bo
 
 | Date | Size or opening | Result | Strength | Credit | Source |
 |---|---|---|---|---|---|
-| 2003 | 7×7, all openings | first player wins | Weak | Hayward, Björnsson, Johanson, Kan, Po & van Rijswijck | [source](https://webdocs.cs.ualberta.ca/~hayward/papers/solving7x7hex.pdf) |
-| 2009 | 8×8, all openings | first player wins | Weak | Philip Henderson, Broderick Arneson & Ryan B. Hayward | [source](https://webdocs.cs.ualberta.ca/~hayward/papers/solve8.pdf) |
-| 2012-04 | 9×9, all openings | first player wins | Weak | Jakub Pawlewicz & Ryan B. Hayward | [source](https://webdocs.cs.ualberta.ca/~hayward/papers/pawlhayw.pdf) |
-| 2013 | 10×10, opening f5 | Black (first player) wins with f5; open entry hex-10x10 tracks the rest | — | Jakub Pawlewicz & Ryan B. Hayward | [source](https://webdocs.cs.ualberta.ca/~hayward/papers/pawlhayw.pdf) |
+| 1969 | larger boards, 10×10 included: openings at the acute corner and at the cell beside it on the first player's own edge | first player loses; the proof names no winning reply | — | Anatole Beck, as reported by Jack van Rijswijck (2006) | [source](https://sites.ualberta.ca/~hayward/theses/jack.pdf) |
+| 2003 | 7×7, all openings | winner found for each of the 49 openings; the first player wins the board | Weak | Hayward, Björnsson, Johanson, Kan, Po & van Rijswijck | [source](https://webdocs.cs.ualberta.ca/~hayward/papers/solving7x7hex.pdf) |
+| 2009 | 8×8, all openings | winner found for each opening; the first player wins the board | Weak | Philip Henderson, Broderick Arneson & Ryan B. Hayward | [source](https://webdocs.cs.ualberta.ca/~hayward/papers/solve8.pdf) |
+| 2012-04 | 9×9, all openings | winner found for each opening; the first player wins the board | Weak | Jakub Pawlewicz & Ryan B. Hayward | [source](https://sites.ualberta.ca/~hayward/hex/) |
+| 2013-03 | 10×10, opening f5 | Black (first player) wins with f5; open entry hex-10x10 tracks the rest | — | Jakub Pawlewicz & Ryan B. Hayward | [source](https://webdocs.cs.ualberta.ca/~hayward/papers/pawlhayw.pdf) |
+| 2013 | 10×10, opening b9 | first player wins; dated 2013 on Hayward's course page and 2014 on his slides | — | Jakub Pawlewicz, Ryan B. Hayward and colleagues | [source](https://sites.ualberta.ca/~hayward/396/jem/hex.html) |
 
 _Superseded rows stay in the table._
 
@@ -37,19 +39,18 @@ _Superseded rows stay in the table._
 
 | | |
 |---|---|
-| Status | Partially solved (unverified) |
-| Solved so far | 9×9 all openings (weak); 10×10 two openings, f5 (the centre) and b9 |
-| Next target | The current table of solved 10×10 opening cells from Hayward's group |
-| Barrier | compute: Forward depth-first proof-number search. The one published 10×10 opening (f5) took 63 days; the hardest 9×9 opening took 111 days on a 24-core machine (Pawlewicz and Hayward 2013). Each further cell is on the order of 100+ core-days. |
-| Latest result | [Pawlewicz & Hayward 2013](https://webdocs.cs.ualberta.ca/~hayward/papers/pawlhayw.pdf) (2013) |
-| Last checked | 2026-12-24 |
+| Status | Partially solved |
+| Solved so far | 9×9: every opening (weak). 10×10: 4 of the 50 openings that differ under rotation. The first player wins at the centre (f5, or e6 on the turned board) and at b9, and loses at the acute corner a1 and at the cell beside it on the first player's own edge |
+| Next target | The other 46 openings on 10×10 |
+| Barrier | compute: Parallel depth-first proof-number search. On 24 threads of a 12-core machine the 10×10 centre took 63 days, and the hardest 9×9 opening (a6) took 111 days (Pawlewicz and Hayward 2013, Table 1). The two losing openings were not searched: they follow from a proof that names no winning reply. |
+| Latest result | [Pawlewicz & Hayward 2013](https://sites.ualberta.ca/~hayward/papers/pawlhayw.pdf) (2013) |
+| Last checked | 2026-12-28 |
 | Record | [data/open/hex-10x10.yaml](../data/open/hex-10x10.yaml) |
-
-**Unverified:** Which 10×10 cells beyond f5 and b9 are solved. A Hayward talk (slides undated, probably BIRS 2022) lists more cells with the goal of all 50, but its PDF could not be read as text on 2026-10-17. b9 rests on Hayward's course page, which dates it to 2013 and names no paper.
 
 Searches for newer work:
 
 - 2026-12-24: looked for a complete 10×10 solution, after a December 2026 forum post said 10×10 without the swap rule is solved; found no paper, program or proof newer than 2013; the post's claim already follows from the f5 result, since one winning opening settles the game without swap.
+- 2026-12-28: looked for any 10×10 opening solved beyond these four; found none; Hayward's slides of June 2022 and July 2023 show the same four, and his course page of September 2026 still counts two solved wins.
 
 ## Engines
 
@@ -62,6 +63,8 @@ Searches for newer work:
 - [Scalable Parallel DFPN Search — Springer (CG 2013), DOI 10.1007/978-3-319-09165-5_12](https://link.springer.com/chapter/10.1007/978-3-319-09165-5_12)
 - [University of Alberta Computer Hex Research Group (April 2012 completion of all 9×9 openings)](https://webdocs.cs.ualberta.ca/~hayward/hex/)
 - [Ryan Hayward, Hex course history (centre and b9 solved on 10×10 by 2013)](https://webdocs.cs.ualberta.ca/~hayward/355/jem/hex.html)
+- [Ryan B. Hayward, "hex etc – open problems", talk slides, BIRS, 3-5 June 2022: on 10×10 the first player wins with b9 and e6 and loses with a1 and a2; the goal is all 50 openings (PDF p. 61; board diagram p. 55)](https://sites.ualberta.ca/~hayward/talks/hex.open.birs22.pdf)
+- [Ryan B. Hayward, "Hex: centermost opening wins?", talk slides, NCM29, Aalborg, 3-7 July 2023: every winning 9×9 opening on a board diagram (PDF p. 46), and the four known 10×10 openings (p. 47)](https://sites.ualberta.ca/~hayward/talks/hex.ncm29.pdf)
 - [Philip Henderson, Broderick Arneson & Ryan B. Hayward, "Solving 8×8 Hex", IJCAI 2009, pp. 505-510 (precursor: all 8×8 openings solved by the same group/solver lineage)](https://webdocs.cs.ualberta.ca/~hayward/papers/solve8.pdf)
 - [Hex (board game) — Wikipedia (secondary; summarizes solved board sizes 7×7-10×10 and the Nash strategy-stealing / Hex theorem)](https://en.wikipedia.org/wiki/Hex_(board_game))
 

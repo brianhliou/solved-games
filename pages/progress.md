@@ -25,7 +25,7 @@ New results, corrections and re-checks, newest first, with credit.
 
 ## 2025
 
-- **2025-11-10** · [Kōnane (8×7 and 8×8)](../games/konane.md): Kōnane weakly solved on all boards up to 7×7 and strongly up to 6×6; 8×7 and 8×8 stopped at a 21-day limit · Benedikt Siefke · [source](https://doc.neuro.tu-berlin.de/bachelor/2026-02-23-BA-BenediktSiefke.pdf) · _partial, thesis_
+- **2025-11-10** · [Kōnane (8×7 and 8×8)](../games/konane.md): Kōnane weakly solved on all boards up to 7×7 and strongly up to 6×6; 8×7, 7×8 and 8×8 stopped at a 21-day limit, with the central opening on 8×7 shown to lose for Black · Benedikt Siefke · [source](https://doc.neuro.tu-berlin.de/bachelor/2026-02-23-BA-BenediktSiefke.pdf) · _partial, thesis_
 - **2025-11** · [Pylos](../games/pylos.md): Pylos strongly solved under three rule sets; the second player wins under each · Yuki Sanno, Atsuya Yamamoto and Kunihito Hoki · [source](https://doi.org/10.1177/13896911261418683) · _solved, unverified_
 - **2025-09-06** · [Tak (3×3)](../games/tak-3x3.md): 3×3 Tak is a first-player forced win from every starting position, extending Joshua Achiam's 2016 solution, which opens in a corner · Joseph Marrow · [source](https://arxiv.org/abs/2509.05844) · _solved, preprint_
 - **2025-07-01** · [Connect Four](../games/connect-four.md): Complete win, draw and loss table for every Connect Four position, built in 47 hours on one processor core (89.6 GB) · Markus Böck · [source](https://arxiv.org/abs/2507.05267) · _solved, preprint_
@@ -34,15 +34,17 @@ New results, corrections and re-checks, newest first, with credit.
 
 - **2024-10** · [Misère Connect Four](../games/misere-connect-four.md): Misère Connect Four solved: the second player wins on the standard board with a strategy simple enough to memorise · Robert J. Steele and Daniel B. Larremore · [source](https://arxiv.org/abs/2410.05551) · _solved_
 - **2024** · [Go (6×6)](../games/go-5x5.md#open-go-6x6): 5×5 Go solved under positional superko: the first player wins the whole board · Owen Randall, Martin Müller, Ting-Han Wei & Ryan Hayward · [source](https://www.ijcai.org/proceedings/2024/774) · _solved_
+- **2024** · [Kōnane (8×7 and 8×8)](../games/konane.md): Kōnane solved on the 7×7 board, as reported in Siefke's 2025 thesis; the 2024 thesis itself is not public · Sheng-Yu Wu · [source](https://doc.neuro.tu-berlin.de/bachelor/2026-02-23-BA-BenediktSiefke.pdf) · _partial, thesis, unverified_
 
 ## 2023
 
 - **2023-05-14** · [Mijnlieff](../games/mijnlieff.md): Mijnlieff solved: the second player wins. Francesco Righini published the same result in the ICGA Journal in 2025 · Kate Morley · [source](https://iamkate.com/data/mijnlieff/) · _solved_
 
-## 2021
+## 2022
 
-- **2021** · [Kōnane (8×7 and 8×8)](../games/konane.md): Narrow-board Kōnane analysed; the Triple and Quadruple cases left open · Jos W. H. M. Uiterwijk · [source](https://journals.sagepub.com/doi/pdf/10.3233/ICG-220198) · _partial_
+- **2022-02-21** · [Kōnane (8×7 and 8×8)](../games/konane.md): Narrow-board Kōnane: 1×n and 2×n solved, 3×n and 4×n solved in part · Jos W. H. M. Uiterwijk · [source](https://api.crossref.org/works/10.3233/ICG-220198) · _partial_
 
 ## 2013
 
+- **2013** · [Hex (10×10, remaining openings)](../games/hex-9x9.md#open-hex-10x10): A second 10×10 Hex opening, b9, solved: the first player wins · Jakub Pawlewicz, Ryan B. Hayward and colleagues · [source](https://sites.ualberta.ca/~hayward/396/jem/hex.html) · _partial_
 - **2013** · [Hex (10×10, remaining openings)](../games/hex-9x9.md#open-hex-10x10): All 9×9 Hex openings solved, and the first 10×10 opening (f5, 63 days) · Jakub Pawlewicz & Ryan B. Hayward · [source](https://webdocs.cs.ualberta.ca/~hayward/papers/pawlhayw.pdf) · _solved, partial_

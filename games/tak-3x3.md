@@ -47,12 +47,13 @@ _Superseded rows stay in the table._
 | Next target | 4×4 |
 | Barrier | storage: Stacks make positions hard to hash and the 4×4 state space is not known. Measure a sample before estimating the solve. |
 | Latest result | [Achiam 2016; Marrow 2025](https://arxiv.org/abs/2509.05844) (2025-09-06) |
-| Last checked | 2026-10-17 |
+| Last checked | 2026-12-28 |
 | Record | [data/open/tak-4x4.yaml](../data/open/tak-4x4.yaml) |
 
 Searches for newer work:
 
 - 2026-10-17: looked for web searches "Tak 4x4 solved" and "Tak 5x5 solved"; found no solver or result for 4×4 or 5×5.
+- 2026-12-28: looked for a 4×4 or 5×5 solution, a newer version of Marrow's paper, and Tak solvers on GitHub, by web search; found none; Marrow's paper still has one version, and the only solved boards found are 3×3.
 
 ## Engines
 

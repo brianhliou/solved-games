@@ -13,7 +13,7 @@ barrier_detail: >
 cite: "Achiam 2016; Marrow 2025"
 evidence: preprint
 sources:
-  - title: "Joseph Marrow, \"The 3×3 Solution to the Game of Tak\", arXiv:2509.05844 (2025-09-06): 3×3 is a first-player forced win from any starting position. Solves the openings Achiam left out and reproduces Achiam's solution in an appendix. The abstract names no larger board; the paper notes that much Tak analysis is unpublished, on forums."
+  - title: "Joseph E. Marrow, \"The 3×3 Solution to the Game of Tak\", arXiv:2509.05844 (2025-09-06): 3×3 is a first-player forced win from any starting position. Solves the openings Achiam left out and reproduces Achiam's solution in an appendix. No result for a larger board; the paper notes that much Tak analysis is unpublished, on forums (p. 1)."
     url: "https://arxiv.org/abs/2509.05844"
     date: "2025-09-06"
     primary: true
@@ -25,6 +25,9 @@ absence_search:
   - date: "2026-10-17"
     looked_for: "web searches \"Tak 4x4 solved\" and \"Tak 5x5 solved\""
     found: "no solver or result for 4×4 or 5×5"
+  - date: "2026-12-28"
+    looked_for: "a 4×4 or 5×5 solution, a newer version of Marrow's paper, and Tak solvers on GitHub, by web search"
+    found: "none; Marrow's paper still has one version, and the only solved boards found are 3×3"
 history:
   - date: "2016-05-10"
     size_or_opening: "3×3, Black started in a corner"
@@ -34,9 +37,10 @@ history:
   - date: "2025-09-06"
     size_or_opening: "3×3, every other starting position"
     result: "first player (White) forced win"
-    credit: "Joseph Marrow"
+    credit: "Joseph E. Marrow"
     url: "https://arxiv.org/abs/2509.05844"
-last_checked: "2026-10-17"
+last_checked: "2026-12-28"
 notes: >
   The weakest of the open entries: its open status rests on searches that found
   nothing, and Tak forums were not read. A correction is the most likely change.
+  The barrier is this list's own judgement; neither source discusses solving 4×4.

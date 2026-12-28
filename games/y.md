@@ -39,10 +39,14 @@ _Superseded rows stay in the table._
 | Status | Smaller board solved |
 | Solved so far | Sides 1-6 strongly solved; first player wins at every size |
 | Next target | Side 7 (28 cells), slice by slice |
-| Barrier | memory, storage: Side 6 is 2,173,243,128 count-legal positions, solved in about 13 minutes on one core in about 1 GB of RAM. Side 7's count-legal index exceeds 2^32, so it needs 64-bit indexing and a value table larger than RAM (disk-paged slices). An estimate of about 10^13 positions dates from 2026-06-19 and was not rechecked. |
+| Barrier | memory, storage: The solver works through the board one stone count at a time and holds two such slices in memory. Side 6 has 2,173,243,128 count-legal positions and needs about 800 MB that way. The same count for side 7 is 4,142,457,992,363 positions, about 1,900 times as many, and its two largest neighbouring slices would take about 1.3 TB at one byte a position. Side 7 therefore needs 64-bit indexing and slices kept on disk. |
 | Latest result | [Liou 2026](https://github.com/brianhliou/game-solver) (2026-06-19)\* |
-| Last checked | 2026-10-17 |
+| Last checked | 2026-12-28 |
 | Record | [data/open/y-side-7.yaml](../data/open/y-side-7.yaml) |
+
+Searches for newer work:
+
+- 2026-12-28: looked for a solution of Y on side 7 or larger, by web search and on the GamesCrafters page for Y; found none; the GamesCrafters page offers any side length but gives no winners.
 
 ## References
 

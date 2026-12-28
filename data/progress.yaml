@@ -128,7 +128,7 @@
 
 - date: "2025-11-10"
   id: konane
-  what: "Kōnane weakly solved on all boards up to 7×7 and strongly up to 6×6; 8×7 and 8×8 stopped at a 21-day limit"
+  what: "Kōnane weakly solved on all boards up to 7×7 and strongly up to 6×6; 8×7, 7×8 and 8×8 stopped at a 21-day limit, with the central opening on 8×7 shown to lose for Black"
   credit: "Benedikt Siefke"
   url: "https://doc.neuro.tu-berlin.de/bachelor/2026-02-23-BA-BenediktSiefke.pdf"
   labels: [partial, thesis]
@@ -161,6 +161,13 @@
   url: "https://www.ijcai.org/proceedings/2024/774"
   labels: [solved]
 
+- date: "2024"
+  id: konane
+  what: "Kōnane solved on the 7×7 board, as reported in Siefke's 2025 thesis; the 2024 thesis itself is not public"
+  credit: "Sheng-Yu Wu"
+  url: "https://doc.neuro.tu-berlin.de/bachelor/2026-02-23-BA-BenediktSiefke.pdf"
+  labels: [partial, thesis, unverified]
+
 - date: "2023-05-14"
   id: mijnlieff
   what: "Mijnlieff solved: the second player wins. Francesco Righini published the same result in the ICGA Journal in 2025"
@@ -168,11 +175,18 @@
   url: "https://iamkate.com/data/mijnlieff/"
   labels: [solved]
 
-- date: "2021"
+- date: "2022-02-21"
   id: konane
-  what: "Narrow-board Kōnane analysed; the Triple and Quadruple cases left open"
+  what: "Narrow-board Kōnane: 1×n and 2×n solved, 3×n and 4×n solved in part"
   credit: "Jos W. H. M. Uiterwijk"
-  url: "https://journals.sagepub.com/doi/pdf/10.3233/ICG-220198"
+  url: "https://api.crossref.org/works/10.3233/ICG-220198"
+  labels: [partial]
+
+- date: "2013"
+  id: hex-10x10
+  what: "A second 10×10 Hex opening, b9, solved: the first player wins"
+  credit: "Jakub Pawlewicz, Ryan B. Hayward and colleagues"
+  url: "https://sites.ualberta.ca/~hayward/396/jem/hex.html"
   labels: [partial]
 
 - date: "2013"

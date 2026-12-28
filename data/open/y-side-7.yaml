@@ -9,11 +9,12 @@ barrier:
   - memory
   - storage
 barrier_detail: >
-  Side 6 is 2,173,243,128 count-legal positions, solved in about 13 minutes on
-  one core in about 1 GB of RAM. Side 7's count-legal index exceeds 2^32, so it
-  needs 64-bit indexing and a value table larger than RAM (disk-paged slices).
-  An estimate of about 10^13 positions dates from 2026-06-19 and was not
-  rechecked.
+  The solver works through the board one stone count at a time and holds two
+  such slices in memory. Side 6 has 2,173,243,128 count-legal positions and
+  needs about 800 MB that way. The same count for side 7 is 4,142,457,992,363
+  positions, about 1,900 times as many, and its two largest neighbouring slices
+  would take about 1.3 TB at one byte a position. Side 7 therefore needs 64-bit
+  indexing and slices kept on disk.
 cite: "Liou 2026"
 evidence: self-archived
 sources:
@@ -21,20 +22,40 @@ sources:
     url: "https://github.com/brianhliou/game-solver"
     date: "2026-06-19"
     primary: true
+  - title: "game-solver, the commit that added the side-6 solver: about 800 MB for side 6, and side 7 needs slices on disk"
+    url: "https://github.com/brianhliou/game-solver/commit/891f85ef94d3e58f2784d5d16c4cc680f3d3a748"
+    date: "2026-06-19"
+  - title: "game-solver, Y source code: the slice sizes that the position counts here add up"
+    url: "https://github.com/brianhliou/game-solver/blob/891f85ef94d3e58f2784d5d16c4cc680f3d3a748/engine/src/games/y.rs"
+  - title: "Jack van Rijswijck, \"Set Colouring Games\", PhD thesis, University of Alberta, 2006: a full Y board has exactly one winner (p. 28), Y is isotone, meaning an extra stone never hurts (p. 163), and such games are first-player wins (p. 41, Theorem 5.6.2)"
+    url: "https://sites.ualberta.ca/~hayward/theses/jack.pdf"
+    date: "2006"
+absence_search:
+  - date: "2026-12-28"
+    looked_for: "a solution of Y on side 7 or larger, by web search and on the GamesCrafters page for Y"
+    found: "none; the GamesCrafters page offers any side length but gives no winners"
 history:
-  - date: "1975"
+  - date: "2006"
     size_or_opening: "all sizes"
     result: "first player wins (strategy stealing, names no moves)"
     strength: ultra-weak
-    credit: "Craige Schensted & Charles Titus"
-    url: "https://en.wikipedia.org/wiki/Y_(game)"
+    credit: "follows from Jack van Rijswijck's thesis; the argument is older"
+    url: "https://sites.ualberta.ca/~hayward/theses/jack.pdf"
   - date: "2026-06-19"
     size_or_opening: "sides 1-6"
     result: "first player wins at every size; no position is a draw"
     strength: strong
     credit: "Brian Liou"
     url: "https://github.com/brianhliou/game-solver"
-last_checked: "2026-10-17"
+last_checked: "2026-12-28"
 notes: >
   This is the maintainer's own result, available only from the game-solver
   repository, so it carries the self-archived mark until someone replays it.
+  Position counts add C(n, a) × C(n − a, b) over every stone count, where n is
+  the number of cells and the first player's stones a equal b or b + 1. For
+  side 6 this gives the solver's own total.
+
+  This entry used to credit the first-player win on every board size to
+  Schensted and Titus's 1975 book "Mudcrack Y and Poly-Y", linking Wikipedia.
+  The book was not read and the Wikipedia page does not state the result, so the
+  row now points to a source that supports it.

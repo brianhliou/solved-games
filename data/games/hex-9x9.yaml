@@ -9,7 +9,7 @@ family: connection
 genre: connection
 board: 9×9 rhombus of hexagonal cells (81 cells); two opposite sides per player, first player connects their pair; no-swap (no pie rule) ruleset
 result: first-player-win
-result_detail: "First player (Black) wins with perfect play. All 81 opening moves on the 9×9 board are now resolved: the most-central openings win for the first player, while losing openings exist near the obtuse corners — so the first player wins simply by opening on a central cell."
+result_detail: "First player (Black) wins with perfect play. All 81 opening moves on the 9×9 board are now resolved: the most-central openings win for the first player, while losing openings lie mostly along the first player's own edges and include the acute corners — so the first player wins simply by opening on a central cell."
 strength: weak
 method:
   - depth-first-pns
@@ -28,29 +28,39 @@ solved_by: "Jakub Pawlewicz & Ryan B. Hayward (building on Henderson, Arneson & 
 verified: true
 evidence: refereed
 history:
+  - date: "1969"
+    size_or_opening: "larger boards, 10×10 included: openings at the acute corner and at the cell beside it on the first player's own edge"
+    result: "first player loses; the proof names no winning reply"
+    credit: "Anatole Beck, as reported by Jack van Rijswijck (2006)"
+    url: "https://sites.ualberta.ca/~hayward/theses/jack.pdf"
   - date: "2003"
     size_or_opening: "7×7, all openings"
-    result: "first player wins"
+    result: "winner found for each of the 49 openings; the first player wins the board"
     strength: weak
     credit: "Hayward, Björnsson, Johanson, Kan, Po & van Rijswijck"
     url: "https://webdocs.cs.ualberta.ca/~hayward/papers/solving7x7hex.pdf"
   - date: "2009"
     size_or_opening: "8×8, all openings"
-    result: "first player wins"
+    result: "winner found for each opening; the first player wins the board"
     strength: weak
     credit: "Philip Henderson, Broderick Arneson & Ryan B. Hayward"
     url: "https://webdocs.cs.ualberta.ca/~hayward/papers/solve8.pdf"
   - date: "2012-04"
     size_or_opening: "9×9, all openings"
-    result: "first player wins"
+    result: "winner found for each opening; the first player wins the board"
     strength: weak
     credit: "Jakub Pawlewicz & Ryan B. Hayward"
-    url: "https://webdocs.cs.ualberta.ca/~hayward/papers/pawlhayw.pdf"
-  - date: "2013"
+    url: "https://sites.ualberta.ca/~hayward/hex/"
+  - date: "2013-03"
     size_or_opening: "10×10, opening f5"
     result: "Black (first player) wins with f5; open entry hex-10x10 tracks the rest"
     credit: "Jakub Pawlewicz & Ryan B. Hayward"
     url: "https://webdocs.cs.ualberta.ca/~hayward/papers/pawlhayw.pdf"
+  - date: "2013"
+    size_or_opening: "10×10, opening b9"
+    result: "first player wins; dated 2013 on Hayward's course page and 2014 on his slides"
+    credit: "Jakub Pawlewicz, Ryan B. Hayward and colleagues"
+    url: "https://sites.ualberta.ca/~hayward/396/jem/hex.html"
 sources:
   - title: "Jakub Pawlewicz & Ryan B. Hayward, \"Scalable Parallel DFPN Search\", Computers and Games (CG 2013), LNCS 8427, pp. 138-150, Springer 2014 (DOI 10.1007/978-3-319-09165-5_12) — solves all thirteen previously intractable 9×9 openings and the first 10×10 opening"
     url: "https://webdocs.cs.ualberta.ca/~hayward/papers/pawlhayw.pdf"
@@ -60,6 +70,10 @@ sources:
     url: "https://webdocs.cs.ualberta.ca/~hayward/hex/"
   - title: "Ryan Hayward, Hex course history (centre and b9 solved on 10×10 by 2013)"
     url: "https://webdocs.cs.ualberta.ca/~hayward/355/jem/hex.html"
+  - title: "Ryan B. Hayward, \"hex etc – open problems\", talk slides, BIRS, 3-5 June 2022: on 10×10 the first player wins with b9 and e6 and loses with a1 and a2; the goal is all 50 openings (PDF p. 61; board diagram p. 55)"
+    url: "https://sites.ualberta.ca/~hayward/talks/hex.open.birs22.pdf"
+  - title: "Ryan B. Hayward, \"Hex: centermost opening wins?\", talk slides, NCM29, Aalborg, 3-7 July 2023: every winning 9×9 opening on a board diagram (PDF p. 46), and the four known 10×10 openings (p. 47)"
+    url: "https://sites.ualberta.ca/~hayward/talks/hex.ncm29.pdf"
   - title: "Philip Henderson, Broderick Arneson & Ryan B. Hayward, \"Solving 8×8 Hex\", IJCAI 2009, pp. 505-510 (precursor: all 8×8 openings solved by the same group/solver lineage)"
     url: "https://webdocs.cs.ualberta.ca/~hayward/papers/solve8.pdf"
   - title: "Hex (board game) — Wikipedia (secondary; summarizes solved board sizes 7×7-10×10 and the Nash strategy-stealing / Hex theorem)"

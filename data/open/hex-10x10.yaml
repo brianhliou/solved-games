@@ -3,65 +3,94 @@ name: Hex (10×10, remaining openings)
 genre: connection
 status: partially-solved
 related_game: hex-9x9
-solved_up_to: "9×9 all openings (weak); 10×10 two openings, f5 (the centre) and b9"
-next_target: "The current table of solved 10×10 opening cells from Hayward's group"
+solved_up_to: "9×9: every opening (weak). 10×10: 4 of the 50 openings that differ under rotation. The first player wins at the centre (f5, or e6 on the turned board) and at b9, and loses at the acute corner a1 and at the cell beside it on the first player's own edge"
+next_target: "The other 46 openings on 10×10"
 barrier:
   - compute
 barrier_detail: >
-  Forward depth-first proof-number search. The one published 10×10 opening (f5)
-  took 63 days; the hardest 9×9 opening took 111 days on a 24-core machine
-  (Pawlewicz and Hayward 2013). Each further cell is on the order of 100+
-  core-days.
+  Parallel depth-first proof-number search. On 24 threads of a 12-core machine
+  the 10×10 centre took 63 days, and the hardest 9×9 opening (a6) took 111 days
+  (Pawlewicz and Hayward 2013, Table 1). The two losing openings were not
+  searched: they follow from a proof that names no winning reply.
 cite: "Pawlewicz & Hayward 2013"
 evidence: refereed
-unverified: >
-  Which 10×10 cells beyond f5 and b9 are solved. A Hayward talk (slides undated,
-  probably BIRS 2022) lists more cells with the goal of all 50, but its PDF could
-  not be read as text on 2026-10-17. b9 rests on Hayward's course page, which
-  dates it to 2013 and names no paper.
 sources:
-  - title: "Jakub Pawlewicz & Ryan B. Hayward, \"Scalable Parallel DFPN Search\", Computers and Games 2013 (LNCS 8427, 2014): all 9×9 openings and the first 10×10 opening (f5, 63 days)"
-    url: "https://webdocs.cs.ualberta.ca/~hayward/papers/pawlhayw.pdf"
+  - title: "Jakub Pawlewicz & Ryan B. Hayward, \"Scalable Parallel DFPN Search\", Computers and Games 2013 (LNCS 8427, 2014): the last thirteen 9×9 openings and the first 10×10 opening (f5, 63 days)"
+    url: "https://sites.ualberta.ca/~hayward/papers/pawlhayw.pdf"
     date: "2013"
     primary: true
-  - title: "Ryan B. Hayward, Hex course page (University of Alberta): two 10×10 openings solved, the centre and b9, both wins"
+  - title: "Ryan B. Hayward, \"hex etc – open problems\", talk slides, BIRS, 3-5 June 2022: 10×10 wins b9 and e6, losses a1 and a2, goal of all 50 openings (PDF p. 61; board diagram p. 55)"
+    url: "https://sites.ualberta.ca/~hayward/talks/hex.open.birs22.pdf"
+    date: "2022-06"
+  - title: "Ryan B. Hayward, \"Hex: centermost opening wins?\", talk slides, NCM29, Aalborg, 3-7 July 2023: the same four 10×10 openings on a board diagram (PDF p. 47)"
+    url: "https://sites.ualberta.ca/~hayward/talks/hex.ncm29.pdf"
+    date: "2023-07"
+  - title: "Ryan B. Hayward, Hex course page (University of Alberta, page generated 2026-09-07): two 10×10 openings solved, the centre and b9, both wins"
+    url: "https://sites.ualberta.ca/~hayward/396/jem/hex.html"
+    date: "2026-09-07"
+  - title: "Ryan B. Hayward, earlier Hex course page (page generated 2025-04-03): a1 and b1 provably lose on 10×10, with no winning reply known"
     url: "https://sites.ualberta.ca/~hayward/355/jem/hex.html"
-  - title: "Ryan B. Hayward, Hex open problems talk (slides, undated; probably BIRS 2022): further 10×10 cells, goal of all 50"
-    url: "https://webdocs.cs.ualberta.ca/~hayward/talks/hex.open.birs22.pdf"
+    date: "2025-04-03"
+  - title: "Jack van Rijswijck, \"Set Colouring Games\", PhD thesis, University of Alberta, 2006: Beck's 1969 proof that these two openings lose (p. 3, Figure 1.2)"
+    url: "https://sites.ualberta.ca/~hayward/theses/jack.pdf"
+    date: "2006"
+  - title: "Jakub Pawlewicz, Ryan Hayward, Philip Henderson & Broderick Arneson, \"Stronger Virtual Connections in Hex\", IEEE TCIAIG 7(2), June 2015: the authors' solver has solved all 9×9 and two 10×10 openings (p. 166)"
+    url: "https://sites.ualberta.ca/~hayward/papers/strongervcs.pdf"
+    date: "2015-06"
+  - title: "Ryan B. Hayward, Computer Hex page (University of Alberta): last 9×9 opening solved in April 2012, 10×10 centre in March 2013"
+    url: "https://sites.ualberta.ca/~hayward/hex/"
 history:
+  - date: "1969"
+    size_or_opening: "10×10 among other sizes, openings at the acute corner and at the cell beside it on the first player's own edge"
+    result: "first player loses; the proof names no winning reply"
+    credit: "Anatole Beck, as reported by Jack van Rijswijck (2006)"
+    url: "https://sites.ualberta.ca/~hayward/theses/jack.pdf"
   - date: "2003"
     size_or_opening: "7×7, all openings"
-    result: "first player wins"
+    result: "winner found for each of the 49 openings; the first player wins the board"
     strength: weak
     credit: "Hayward, Björnsson, Johanson, Kan, Po & van Rijswijck"
-    url: "https://webdocs.cs.ualberta.ca/~hayward/papers/solving7x7hex.pdf"
+    url: "https://sites.ualberta.ca/~hayward/papers/solving7x7hex.pdf"
   - date: "2009"
     size_or_opening: "8×8, all openings"
-    result: "first player wins"
+    result: "winner found for each opening; the first player wins the board"
     strength: weak
     credit: "Philip Henderson, Broderick Arneson & Ryan B. Hayward"
-    url: "https://webdocs.cs.ualberta.ca/~hayward/papers/solve8.pdf"
-  - date: "2013"
+    url: "https://sites.ualberta.ca/~hayward/papers/solve8.pdf"
+  - date: "2012-04"
     size_or_opening: "9×9, all openings"
-    result: "first player wins"
+    result: "winner found for each opening; the first player wins the board"
     strength: weak
     credit: "Jakub Pawlewicz & Ryan B. Hayward"
-    url: "https://webdocs.cs.ualberta.ca/~hayward/papers/pawlhayw.pdf"
-  - date: "2013"
-    size_or_opening: "10×10, opening f5"
-    result: "Black (first player) wins with f5; 63 days"
+    url: "https://sites.ualberta.ca/~hayward/hex/"
+  - date: "2013-03"
+    size_or_opening: "10×10, opening f5 (the centre)"
+    result: "first player wins; 63 days"
     credit: "Jakub Pawlewicz & Ryan B. Hayward"
-    url: "https://webdocs.cs.ualberta.ca/~hayward/papers/pawlhayw.pdf"
+    url: "https://sites.ualberta.ca/~hayward/papers/pawlhayw.pdf"
   - date: "2013"
     size_or_opening: "10×10, opening b9"
-    result: "first player wins with b9"
+    result: "first player wins; dated 2013 on Hayward's course page and 2014 on his slides"
     credit: "Jakub Pawlewicz, Ryan B. Hayward and colleagues"
-    url: "https://sites.ualberta.ca/~hayward/355/jem/hex.html"
+    url: "https://sites.ualberta.ca/~hayward/396/jem/hex.html"
 absence_search:
   - date: "2026-12-24"
     looked_for: "a complete 10×10 solution, after a December 2026 forum post said 10×10 without the swap rule is solved"
     found: "no paper, program or proof newer than 2013; the post's claim already follows from the f5 result, since one winning opening settles the game without swap"
-last_checked: "2026-12-24"
+  - date: "2026-12-28"
+    looked_for: "any 10×10 opening solved beyond these four"
+    found: "none; Hayward's slides of June 2022 and July 2023 show the same four, and his course page of September 2026 still counts two solved wins"
+last_checked: "2026-12-28"
 notes: >
-  The 7×7 to 9×9 rows and the f5 row come from this repo's hex-9x9 record. Not
-  checked: whether any 10×10 result after 2013 has appeared in a paper.
+  Turning the board by 180 degrees swaps f5 with e6 and b9 with i2, so each pair
+  is one opening. The 100 cells make 50 such pairs.
+
+  The second losing cell has two names. Hayward's 2022 slides call it a2 and his
+  course page calls it b1, "row 1 on player's side". The slide diagrams place it
+  on the first player's own edge, so both names mean the same cell. In the
+  lettering of the 2013 paper it is b1: there, a2 lies on the other edge, and on
+  9×9 the first player wins with it.
+
+  No paper describing the b9 run was found. That result rests on Hayward's
+  slides and course pages, and on the 2015 paper's count of two solved 10×10
+  openings. Hayward and Toft's book "Hex: The Full Story" (2019) was not read.
