@@ -13,7 +13,7 @@ result: first-player-win
 result_detail: "First player (the player to move) wins on 11x11 (and on 2x2, 3x3, 4x4, 6x6, 7x7, 8x8, 9x9, 10x10); 1x1 and 5x5 are second-player wins."
 strength: weak
 method:
-  - alpha-beta+db
+  - knowledge-based
   - mathematical-proof
 distance_to_result: "Up to 60 plies on 11x11 (a full 11x11 board holds at most 60 dominoes); exact principal-variation length not published as a single figure."
 # The 11x11 proof's investigated-node count belongs in notes; no state-space or full
@@ -49,9 +49,10 @@ notes: |
 
   Jos Uiterwijk solved 11x11 in 2016 with his program MUDoS: the player who
   moves first wins, whether that is Vertical or Horizontal. The proof searched
-  259,689,994,008 nodes over roughly half a year on a single desktop. MUDoS
-  combines alpha-beta search with large transposition tables, endgame databases,
-  and move ordering and bounds from combinatorial game theory. It also re-solved
+  259,689,994,008 nodes over almost half a year on a single desktop. MUDoS
+  combines search and a transposition table with rules based on the number of
+  safe moves each player has left. Endgame databases were tried only in a
+  preliminary experiment, not in the 11x11 proof. It also re-solved
   boards up to 10x10 far faster and settled several rectangular boards that had
   been open.
 

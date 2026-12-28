@@ -42,6 +42,13 @@
   url: "https://doi.org/10.5281/zenodo.25241831"
   labels: [solved, self-archived]
 
+- date: "2026-11-02"
+  id: international-draughts-10x10
+  what: "International draughts endings: exact values for 92% of five men v four men and 45% of five men v five men, not counting positions with a capture"
+  credit: "Michel Grimminck"
+  url: "https://damforum.nl/viewtopic.php?p=149669"
+  labels: [partial, self-archived, unverified]
+
 - date: "2026-10-30"
   id: royal-game-of-ur
   what: "Royal Game of Ur strongly solved under the Finkel, Blitz and Masters rules: with perfect play the first player wins 51.54%, 50.41% and 50.48% of games"

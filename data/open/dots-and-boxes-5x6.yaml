@@ -3,25 +3,27 @@ name: Dots and Boxes (5×6 boxes)
 genre: cgt
 status: solved-smaller-board
 related_game: dots-and-boxes
-solved_up_to: "5×5 boxes: first player wins 13–12 (2014 announcement)"
+solved_up_to: "5×5 boxes: first player wins 13–12 (announced in January 2014 for William Fraser's program the Shark; not independently verified)"
 next_target: "The empty 5×6-box board: determine its perfect-play score and a strategy attaining it"
 barrier:
   - compute
   - storage
 barrier_detail: >
-  Fraser reported roughly 30 trillion endgame positions for 5×5. Barker and
-  Korf explain that each additional edge doubles the number of unscored board
-  configurations before reductions; larger boards increase both the search
-  and database construction work.
+  The 5×5 announcement gives roughly 30 trillion positions in the endgame
+  database, which its author had worked on for about 8 years. Barker and Korf
+  count 2 to the power p unscored positions for a board with p edges. By this
+  list's own count 5×5 boxes have 60 edges and 5×6 boxes have 71.
 cite: "Fraser 2014"
 evidence: self-archived
 unverified: >
-  Fraser's original Little Golem announcement could not be retrieved. Its
-  score, database size and opening coverage were checked against Phil
-  Carmody's contemporaneous quotation. Independent verification of the
-  announced proof was not established.
+  The original message on the Little Golem forum was not found. Its score,
+  database size and opening coverage were checked against Phil Carmody's
+  quotation, which does not name the message's author. It calls verification
+  and publication the next steps, and neither was found. The 2011 short paper
+  on 4×5 could not be opened on 2026-12-28; the 2012 paper reports the same
+  result.
 sources:
-  - title: "Phil Carmody, Dots at 5x5 solved! (quoting William Fraser's announcement)"
+  - title: "Phil Carmody, Dots at 5x5 solved! (quoting a Little Golem forum message about William Fraser's program the Shark)"
     url: "https://groups.google.com/g/rec.games.abstract/c/-z5Y9JRlZJ8"
     date: "2014-01-17"
     primary: true
@@ -29,7 +31,7 @@ sources:
     url: "https://cdn.aaai.org/ojs/8046/8046-13-11574-1-2-20201228.pdf"
     date: "2011"
   - title: "Joseph K. Barker and Richard E. Korf, Solving Dots-And-Boxes (AAAI 2012)"
-    url: "https://content.jbarker.net/papers/Barker_Korf_Dots_And_Boxes.pdf"
+    url: "https://www.jbarker.net/papers/Barker_Korf_Dots_And_Boxes.pdf"
     date: "2012"
   - title: "Richard J. Nowakowski, Unsolved Problems in Combinatorial Games, section C1 (2025)"
     url: "https://library.slmath.org/books/Book71/files/GONC6-04.pdf"
@@ -45,34 +47,43 @@ absence_search:
       The survey still reports Fraser's 5×5 claim. Search results included
       BoxesZero (2025), a playing agent with additional endgame theory,
       without a larger empty-board solution.
+  - date: "2026-12-28"
+    looked_for: >
+      an empty board larger than 5×5 boxes solved, or a second solution of
+      5×5, by web search and in OpenAlex for Dots and Boxes papers since 2014;
+      also section C1 of the 2025 survey
+    found: >
+      none. The survey still reports 5×5 as Fraser's claim. By their abstracts,
+      BoxesZero (2025) and Dotsformer (2026) are playing programs.
 history:
   - date: "2010"
     size_or_opening: "4×4 boxes"
-    result: "draw; retrograde analysis evaluates every board configuration"
-    strength: strong
-    credit: "David Wilson; dated by Barker and Korf, outcome reported by Nowakowski"
+    result: "draw; retrograde analysis finds the value of every unique position"
+    credit: "David Wilson; 2010 is the year Barker and Korf cite for his website, outcome reported by Nowakowski"
     url: "https://library.slmath.org/books/Book71/files/GONC6-04.pdf"
   - date: "2011"
     size_or_opening: "4×5 boxes"
     result: "draw from the empty board"
-    strength: weak
     credit: "Joseph K. Barker and Richard E. Korf"
-    url: "https://cdn.aaai.org/ojs/8046/8046-13-11574-1-2-20201228.pdf"
+    url: "https://www.jbarker.net/papers/Barker_Korf_Dots_And_Boxes.pdf"
   - date: "2014-01"
     size_or_opening: "5×5 boxes"
     result: "announced first-player win, 13–12, through one opening and its symmetric copies"
-    strength: weak
     credit: "William Fraser, program the Shark"
     url: "https://groups.google.com/g/rec.games.abstract/c/-z5Y9JRlZJ8"
-last_checked: "2026-10-25"
+last_checked: "2026-12-28"
 notes: >
   Players draw edges between adjacent dots. Completing a box captures it and
   requires another move; the higher box count wins. Sizes here count boxes,
   so a 5×5 game uses a 6×6 array of dots.
 
   Barker and Korf combined alpha-beta search with chain analysis, symmetry
-  reductions and transposition tables. Fraser's later announcement describes
-  an endgame database feeding an opening book with fewer than 400,000
-  positions. It reports eight symmetric winning moves representing one
-  opening. Extending the proof to a larger empty board requires controlling
-  the early search as well as the endgame database.
+  reductions and transposition tables. The 2014 announcement describes an
+  endgame database and an opening book with fewer than 400,000 positions. It
+  reports eight proven winning first moves, all the same move by symmetry, and
+  suspects that at least 48 of the 60, possibly all, also win.
+
+  The announcement and the 2012 paper do not call these solutions weak or
+  strong, so no strength is given. Sources disagree on 3×3: Barker and Korf
+  give a second-player win by three boxes, while the 2025 survey says
+  first-player win.

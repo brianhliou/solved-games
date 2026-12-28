@@ -2,14 +2,16 @@ id: international-draughts-10x10
 name: International draughts (10×10)
 genre: capture
 status: partially-solved
-solved_up_to: "every ending with up to 7 pieces (2007); 8-piece endings split 4–4 or 5–3 (2009); every 8-piece ending and part of 9 and 10 (self-reported, 2026)"
-next_target: "every 10-piece ending with five pieces a side; 18.9% of its non-capture positions are resolved"
+solved_up_to: "endings with up to 7 pieces (2007) and 8-piece endings split 4–4 or 5–3 (2009), both by Ed Gilbert; in 2026 Michel Grimminck reports all endings with 1 to 8 pieces, and exact values for about 92% of five men v four men and 45% of five men v five men, not counting positions with a capture (not independently verified)"
+next_target: "every ending of five men against five men, no kings; 44.9% of its non-capture positions have an exact value"
 barrier:
   - compute
   - storage
 barrier_detail: >
-  Grimminck reports 171 GB for the partial 10-piece database and identifies
-  further prerequisite subdatabases as the next work. Gilbert's 2009
+  Grimminck reported 171 GB for the partial five-men-a-side database in October
+  2026, and 1.192 TiB for all the databases together in November. Going on to
+  6 v 5 and perhaps 6 v 6 would, Grimminck says, need a different indexing
+  scheme and give lower percentages. Gilbert's 2009
   4-versus-4 and 5-versus-3 build covered 16.5 trillion positions, used
   365 GB for WLD data, and took 2.65 CPU years to build plus 2.91 CPU years
   to verify. These historical costs are not an estimate for completing
@@ -17,20 +19,25 @@ barrier_detail: >
 cite: "Grimminck 2026"
 evidence: self-archived
 unverified: >
-  The newest statistics explicitly say WDL correctness is not independently
-  verified. Grimminck also reports a full 1–8-piece build, but its coverage
-  of imbalanced material distributions was not established from a detailed
-  inventory. Coverage of tournament move-count draw rules is not documented
-  in the cited database descriptions. Gilbert's earlier 9-piece descriptions
-  do not establish complete 9-piece coverage.
+  Grimminck's statistics pages say the results have not been independently
+  verified, and a note there says they do not honour the 25-move rule. The
+  8-piece table lists every 4–4 and 5–3 split but only two 6–2 splits and no
+  7–1, although the announcement says 1 to 8 pieces. Gilbert's 2007 page says
+  all positions with 2 to 7 pieces; the later database documentation limits
+  each side to five pieces.
 sources:
-  - title: "Michel Grimminck (MichelG), 10 piece endgame databases, World Draughts Forum"
+  - title: "Michel Grimminck (MichelG), 10 piece endgame databases, World Draughts Forum: post of 2 November 2026"
+    url: "https://damforum.nl/viewtopic.php?p=149669"
+    date: "2026-11-02"
+    primary: true
+  - title: "The same thread, opening post: endings with 1 to 8 pieces and the first partial 9- and 10-piece databases"
     url: "https://damforum.nl/viewtopic.php?t=8907"
     date: "2026-10-19"
-    primary: true
-  - title: "Michel Grimminck, Dragon partial 5050 database statistics"
+  - title: "Michel Grimminck, Dragon database statistics: index of the full and partial tables"
+    url: "https://www.mdgsoftware.nl/draughts/stats/index.html"
+  - title: "Michel Grimminck, Dragon partial 5050 database statistics (five men v five men)"
     url: "https://www.mdgsoftware.nl/draughts/stats/partial-details-5050.html"
-  - title: "Michel Grimminck, Dragon partial 5040 database statistics"
+  - title: "Michel Grimminck, Dragon partial 5040 database statistics (five men v four men)"
     url: "https://www.mdgsoftware.nl/draughts/stats/partial-details-5040.html"
   - title: "Ed Gilbert, Kingsrow International: Culemborg 2007 and endgame databases"
     url: "https://edgilbert.org/InternationalDraughts/Culemborg2007.htm"
@@ -56,28 +63,42 @@ absence_search:
       2026-10-21 follow-up. No later completion, complete 9-piece database,
       or proof of the starting position's value was located. Kingsrow's
       September 2026 12-piece announcement concerns English checkers.
+  - date: "2026-12-28"
+    looked_for: >
+      later posts in Grimminck's thread, other databases of 9 or more pieces,
+      and a proof of the starting position, by web search, on the Kingsrow news
+      page and in OpenAlex for international draughts papers since 2010
+    found: >
+      Grimminck's post of 2026-11-02, which raises the five-men-a-side coverage
+      from 19% to 45%. Nothing later adds results. No complete 9-piece database
+      and no proof of the starting position were found.
 history:
-  - date: "2007-12-05"
-    size_or_opening: "every ending with 2 to 7 pieces"
-    result: "Kingsrow databases completed"
+  - date: "2007"
+    size_or_opening: "every ending with 2 to 7 pieces, and some 8- and 9-piece endings"
+    result: "Kingsrow databases completed; the 9-piece part includes five men v four men"
     credit: "Ed Gilbert"
     url: "https://edgilbert.org/InternationalDraughts/Culemborg2007.htm"
   - date: "2009-07-06"
     size_or_opening: "8-piece endings with 4 versus 4 or 5 versus 3 pieces"
-    result: "WLD values for 16.5 trillion positions; conversion distances retained from 10 plies onward"
+    result: "win, loss or draw for 16.5 trillion positions; also the distance to the next conversion move where it is at least 10 plies away"
     credit: "Ed Gilbert"
     url: "https://edgilbert.org/InternationalDraughts/8_piece_international_draughts_db.htm"
   - date: "2010"
     size_or_opening: "distributed Kingsrow database, including a five-men-versus-four-men subset"
-    result: "version 1 distributed from 2010 to 2014; distribution dates do not establish a full 9-piece solve"
+    result: "version 1 distributed from 2010 to 2014; up to 8 pieces, at most five a side, plus this small 9-piece part"
     credit: "Ed Gilbert"
     url: "https://github.com/eygilbert/egdb_intl"
   - date: "2026-10-19"
-    size_or_opening: "every ending with up to 8 pieces; partial 5-versus-4 and 5-versus-5 endings"
-    result: "full 1–8-piece build (about 120 hours); exact WLD for 48.6% (5 v 4) and 18.9% (5 v 5) of non-capture positions; not independently verified"
+    size_or_opening: "endings with 1 to 8 pieces; part of five men v four men and five men v five men"
+    result: "1–8-piece databases built in about 120 hours; exact values for 48.6% (5 v 4) and 18.9% (5 v 5) of non-capture positions; not independently verified"
     credit: "Michel Grimminck"
     url: "https://damforum.nl/viewtopic.php?t=8907"
-last_checked: "2026-10-25"
+  - date: "2026-11-02"
+    size_or_opening: "nine-piece endings, 5 v 4, with at most one king a side; five men v five men rebuilt from them"
+    result: "exact values for 92% of five men v four men and 45% of five men v five men, not counting positions with a capture; not independently verified"
+    credit: "Michel Grimminck"
+    url: "https://damforum.nl/viewtopic.php?p=149669"
+last_checked: "2026-12-28"
 notes: |
   International draughts is played on a 10×10 board with twenty pieces per
   side. Men can capture backward as well as forward, and kings can travel
@@ -85,17 +106,17 @@ notes: |
   English checkers.
 
   Endgame databases assign values by working backward through smaller
-  endings. Kingsrow's documented coverage limits each side to five pieces.
-  Gilbert's eight-piece result covers the four-versus-four and
-  five-versus-three splits, without establishing every eight-piece
-  distribution.
+  endings. Gilbert's 2009 page covers the four-versus-four and
+  five-versus-three splits of eight pieces; the Kingsrow news page calls the
+  same work a full 8-piece database.
 
-  In October 2026 Michel Grimminck reported building every ending up to
-  eight pieces on a single 24-core machine, then partial nine- and ten-piece
-  tables, which he describes as generated "for fun" and too large (171 GB) to
-  distribute. The partial ten-piece table distinguishes exact wins, draws and
-  losses from bounds and unresolved positions. Its 18.9% coverage counts
-  positions where the player to move has no capture, counting both sides
-  to move. Including capture positions raises exact coverage to 58.1%.
-  Resolving more king-containing dependencies may settle further positions.
-  These results do not provide a proof from the starting position.
+  In October 2026 Michel Grimminck reported the endings with 1 to 8 pieces, built
+  on a single 24-core machine, then partial tables for five men against four
+  and five men against five. The post says they were generated "for fun"; they
+  are too large to distribute. The partial tables hold exact wins, draws and
+  losses where these could be settled. In November, after adding the 5 v 4
+  endings with at most one king a side, Grimminck rebuilt the five-men-a-side
+  table: exact values rose from 18.9% to 44.9% of the positions where the player
+  to move has no capture, and stand at 82.3% when capture positions are counted.
+  All these figures are for men only; ten-piece endings with kings are not
+  covered. None of this proves the value of the starting position.

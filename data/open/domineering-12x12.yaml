@@ -3,26 +3,26 @@ name: Domineering (12×12)
 genre: cgt
 status: solved-smaller-board
 related_game: domineering
-solved_up_to: "Square-board starts through 11×11 (2016); many larger rectangles are also classified"
+solved_up_to: "Every square board through 11×11 (2016): the player who moves first wins on 11×11 and on every smaller square except 1×1 and 5×5; some larger rectangles are also classified"
 next_target: "The empty 12×12 square under normal play"
 barrier:
   - compute
   - algorithmic
 barrier_detail: >
-  Uiterwijk's 11×11 proof searched 259,689,994,008 nodes and took 174 days
-  and 15 hours on his desktop. It depended on game-specific pruning;
-  extending this approach to the next square needs further search
-  reduction or more computation.
+  Uiterwijk's 11×11 proof investigated 259,689,994,008 nodes and took 174 days
+  and 15 hours on a standard desktop computer; the same program solved 10×10
+  in 21 minutes. The paper gives no estimate for 12×12. Its table lists that
+  board only as a win for either the first or the second player.
 cite: "Uiterwijk 2016"
 evidence: refereed
 sources:
-  - title: "Jos W. H. M. Uiterwijk, 11×11 Domineering Is Solved: The First Player Wins (Computers and Games 2016)"
-    url: "https://link.springer.com/chapter/10.1007/978-3-319-50935-8_12"
-    date: "2016"
-    primary: true
-  - title: "Uiterwijk's full author manuscript of the 11×11 proof"
+  - title: "Jos W. H. M. Uiterwijk, 11×11 Domineering Is Solved: The First Player Wins (arXiv preprint, which calls itself a condensed overview)"
     url: "https://arxiv.org/pdf/1602.05404"
     date: "2016-02-17"
+    primary: true
+  - title: "The published version, Computers and Games 2016"
+    url: "https://link.springer.com/chapter/10.1007/978-3-319-50935-8_12"
+    date: "2016"
   - title: "Nathan Bullock, Domineering: Solving Large Combinatorial Search Spaces (ICGA Journal, 2002)"
     url: "https://doi.org/10.3233/ICG-2002-25202"
     date: "2002"
@@ -43,35 +43,45 @@ absence_search:
       The survey cites the 2016 11×11 result and rectangular-board work.
       Search results for 12×12 included playing programs and playable
       variants, without a starting-position proof.
+  - date: "2026-12-28"
+    looked_for: >
+      a solution of 12×12 or a larger square, by web search and in OpenAlex for
+      Domineering papers since June 2016; also section B11 of the 2025 survey
+    found: >
+      none. The survey cites the 11×11 result and nothing on 12×12.
 history:
   - date: "2000"
     size_or_opening: "8×8 empty board"
     result: "first player wins"
-    strength: weak
     credit: "Dennis M. Breuker, Jos W. H. M. Uiterwijk and H. Jaap van den Herik"
+    url: "https://arxiv.org/pdf/1602.05404"
+  - date: "2000"
+    size_or_opening: "9×9 empty board"
+    result: "first player wins; around 2000, from a personal communication cited by Uiterwijk"
+    credit: "Breuker and colleagues, with an improved version of the program DOMI"
     url: "https://arxiv.org/pdf/1602.05404"
   - date: "2002"
     size_or_opening: "10×10 empty board"
     result: "first player wins"
-    strength: weak
     credit: "Nathan Bullock, program Obsequi"
-    url: "https://doi.org/10.3233/ICG-2002-25202"
+    url: "https://arxiv.org/pdf/1602.05404"
   - date: "2016"
     size_or_opening: "11×11 empty board"
     result: "the player moving first wins, with either orientation"
-    strength: weak
     credit: "Jos W. H. M. Uiterwijk, program MUDoS"
     url: "https://arxiv.org/pdf/1602.05404"
-last_checked: "2026-10-25"
+last_checked: "2026-12-28"
 notes: >
   One player places vertical dominoes and the other horizontal dominoes,
   without overlap. The player unable to place a domino loses.
 
-  MUDoS combines alpha-beta search and transposition tables with rules that
-  bound each player's remaining safe moves. Uiterwijk's 11×11 result gives
-  a winning strategy from the empty board. The paper's term perfectly
-  solving refers to deductions from board properties; it does not establish
-  a tablebase covering every reachable position.
+  MUDoS uses a transposition table and rules based on the number of safe moves
+  each player has left. The preprint does not call its solutions weak or
+  strong, so no strength is given. Its term perfectly solving means finding
+  the winner from the board's characteristics without any search.
+
+  On 2026-12-28 the publishers' pages for the 2000, 2002 and 2016 papers could
+  not be opened; the dates and results here come from the 2016 preprint.
 
   This target concerns square boards. Rectangular boards have separate
   classifications, including families extending beyond the solved squares;

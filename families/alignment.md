@@ -28,7 +28,7 @@
 
 | Problem | Status | Next target | Latest result | Last checked |
 |---|---|---|---|---|
-| [Connect6 (19×19)](../games/connect6.md) | Partially solved | the value of the game from Black's first stone at the centre, covering every White reply | [Wu & Lin 2010](https://doi.org/10.1109/TCIAIG.2010.2060262) (2010) | 2026-10-25 |
+| [Connect6 (19×19)](../games/connect6.md) | Partially solved | the value of the game from Black's first stone at the centre, covering every White reply | [Wu et al. 2013](https://ir.lib.nycu.edu.tw/handle/11536/21399/1/11536-21399-1.pdf) (2013-03) | 2026-12-28 |
 
 ## Engines
 

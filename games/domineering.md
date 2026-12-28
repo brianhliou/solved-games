@@ -12,7 +12,7 @@ First player (the player to move) wins on 11x11 (and on 2x2, 3x3, 4x4, 6x6, 7x7,
 |---|---|
 | Result | First player wins |
 | Strength | Weak |
-| Method | Alpha-beta + DB, Mathematical proof |
+| Method | Knowledge-based, Mathematical proof |
 | Year | 2016 |
 | Solved by | Jos W. H. M. Uiterwijk (11x11, program MUDoS); earlier instances by Breuker, Uiterwijk & van den Herik (8x8, 2000), Nathan Bullock (10x10, 2002); rectangular families by Lachmann, Moore & Rapaport |
 | Source | [Uiterwijk 2016](https://arxiv.org/abs/1602.05404) |
@@ -26,16 +26,17 @@ First player (the player to move) wins on 11x11 (and on 2x2, 3x3, 4x4, 6x6, 7x7,
 | | |
 |---|---|
 | Status | Smaller board solved |
-| Solved so far | Square-board starts through 11×11 (2016); many larger rectangles are also classified |
+| Solved so far | Every square board through 11×11 (2016): the player who moves first wins on 11×11 and on every smaller square except 1×1 and 5×5; some larger rectangles are also classified |
 | Next target | The empty 12×12 square under normal play |
-| Barrier | compute, algorithmic: Uiterwijk's 11×11 proof searched 259,689,994,008 nodes and took 174 days and 15 hours on his desktop. It depended on game-specific pruning; extending this approach to the next square needs further search reduction or more computation. |
-| Latest result | [Uiterwijk 2016](https://link.springer.com/chapter/10.1007/978-3-319-50935-8_12) (2016) |
-| Last checked | 2026-10-25 |
+| Barrier | compute, algorithmic: Uiterwijk's 11×11 proof investigated 259,689,994,008 nodes and took 174 days and 15 hours on a standard desktop computer; the same program solved 10×10 in 21 minutes. The paper gives no estimate for 12×12. Its table lists that board only as a win for either the first or the second player. |
+| Latest result | [Uiterwijk 2016](https://arxiv.org/pdf/1602.05404) (2016-02-17) |
+| Last checked | 2026-12-28 |
 | Record | [data/open/domineering-12x12.yaml](../data/open/domineering-12x12.yaml) |
 
 Searches for newer work:
 
 - 2026-10-25: looked for Domineering 12x12 solved; Domineering 12 × 12 solved; Domineering solved 2024 2025 2026. Also checked the Domineering section of Nowakowski's 2025 Unsolved Problems in Combinatorial Games.; found No solution of the empty 12×12 square or a larger square was found. The survey cites the 2016 11×11 result and rectangular-board work. Search results for 12×12 included playing programs and playable variants, without a starting-position proof..
+- 2026-12-28: looked for a solution of 12×12 or a larger square, by web search and in OpenAlex for Domineering papers since June 2016; also section B11 of the 2025 survey; found none. The survey cites the 11×11 result and nothing on 12×12..
 
 ## Engines
 
@@ -66,9 +67,10 @@ loses.
 
 Jos Uiterwijk solved 11x11 in 2016 with his program MUDoS: the player who
 moves first wins, whether that is Vertical or Horizontal. The proof searched
-259,689,994,008 nodes over roughly half a year on a single desktop. MUDoS
-combines alpha-beta search with large transposition tables, endgame databases,
-and move ordering and bounds from combinatorial game theory. It also re-solved
+259,689,994,008 nodes over almost half a year on a single desktop. MUDoS
+combines search and a transposition table with rules based on the number of
+safe moves each player has left. Endgame databases were tried only in a
+preliminary experiment, not in the 11x11 proof. It also re-solved
 boards up to 10x10 far faster and settled several rectangular boards that had
 been open.
 

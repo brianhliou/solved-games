@@ -11,26 +11,27 @@
 | | |
 |---|---|
 | Status | Partially solved (unverified) |
-| Solved so far | some named openings proven wins, including Mickey Mouse (2010–2013) |
+| Solved so far | 12 three-move openings solved in a 2010 paper and 12 in a 2013 paper, including Mickey Mouse, a win for Black; how far the two sets overlap is not stated |
 | Next target | the value of the game from Black's first stone at the centre, covering every White reply |
-| Barrier | branching, compute, algorithmic: Placing two stones per turn creates many candidate pairs. Relevance-zone proofs reduce the replies that need searching, but the published proofs cover selected openings. Wu and Lin's 2010 account still left tens of common openings unresolved. |
-| Latest result | [Wu & Lin 2010](https://doi.org/10.1109/TCIAIG.2010.2060262) (2010) |
-| Last checked | 2026-10-25 |
+| Barrier | branching, compute, algorithmic: Placing two stones per turn creates many candidate pairs. Relevance zones cut down the replies a proof has to search, but the published proofs cover selected openings. In 2010 Wu and Lin still could not solve tens of common openings, many of which experts believed to be well balanced, and wrote that whether 19×19 Connect6 will be solved is unknown. |
+| Latest result | [Wu et al. 2013](https://ir.lib.nycu.edu.tw/handle/11536/21399/1/11536-21399-1.pdf) (2013-03) |
+| Last checked | 2026-12-28 |
 | Record | [data/open/connect6.yaml](../data/open/connect6.yaml) |
 
-**Unverified:** Paywalled full texts (IEEE, Springer) could not be retrieved, so the exact number of positions and openings each paper proves is not stated here, and neither is the winner of each opening beyond Mickey Mouse. The 2013 journal paper was checked through its institutional abstract only. No source names the next target; it is this catalog's framing of what solving the game requires.
+**Unverified:** The 2013 paper does not name the winner of each opening. The 2010 conference paper could not be opened, and is described here from the 2013 journal paper. Pages 194–200 of Wu and Lin's 2010 paper were not reread on 2026-12-28. No source names the next target; it is this list's own framing of what solving the game requires.
 
 Searches for newer work:
 
 - 2026-10-25: looked for New opening proofs or a complete 19×19 solution after 2013. Searches included 'Connect6 solved openings 2024 2025 2026', 'Connect6 solved openings 2017 2020 2023', and later relevance-zone and opening-book research.; found No newer extension of the 19×19 solved-opening set was verified. The 2016 7×7 paper could not be checked beyond its abstract. The 2021 paper evaluates an opening book through playing strength. The 2026 engine archive explicitly describes its current Connect6 findings as model predictions rather than solved-game proofs..
+- 2026-12-28: looked for opening proofs or a 19×19 solution after the 2013 paper, by web search and in OpenAlex for Connect6 papers since 2014; found none. By their abstracts, a 2015 paper on building opening books compares measures of move quality, and the 2016 paper's experiments are on 7×7 openings. The 2021 paper judges its opening book by win rate. The engine archive says its models suggest Black is likely winning, and that this is not a proof..
 
 ## Solution history
 
 | Date | Size or opening | Result | Strength | Credit | Source |
 |---|---|---|---|---|---|
-| 2010 | 19×19, selected openings | relevance-zone proof search proves winning strategies for several openings, including Mickey Mouse | Weak | I-Chen Wu and Ping-Hung Lin | [source](https://doi.org/10.1109/TCIAIG.2010.2060262) |
-| 2010 | 19×19, a benchmark of opening positions | job-level proof-number search on a desktop grid solves openings automatically | Weak | I-Chen Wu, Hung-Hsuan Lin, Ping-Hung Lin, Der-Johng Sun, Yi-Chih Chan and Bo-Ting Chen | [source](https://www.researchgate.net/publication/220962568_Job-Level_Proof-Number_Search_for_Connect6) |
-| 2013 | 19×19, selected openings | journal account of job-level proof-number search, including openings hard for earlier solvers | — | I-Chen Wu, Hung-Hsuan Lin, Der-Johng Sun, Kuo-Yuan Kao, Ping-Hung Lin, Yi-Chih Chan and Po-Ting Chen | [source](https://scholar.nycu.edu.tw/en/publications/job-level-proof-number-search/) |
+| 2010 | 19×19, 12 three-move openings among up to 65 positions solved | solved by job-level proof-number search with relevance zones; ten of the 12 could not be solved by the simpler VCDT-for-null scheme, and six of those ten are shown as wins for Black, including Mickey Mouse and the straight opening | — | I-Chen Wu and Ping-Hung Lin | [source](https://ir.lib.nycu.edu.tw/handle/11536/32262/1/11536-32262-1.pdf) |
+| 2010 | 19×19, 35 benchmark positions, ten of them three-move openings | solved by job-level proof-number search on a desktop grid, as described in the 2013 journal paper | — | I-Chen Wu, Hung-Hsuan Lin, Ping-Hung Lin, Der-Johng Sun, Yi-Chih Chan and Bo-Ting Chen | [source](https://ir.lib.nycu.edu.tw/handle/11536/21399/1/11536-21399-1.pdf) |
+| 2013 | 19×19, 12 three-move openings | ten from the 35-position benchmark, and two solved after the 2010 conference paper in about 7 and 35 hours on 16 cores | — | I-Chen Wu, Hung-Hsuan Lin, Der-Johng Sun, Kuo-Yuan Kao, Ping-Hung Lin, Yi-Chih Chan and Po-Ting Chen | [source](https://ir.lib.nycu.edu.tw/handle/11536/21399/1/11536-21399-1.pdf) |
 
 _Superseded rows stay in the table._
 
@@ -42,13 +43,13 @@ _Superseded rows stay in the table._
 
 ## References
 
-- [I-Chen Wu and Ping-Hung Lin, Relevance-Zone-Oriented Proof Search for Connect6, IEEE Transactions on Computational Intelligence and AI in Games 2(3) (2010)](https://doi.org/10.1109/TCIAIG.2010.2060262) (2010)
-- [I-Chen Wu et al., Job-Level Proof Number Search, IEEE Transactions on Computational Intelligence and AI in Games 5(1), 44–56 (2013); institutional abstract](https://scholar.nycu.edu.tw/en/publications/job-level-proof-number-search/) (2013)
+- [I-Chen Wu, Hung-Hsuan Lin, Der-Johng Sun, Kuo-Yuan Kao, Ping-Hung Lin, Yi-Chih Chan and Po-Ting Chen, Job-Level Proof Number Search, IEEE Transactions on Computational Intelligence and AI in Games 5(1), 44–56 (2013); university repository copy](https://ir.lib.nycu.edu.tw/handle/11536/21399/1/11536-21399-1.pdf) (2013-03)
+- [I-Chen Wu and Ping-Hung Lin, Relevance-Zone-Oriented Proof Search for Connect6, IEEE Transactions on Computational Intelligence and AI in Games 2(3), 191–207 (2010); university repository copy](https://ir.lib.nycu.edu.tw/handle/11536/32262/1/11536-32262-1.pdf) (2010-09)
 - [I-Chen Wu et al., Job-Level Proof-Number Search for Connect6, Computers and Games 2010](https://www.researchgate.net/publication/220962568_Job-Level_Proof-Number_Search_for_Connect6) (2010)
-- [Qiang Gao and Xinhe Xu, A solving strategy of connect6 based on K-in-a-row types (2016); abstract only](https://www.researchgate.net/publication/306115634_A_solving_strategy_of_connect6_based_on_K-in-a-row_types) (2016)
-- [Shao-Xiong Zheng et al., Connect6 Opening Leveraging AlphaZero Algorithm and Job-Level Computing (2021)](https://www.jstage.jst.go.jp/article/pjsai/JSAI2021/0/JSAI2021_4N4IS1c05/_pdf/-char/ja) (2021)
+- [Qiang Gao and Xinhe Xu, A solving strategy of connect6 based on K-in-a-row types (2016); 7×7 openings, abstract only](https://doi.org/10.1109/ccdc.2016.7531896) (2016)
+- [Shao-Xiong Zheng, Wei-Yuan Hsu, Kuo-Chan Huang and I-Chen Wu, Connect6 Opening Leveraging AlphaZero and Job-Level Computing (2021); article page](https://www.jstage.jst.go.jp/article/pjsai/JSAI2021/0/JSAI2021_4N4IS1c05/_article/-char/en) (2021)
 - [hzyhhzy, board-game AI archive: Connect6 model findings distinguished from proofs](https://hzyhhzy.github.io/boardgames/games.html)
 
 ## Notes
 
-Connect6 is a six-in-a-row game: Black places one stone to start, then each player places two stones per turn. Relevance-zone search identifies where a defender must interfere with a threat; proof-number search combines the resulting cases, with jobs distributed to workers. The opening lists overlap, so their counts cannot be added. Determining the value from the centre-stone start requires handling the remaining White replies.
+Connect6 is a six-in-a-row game: Black places one stone to start, then each player places two stones per turn. Relevance-zone search identifies where a defender must interfere with a threat; proof-number search combines the resulting cases, with jobs distributed to workers. In all but one of the papers' diagrams, a three-move opening is Black's first stone, White's two and Black's next two. Mickey Mouse and the straight opening are in both papers, so their counts cannot be added. The pages read do not call the solutions weak or strong, so no strength is given. Determining the value from the centre-stone start requires handling the remaining White replies.

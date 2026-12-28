@@ -29,18 +29,19 @@ On the 5x5 (25-box) board the first player wins 13-12 (margin +1). Outcome is bo
 | | |
 |---|---|
 | Status | Smaller board solved (unverified) |
-| Solved so far | 5×5 boxes: first player wins 13–12 (2014 announcement) |
+| Solved so far | 5×5 boxes: first player wins 13–12 (announced in January 2014 for William Fraser's program the Shark; not independently verified) |
 | Next target | The empty 5×6-box board: determine its perfect-play score and a strategy attaining it |
-| Barrier | compute, storage: Fraser reported roughly 30 trillion endgame positions for 5×5. Barker and Korf explain that each additional edge doubles the number of unscored board configurations before reductions; larger boards increase both the search and database construction work. |
+| Barrier | compute, storage: The 5×5 announcement gives roughly 30 trillion positions in the endgame database, which its author had worked on for about 8 years. Barker and Korf count 2 to the power p unscored positions for a board with p edges. By this list's own count 5×5 boxes have 60 edges and 5×6 boxes have 71. |
 | Latest result | [Fraser 2014](https://groups.google.com/g/rec.games.abstract/c/-z5Y9JRlZJ8) (2014-01-17)\* |
-| Last checked | 2026-10-25 |
+| Last checked | 2026-12-28 |
 | Record | [data/open/dots-and-boxes-5x6.yaml](../data/open/dots-and-boxes-5x6.yaml) |
 
-**Unverified:** Fraser's original Little Golem announcement could not be retrieved. Its score, database size and opening coverage were checked against Phil Carmody's contemporaneous quotation. Independent verification of the announced proof was not established.
+**Unverified:** The original message on the Little Golem forum was not found. Its score, database size and opening coverage were checked against Phil Carmody's quotation, which does not name the message's author. It calls verification and publication the next steps, and neither was found. The 2011 short paper on 4×5 could not be opened on 2026-12-28; the 2012 paper reports the same result.
 
 Searches for newer work:
 
 - 2026-10-25: looked for Results beyond Fraser's 2014 announcement, using Dots and Boxes solved 5x6 6x6 Fraser, Dots-and-Boxes solved 6 Fraser, and Dots and Boxes solved 2025 2026; also checked the 2025 Games of No Chance survey.; found No exact solution of an empty 5×6-box or larger square board was found. The survey still reports Fraser's 5×5 claim. Search results included BoxesZero (2025), a playing agent with additional endgame theory, without a larger empty-board solution..
+- 2026-12-28: looked for an empty board larger than 5×5 boxes solved, or a second solution of 5×5, by web search and in OpenAlex for Dots and Boxes papers since 2014; also section C1 of the 2025 survey; found none. The survey still reports 5×5 as Fraser's claim. By their abstracts, BoxesZero (2025) and Dotsformer (2026) are playing programs..
 
 ## Engines
 
