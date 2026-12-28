@@ -29,10 +29,10 @@ Searches for newer work:
 
 | Date | Size or opening | Result | Strength | Credit | Source |
 |---|---|---|---|---|---|
-| 2012 | 7-piece endings with 4 pieces against 3 (525 tables) and 5 against 2 (350 tables) | distance-to-mate tables computed on Moscow State University's Lomonosov supercomputer; 6 pieces against a lone king left out | — | Zakharov and Makhnichev, as Chessdom names them; release announced in March 2013, year from ChessBase (2022) | [source](https://www.chessdom.com/7-men-tablebases/) |
-| 2018-08 | all endgames through 7 pieces, without castling rights | Syzygy WDL/DTZ tables completed for every 7-piece ending | Strong | Bojun Guo (computation) and Ronald de Man (generator) | [source](https://talkchess.com/viewtopic.php?p=771900) |
+| 2012 | 7-piece endings with 4 pieces against 3 (525 tables) and 5 against 2 (350 tables) | distance-to-mate tables computed on Moscow State University's Lomonosov supercomputer; 6 pieces against a lone king left out | — | Zakharov and Makhnichev, as Chessdom names them; release announced in March 2013, which fits the 2012 in ChessBase (2022) and not the 2021 it also gives | [source](https://www.chessdom.com/7-men-tablebases/) |
+| 2018-08 | all endgames through 7 pieces, without castling rights | Syzygy WDL/DTZ tables completed for every 7-piece ending | Strong | Bojun Guo (computation) and Ronald de Man (tablebase code) | [source](https://talkchess.com/viewtopic.php?p=771869) |
 | 2021-04-12 | about 15% of the pawnless 8-piece endings | one-sided distance-to-conversion tables; castling and the 50-move rule excluded | — | Marc Bourzutschky | [source](https://www.arves.org/arves/index.php/en/endgamestudies/theory/1509-8-men-tablebase-first-explorations) |
-| 2021 | 8-piece endings with one pawn a side, facing each other on the same file | distance-to-conversion results; longest win found 584 moves, in king, rook, two bishops and pawn against king, queen and pawn. The number of endings computed is not stated | — | Marc Bourzutschky; the article is undated, and its latest games are from August 2021 | [source](https://www.arves.org/arves/index.php/en/endgamestudies/theory/1533-8-men-tablebase-explorations-opposing-1-pawn-endgames) |
+| 2021 | 8-piece endings with one pawn a side, facing each other on the same file | distance-to-conversion results; longest win found takes at least 584 moves to mate or to a won 7-piece ending, in king, rook, two bishops and pawn against king, queen and pawn. The number of endings computed is not stated | — | Marc Bourzutschky; the article is undated, and its latest games are from August 2021 | [source](https://www.arves.org/arves/index.php/en/endgamestudies/theory/1533-8-men-tablebase-explorations-opposing-1-pawn-endgames) |
 | 2026-02-07 | 8-piece endings with at least one pair of opposing pawns on the same file (op1) | distance-to-conversion tables published and probeable on Lichess | — | Marc Bourzutschky and Niklas Fiekas, with Lichess | [source](https://github.com/lichess-org/op1) |
 | 2026-06-20 | 8-piece KQQQvKQQQ | WDL/DTZ tables generated; counts reported to agree with Bourzutschky | — | Ronald de Man | [source](https://talkchess.com/viewtopic.php?start=30&t=86313) |
 
@@ -50,14 +50,14 @@ _Superseded rows stay in the table._
 - [Ronald de Man, KQQQvKQQQ result, disk-based 8-piece TB generator thread](https://talkchess.com/viewtopic.php?start=30&t=86313) (2026-06-20)
 - [Lichess, Op1 - Partial 8-piece tablebase available](https://lichess.org/@/lichess/blog/op1-partial-8-piece-tablebase-available/1ptPBDpC) (2026-02-07)
 - [Lichess, 7-piece Syzygy tablebases are complete](https://lichess.org/@/lichess/blog/7-piece-syzygy-tablebases-are-complete/W3WeMyQA) (2018-08-19)
-- [TalkChess, BIG NEWS! The 7 man syzygy tablebase files are complete (Dann Corbit)](https://talkchess.com/viewtopic.php?p=771900) (2018-08-20)
+- [TalkChess, BIG NEWS! The 7 man syzygy tablebase files are complete (Dann Corbit, opening post)](https://talkchess.com/viewtopic.php?p=771869) (2018-08-20)
 - [TalkChess, Tablebase suggestion thread: op1 announced on 7 February 2026; Ronald de Man on the 7-piece set and the 8-piece generator](https://talkchess.com/viewtopic.php?p=989392) (2026-02)
 - [Marc Bourzutschky, 8-men Tablebase explorations: opposing 1-pawn endgames](https://www.arves.org/arves/index.php/en/endgamestudies/theory/1533-8-men-tablebase-explorations-opposing-1-pawn-endgames) (2021)
 - [Marc Bourzutschky, 8-men Tablebase: first explorations](https://www.arves.org/arves/index.php/en/endgamestudies/theory/1509-8-men-tablebase-first-explorations) (2021)
 - [Ronald de Man, tb8gen documentation and resource estimates](https://github.com/syzygy1/tb8gen/blob/master/README.md)
 - [Niklas Fiekas, python-chess Syzygy probing documentation](https://python-chess.readthedocs.io/en/latest/syzygy.html)
 - [Chessdom, 7-men tablebases: the Lomonosov set covers 4 against 3 and 5 against 2, and leaves out 6 against a lone king](https://www.chessdom.com/7-men-tablebases/) (2013-03-31)
-- [ChessBase, 8-piece endgame tablebases: first findings and interview (dates the Lomonosov set to 2012)](https://en.chessbase.com/post/8-piece-endgame-tablebases-first-findings-and-interview) (2022-05-11)
+- [ChessBase, 8-piece endgame tablebases: first findings and interview (says the Lomonosov set came out in 2012, and in another sentence that the supercomputer helped calculate the full set in 2021)](https://en.chessbase.com/post/8-piece-endgame-tablebases-first-findings-and-interview) (2022-05-11)
 - [Lomonosov tablebase publisher, About Lomonosov tablebases](https://tb7.chessok.com/about-site)
 
 \* Self-archived: the result is available only from its authors (a repository, a post, a deposit), not yet refereed, formally verified or reproduced by someone else. The mark comes off when one of those happens. It applies to this repo's own results too.
@@ -78,8 +78,9 @@ ignore the 50-move rule.
 
 A ChessBase article of May 2022 says Bourzutschky shared findings on all the
 pawnless eight-piece endings and gives 584 moves as their longest win. The
-584-move position has a pawn on each side, and his own 2021 note says about
-15% of the pawnless endings, so this entry follows his note.
+584-move position has a pawn on each side, and in his own article the count is
+at least 584 moves to mate or to a won 7-piece ending. His own 2021 note says
+about 15% of the pawnless endings, so this entry follows his note.
 
 Full eight-piece coverage must account for captures and every possible
 promotion, including underpromotions. Endgame solutions do not establish

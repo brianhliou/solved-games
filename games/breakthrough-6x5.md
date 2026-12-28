@@ -26,12 +26,12 @@ The second player can force a win from the standard starting position.
 | Status | Smaller board solved (unverified) |
 | Solved so far | 6×6 starting position: first-player win (published 2026); 5×6 and 4×7: first-player wins (2024); 6×5: second-player win (2011) |
 | Next target | The standard 8×8 starting position, with two rows of pawns per player |
-| Barrier | compute, storage: Saffidine, Jouandeau and Cazenave bound the number of positions on a board m wide and n high by 2^(2m) × 3^((n−2)m), and call the bound loose on larger boards. Worked out here, it is about 1.2×10^15 for 6×6 and 5.2×10^27 for 8×8. The 6×6 proof already combined endgame tablebases, race patterns and parallel proof-number search. |
+| Barrier | compute, storage: Saffidine, Jouandeau and Cazenave bound the state space of a board m wide and n high by 2^(2m) × 3^((n−2)m), and call the bound loose on larger boards. The formula counts the ways to fill the squares with no pawn on its goal row. On 6×6, Considine's unfinished solution of 2024 already included more than 7×10^15 reachable positions (p. 9), in sets built ply by ply from the start. The 6×6 proof already combined endgame tablebases, race patterns and parallel proof-number search. |
 | Latest result | [Björnsson et al. 2026](https://journals.sagepub.com/doi/abs/10.1177/13896911261430592) (2026-03-25) |
 | Last checked | 2026-12-28 |
 | Record | [data/open/breakthrough-8x8.yaml](../data/open/breakthrough-8x8.yaml) |
 
-**Unverified:** The 2026 paper could not be opened, and neither could the publisher's page or Maastricht University's record. Its result, methods, authors and dates were checked in the Crossref and OpenAlex records, which carry the abstract. Wikipedia lists a May 2025 Reykjavik University thesis by Kristinn Vikar Jónsson with the same title; it could not be opened, so whether it already gave the 6×6 result is not known here.
+**Unverified:** The 2026 paper could not be opened, and neither could the publisher's page or Maastricht University's record. Its result, methods, authors and dates were checked in the Crossref and OpenAlex records, which carry the abstract. Wikipedia lists a May 2025 Reykjavik University thesis by Kristinn Vikar Jónsson with the same title; it could not be opened, so whether it already gave the 6×6 result is not known here. Considine's 7×10^15 positions for 6×6 are more than the 2011 formula allows for that board; his preprint does not say whether a position met at several plies is counted more than once.
 
 Searches for newer work:
 

@@ -25,7 +25,7 @@ First player wins on 5x6 (and on 5x5, 4x5, 5x4, 4x6, 4x7); 6x4 and 4x4 are secon
 | | |
 |---|---|
 | Status | Smaller board solved (unverified) |
-| Solved so far | 5×6 (first player wins), with 4×5, 5×4, 4×6, 6×4 and 4×7 (journal issue March 2015); 5×5 (2001) |
+| Solved so far | 5×6 (first player wins), with 4×5, 5×4, 4×6 and 4×7 (first player) and 6×4 (second player) (journal issue March 2015); 5×5 (2001) |
 | Next target | The standard 10×10 start, with the 6×5 and 6×6 starts as intermediate targets |
 | Barrier | branching, compute: Müller and Tegos count over 2,000 possible first moves on the 10×10 board and several hundred legal moves during most of the game. They call 6×6 much harder than 5×5. The largest published proof is for 5×6, where Song and Müller give 410 first moves. |
 | Latest result | [Song & Müller 2015](https://web.archive.org/web/2025/https://webdocs.cs.ualberta.ca/~mmueller/ps/2015/2015-Solve-Amazons.pdf) (2015-03) |

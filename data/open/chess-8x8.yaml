@@ -40,8 +40,8 @@ sources:
   - title: "Lichess, 7-piece Syzygy tablebases are complete"
     url: "https://lichess.org/@/lichess/blog/7-piece-syzygy-tablebases-are-complete/W3WeMyQA"
     date: "2018-08-19"
-  - title: "TalkChess, BIG NEWS! The 7 man syzygy tablebase files are complete (Dann Corbit)"
-    url: "https://talkchess.com/viewtopic.php?p=771900"
+  - title: "TalkChess, BIG NEWS! The 7 man syzygy tablebase files are complete (Dann Corbit, opening post)"
+    url: "https://talkchess.com/viewtopic.php?p=771869"
     date: "2018-08-20"
   - title: "TalkChess, Tablebase suggestion thread: op1 announced on 7 February 2026; Ronald de Man on the 7-piece set and the 8-piece generator"
     url: "https://talkchess.com/viewtopic.php?p=989392"
@@ -59,7 +59,7 @@ sources:
   - title: "Chessdom, 7-men tablebases: the Lomonosov set covers 4 against 3 and 5 against 2, and leaves out 6 against a lone king"
     url: "https://www.chessdom.com/7-men-tablebases/"
     date: "2013-03-31"
-  - title: "ChessBase, 8-piece endgame tablebases: first findings and interview (dates the Lomonosov set to 2012)"
+  - title: "ChessBase, 8-piece endgame tablebases: first findings and interview (says the Lomonosov set came out in 2012, and in another sentence that the supercomputer helped calculate the full set in 2021)"
     url: "https://en.chessbase.com/post/8-piece-endgame-tablebases-first-findings-and-interview"
     date: "2022-05-11"
   - title: "Lomonosov tablebase publisher, About Lomonosov tablebases"
@@ -87,14 +87,14 @@ history:
   - date: "2012"
     size_or_opening: "7-piece endings with 4 pieces against 3 (525 tables) and 5 against 2 (350 tables)"
     result: "distance-to-mate tables computed on Moscow State University's Lomonosov supercomputer; 6 pieces against a lone king left out"
-    credit: "Zakharov and Makhnichev, as Chessdom names them; release announced in March 2013, year from ChessBase (2022)"
+    credit: "Zakharov and Makhnichev, as Chessdom names them; release announced in March 2013, which fits the 2012 in ChessBase (2022) and not the 2021 it also gives"
     url: "https://www.chessdom.com/7-men-tablebases/"
   - date: "2018-08"
     size_or_opening: "all endgames through 7 pieces, without castling rights"
     result: "Syzygy WDL/DTZ tables completed for every 7-piece ending"
     strength: strong
-    credit: "Bojun Guo (computation) and Ronald de Man (generator)"
-    url: "https://talkchess.com/viewtopic.php?p=771900"
+    credit: "Bojun Guo (computation) and Ronald de Man (tablebase code)"
+    url: "https://talkchess.com/viewtopic.php?p=771869"
   - date: "2021-04-12"
     size_or_opening: "about 15% of the pawnless 8-piece endings"
     result: "one-sided distance-to-conversion tables; castling and the 50-move rule excluded"
@@ -102,7 +102,7 @@ history:
     url: "https://www.arves.org/arves/index.php/en/endgamestudies/theory/1509-8-men-tablebase-first-explorations"
   - date: "2021"
     size_or_opening: "8-piece endings with one pawn a side, facing each other on the same file"
-    result: "distance-to-conversion results; longest win found 584 moves, in king, rook, two bishops and pawn against king, queen and pawn. The number of endings computed is not stated"
+    result: "distance-to-conversion results; longest win found takes at least 584 moves to mate or to a won 7-piece ending, in king, rook, two bishops and pawn against king, queen and pawn. The number of endings computed is not stated"
     credit: "Marc Bourzutschky; the article is undated, and its latest games are from August 2021"
     url: "https://www.arves.org/arves/index.php/en/endgamestudies/theory/1533-8-men-tablebase-explorations-opposing-1-pawn-endgames"
   - date: "2026-02-07"
@@ -131,8 +131,9 @@ notes: |
 
   A ChessBase article of May 2022 says Bourzutschky shared findings on all the
   pawnless eight-piece endings and gives 584 moves as their longest win. The
-  584-move position has a pawn on each side, and his own 2021 note says about
-  15% of the pawnless endings, so this entry follows his note.
+  584-move position has a pawn on each side, and in his own article the count is
+  at least 584 moves to mate or to a won 7-piece ending. His own 2021 note says
+  about 15% of the pawnless endings, so this entry follows his note.
 
   Full eight-piece coverage must account for captures and every possible
   promotion, including underpromotions. Endgame solutions do not establish

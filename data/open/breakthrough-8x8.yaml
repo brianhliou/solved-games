@@ -9,9 +9,11 @@ barrier:
   - compute
   - storage
 barrier_detail: >
-  Saffidine, Jouandeau and Cazenave bound the number of positions on a board m
-  wide and n high by 2^(2m) × 3^((n−2)m), and call the bound loose on larger
-  boards. Worked out here, it is about 1.2×10^15 for 6×6 and 5.2×10^27 for 8×8.
+  Saffidine, Jouandeau and Cazenave bound the state space of a board m wide and
+  n high by 2^(2m) × 3^((n−2)m), and call the bound loose on larger boards. The
+  formula counts the ways to fill the squares with no pawn on its goal row.
+  On 6×6, Considine's unfinished solution of 2024 already included more than
+  7×10^15 reachable positions (p. 9), in sets built ply by ply from the start.
   The 6×6 proof already combined endgame tablebases, race patterns and parallel
   proof-number search.
 cite: "Björnsson et al. 2026"
@@ -22,7 +24,9 @@ unverified: >
   checked in the Crossref and OpenAlex records, which carry the abstract.
   Wikipedia lists a May 2025 Reykjavik University thesis by Kristinn Vikar
   Jónsson with the same title; it could not be opened, so whether it already
-  gave the 6×6 result is not known here.
+  gave the 6×6 result is not known here. Considine's 7×10^15 positions for 6×6
+  are more than the 2011 formula allows for that board; his preprint does not
+  say whether a position met at several plies is counted more than once.
 sources:
   - title: "Yngvi Björnsson et al., Solving Breakthrough for the 6×6 Board (ICGA Journal, 2026)"
     url: "https://journals.sagepub.com/doi/abs/10.1177/13896911261430592"
@@ -72,8 +76,7 @@ history:
     url: "https://www.lamsade.dauphine.fr/~cazenave/papers/solving.pdf"
   - date: "2024-11-10"
     size_or_opening: "5×6, 4×7, 2×8 and 3×8; 7×4 and 8×4 (columns × rows)"
-    result: "first player wins on the first four; second player wins on 7×4 and 8×4"
-    strength: strong
+    result: "first player wins on the first four; second player wins on 7×4 and 8×4. The preprint says it strongly solved the sizes solved weakly before and also solved these new ones; it does not say how strongly for the new ones, so no strength is given here"
     credit: "Jeffrey Considine, by retrograde analysis on compressed sets of positions (preprint)"
     url: "https://arxiv.org/abs/2411.07273v1"
   - date: "2026-03"

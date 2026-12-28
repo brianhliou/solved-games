@@ -3,7 +3,7 @@ name: Amazons (10×10)
 genre: cgt
 status: solved-smaller-board
 related_game: amazons-small
-solved_up_to: "5×6 (first player wins), with 4×5, 5×4, 4×6, 6×4 and 4×7 (journal issue March 2015); 5×5 (2001)"
+solved_up_to: "5×6 (first player wins), with 4×5, 5×4, 4×6 and 4×7 (first player) and 6×4 (second player) (journal issue March 2015); 5×5 (2001)"
 next_target: "The standard 10×10 start, with the 6×5 and 6×6 starts as intermediate targets"
 barrier:
   - branching
