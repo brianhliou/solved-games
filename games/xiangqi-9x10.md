@@ -23,7 +23,7 @@
 Searches for newer work:
 
 - 2026-10-25: looked for "xiangqi endgame tablebases seven eight pieces solved 2025", "Chinese chess tablebases complete 2026", and "象棋 残局库"; read both chessdb.cn inventories.; found No published complete set of xiangqi endgame tables for any piece count, and no solution of the starting position. Felicity EGTB (restarted 2024) is a work in progress..
-- 2026-12-28: looked for a complete set of xiangqi tables for any piece count, or a solution of the starting position, by web search in English and Chinese, in OpenAlex for papers on Chinese chess endgame databases, and on the cloud database's front page, documentation and both inventories; found Felicity EGTB 1.0, now released with tables for three classes of xiangqi endings. No source claims every ending of a given piece count, and no solution of the starting position was found..
+- 2026-12-28: looked for a complete set of xiangqi tables for any piece count, or a solution of the starting position, by web search in English and Chinese, in OpenAlex for papers on Chinese chess endgame databases, and on the cloud database's front page, documentation, DTC inventory and part of its DTM inventory; found Felicity EGTB 1.0, now released with tables for three classes of xiangqi endings. No source claims every ending of a given piece count, and no solution of the starting position was found..
 
 ## Solution history
 
