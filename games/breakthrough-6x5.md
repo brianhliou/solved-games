@@ -35,8 +35,8 @@ The second player can force a win from the standard starting position.
 
 Searches for newer work:
 
-- 2026-10-25: looked for Breakthrough solved 8x8 6x5 7x7 solution; Solving Breakthrough for the 6×6 Board; Breakthrough solved 7x7 2026; Breakthrough 8x8 solved Björnsson. Checked the 2026 journal abstract and university record.; found Found the refereed 2026 publication proving a first-player win on 6×6, beyond the catalog's 6×5 record. No subsequent solution of 7×7 or 8×8 was found..
-- 2026-12-28: looked for a solution of 7×7, 8×8 or any board larger than 6×6, by web search and in OpenAlex for Breakthrough papers since 2025; found none; the 2026 paper's abstract calls 6×6 the largest board solved to date.
+- **2026-10-25** · Looked for: Breakthrough solved 8x8 6x5 7x7 solution; Solving Breakthrough for the 6×6 Board; Breakthrough solved 7x7 2026; Breakthrough 8x8 solved Björnsson. Checked the 2026 journal abstract and university record. Result: Found the refereed 2026 publication proving a first-player win on 6×6, beyond the catalog's 6×5 record. No subsequent solution of 7×7 or 8×8 was found.
+- **2026-12-28** · Looked for: a solution of 7×7, 8×8 or any board larger than 6×6, by web search and in OpenAlex for Breakthrough papers since 2025. Result: none; the 2026 paper's abstract calls 6×6 the largest board solved to date.
 
 ## Engines
 

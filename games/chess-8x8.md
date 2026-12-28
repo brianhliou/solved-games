@@ -22,8 +22,8 @@
 
 Searches for newer work:
 
-- 2026-10-25: looked for "chess seven man eight man tablebases 2025 2026 Lomonosov Syzygy", "8-piece tablebases 2026 complete", and "chess tablebases complete October 2026"; checked the Lichess release, tb8gen documentation and subsequent TalkChess discussion.; found Found the February 2026 op1 release and de Man's June 2026 KQQQvKQQQ result. No newer published complete 8-piece set or proof of the standard starting position's value was located..
-- 2026-12-28: looked for a complete 8-piece set, new 8-piece tables since June 2026, or a proof of the starting position's value, by web search, in OpenAlex for 2026 and to the end of the TalkChess generator thread; found none. The thread's last post is from 18 September 2026 and reports no new 8-piece tables.
+- **2026-10-25** · Looked for: "chess seven man eight man tablebases 2025 2026 Lomonosov Syzygy", "8-piece tablebases 2026 complete", and "chess tablebases complete October 2026"; checked the Lichess release, tb8gen documentation and subsequent TalkChess discussion. Result: Found the February 2026 op1 release and de Man's June 2026 KQQQvKQQQ result. No newer published complete 8-piece set or proof of the standard starting position's value was located.
+- **2026-12-28** · Looked for: a complete 8-piece set, new 8-piece tables since June 2026, or a proof of the starting position's value, by web search, in OpenAlex for 2026 and to the end of the TalkChess generator thread. Result: none. The thread's last post is from 18 September 2026 and reports no new 8-piece tables.
 
 ## Solution history
 

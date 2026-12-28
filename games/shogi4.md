@@ -20,9 +20,9 @@
 
 Searches for newer work:
 
-- 2026-06-05: looked for a published solution or academic treatment of Shogi4: Oca Studios' archived pages, BoardGameGeek, Wikipedia's shogi-variant list and the app stores (the shogi4 repo's research/prior-art.md); found none; the only other 4×4 shogi found, TatApp's Shogi 4×4, is a different game with a random setup each game.
-- 2026-10-25: looked for web search for a solved 4×4 shogi or a Shogi4 tablebase; found none for Shogi4; the nearest results were IPSJ work on 3×4 shogi and the different Shogi 4×4 app.
-- 2026-12-28: looked for web search for a solved 4×4 shogi or a Shogi4 tablebase; newer commits in the shogi4 repository; found none; the only Shogi4 result was the June 2026 post, and the repository has no newer commit.
+- **2026-06-05** · Looked for: a published solution or academic treatment of Shogi4: Oca Studios' archived pages, BoardGameGeek, Wikipedia's shogi-variant list and the app stores (the shogi4 repo's research/prior-art.md). Result: none; the only other 4×4 shogi found, TatApp's Shogi 4×4, is a different game with a random setup each game.
+- **2026-10-25** · Looked for: web search for a solved 4×4 shogi or a Shogi4 tablebase. Result: none for Shogi4; the nearest results were IPSJ work on 3×4 shogi and the different Shogi 4×4 app.
+- **2026-12-28** · Looked for: web search for a solved 4×4 shogi or a Shogi4 tablebase; newer commits in the shogi4 repository. Result: none; the only Shogi4 result was the June 2026 post, and the repository has no newer commit.
 
 ## Solution history
 

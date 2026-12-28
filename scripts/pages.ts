@@ -166,6 +166,11 @@ export const ASTERISK_NOTE =
 
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1)
 export const cell = (s: string) => String(s).replace(/\s+/g, ' ').trim().replace(/\|/g, '\\|')
+/** A free-text field after a label: one line that ends in exactly one end mark, whether the field had one or not. */
+const sentence = (s: string) => {
+  const t = cell(s).replace(/[,;:]+$/, '')
+  return /[.!?…]["”')\]]*$/.test(t) ? t : `${t}.`
+}
 // YAML integers past 2^53 arrive as floats, so their low digits are noise
 // (checkers' 500,995,484,682,338,672,639 printed as ...338,700,000 until
 // 2026-10-25). Those print as a power of ten; the exact count lives in notes.
@@ -354,7 +359,7 @@ function openBlock(e: OpenEntry, ix: Index, heading: string): string[] {
   if (e.unverified) out.push(`**Unverified:** ${cell(e.unverified)}`, '')
   if (e.absence_search?.length) {
     out.push('Searches for newer work:', '')
-    for (const a of e.absence_search) out.push(`- ${a.date}: looked for ${cell(a.looked_for)}; found ${cell(a.found)}.`)
+    for (const a of e.absence_search) out.push(`- **${a.date}** · Looked for: ${sentence(a.looked_for)} Result: ${sentence(a.found)}`)
     out.push('')
   }
   return out

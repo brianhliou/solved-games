@@ -22,8 +22,8 @@
 
 Searches for newer work:
 
-- 2026-10-25: looked for New opening proofs or a complete 19×19 solution after 2013. Searches included 'Connect6 solved openings 2024 2025 2026', 'Connect6 solved openings 2017 2020 2023', and later relevance-zone and opening-book research.; found No newer extension of the 19×19 solved-opening set was verified. The 2016 7×7 paper could not be checked beyond its abstract. The 2021 paper evaluates an opening book through playing strength. The 2026 engine archive explicitly describes its current Connect6 findings as model predictions rather than solved-game proofs..
-- 2026-12-28: looked for opening proofs or a 19×19 solution after the 2013 paper, by web search and in OpenAlex for Connect6 papers since 2014; found none. By their abstracts, a 2015 paper on building opening books compares measures of move quality, and the 2016 paper's experiments are on 7×7 openings. The 2021 paper judges its opening book by win rate. The engine archive says its models suggest Black is likely winning, and that this is not a proof..
+- **2026-10-25** · Looked for: New opening proofs or a complete 19×19 solution after 2013. Searches included 'Connect6 solved openings 2024 2025 2026', 'Connect6 solved openings 2017 2020 2023', and later relevance-zone and opening-book research. Result: No newer extension of the 19×19 solved-opening set was verified. The 2016 7×7 paper could not be checked beyond its abstract. The 2021 paper evaluates an opening book through playing strength. The 2026 engine archive explicitly describes its current Connect6 findings as model predictions rather than solved-game proofs.
+- **2026-12-28** · Looked for: opening proofs or a 19×19 solution after the 2013 paper, by web search and in OpenAlex for Connect6 papers since 2014. Result: none. By their abstracts, a 2015 paper on building opening books compares measures of move quality, and the 2016 paper's experiments are on 7×7 openings. The 2021 paper judges its opening book by win rate. The engine archive says its models suggest Black is likely winning, and that this is not a proof.
 
 ## Solution history
 

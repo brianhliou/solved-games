@@ -37,8 +37,8 @@ Black, moving first, can force a win; b6-b4 and c6-e4 are winning openings.
 
 Searches for newer work:
 
-- 2026-10-25: looked for Lines of Action solved 7x7 8x8 Winands; Lines of Action 7x7 solved 2025 2026; Lines of Action 8x8 solved 2025 2026. Also inspected Winands's publication list.; found No later starting-position proof for 7×7 or 8×8 was found. Searches continued to return the 2008 6×6 paper. The author's publication list inspected is not a complete bibliography through 2026..
-- 2026-12-28: looked for a solution of 7×7 or 8×8 Lines of Action, by web search, in OpenAlex for works since 2009 that mention Lines of Action and solving (first 50 results), and on Winands's publication list; found none. The publication list names no later solving paper on Lines of Action than the 2008 note, and its newest items are from 2022..
+- **2026-10-25** · Looked for: Lines of Action solved 7x7 8x8 Winands; Lines of Action 7x7 solved 2025 2026; Lines of Action 8x8 solved 2025 2026. Also inspected Winands's publication list. Result: No later starting-position proof for 7×7 or 8×8 was found. Searches continued to return the 2008 6×6 paper. The author's publication list inspected is not a complete bibliography through 2026.
+- **2026-12-28** · Looked for: a solution of 7×7 or 8×8 Lines of Action, by web search, in OpenAlex for works since 2009 that mention Lines of Action and solving (first 50 results), and on Winands's publication list. Result: none. The publication list names no later solving paper on Lines of Action than the 2008 note, and its newest items are from 2022.
 
 ## Engines
 

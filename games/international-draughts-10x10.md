@@ -22,8 +22,8 @@
 
 Searches for newer work:
 
-- 2026-10-25: looked for "international draughts 8 piece endgame database 9 pieces 2025", "Gilbert 9-piece draughts 2010", and "international draughts endgame database 2025 2026"; checked Kingsrow documentation and the Dragon author's October 2026 thread and statistics.; found Found MichelG's 2026-10-19 partial 10-piece announcement and 2026-10-21 follow-up. No later completion, complete 9-piece database, or proof of the starting position's value was located. Kingsrow's September 2026 12-piece announcement concerns English checkers..
-- 2026-12-28: looked for later posts in MichelG's thread, other databases of 9 or more pieces, and a proof of the starting position, by web search, on the Kingsrow news page and in OpenAlex for international draughts papers since 2010; found MichelG's post of 2026-11-02, which raises the five-men-a-side coverage from 19% to 45%. Nothing later adds results. No complete 9-piece database and no proof of the starting position were found..
+- **2026-10-25** · Looked for: "international draughts 8 piece endgame database 9 pieces 2025", "Gilbert 9-piece draughts 2010", and "international draughts endgame database 2025 2026"; checked Kingsrow documentation and the Dragon author's October 2026 thread and statistics. Result: Found MichelG's 2026-10-19 partial 10-piece announcement and 2026-10-21 follow-up. No later completion, complete 9-piece database, or proof of the starting position's value was located. Kingsrow's September 2026 12-piece announcement concerns English checkers.
+- **2026-12-28** · Looked for: later posts in MichelG's thread, other databases of 9 or more pieces, and a proof of the starting position, by web search, on the Kingsrow news page and in OpenAlex for international draughts papers since 2010. Result: MichelG's post of 2026-11-02, which raises the five-men-a-side coverage from 19% to 45%. Nothing later adds results. No complete 9-piece database and no proof of the starting position were found.
 
 ## Solution history
 

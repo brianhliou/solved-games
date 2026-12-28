@@ -35,8 +35,8 @@ First player (the player to move) wins on 11x11 (and on 2x2, 3x3, 4x4, 6x6, 7x7,
 
 Searches for newer work:
 
-- 2026-10-25: looked for Domineering 12x12 solved; Domineering 12 × 12 solved; Domineering solved 2024 2025 2026. Also checked the Domineering section of Nowakowski's 2025 Unsolved Problems in Combinatorial Games.; found No solution of the empty 12×12 square or a larger square was found. The survey cites the 2016 11×11 result and rectangular-board work. Search results for 12×12 included playing programs and playable variants, without a starting-position proof..
-- 2026-12-28: looked for a solution of 12×12 or a larger square, by web search and in OpenAlex for Domineering papers since June 2016; also section B11 of the 2025 survey; found none. The survey cites the 11×11 result and nothing on 12×12..
+- **2026-10-25** · Looked for: Domineering 12x12 solved; Domineering 12 × 12 solved; Domineering solved 2024 2025 2026. Also checked the Domineering section of Nowakowski's 2025 Unsolved Problems in Combinatorial Games. Result: No solution of the empty 12×12 square or a larger square was found. The survey cites the 2016 11×11 result and rectangular-board work. Search results for 12×12 included playing programs and playable variants, without a starting-position proof.
+- **2026-12-28** · Looked for: a solution of 12×12 or a larger square, by web search and in OpenAlex for Domineering papers since June 2016; also section B11 of the 2025 survey. Result: none. The survey cites the 11×11 result and nothing on 12×12.
 
 ## Engines
 

@@ -50,8 +50,8 @@ _Superseded rows stay in the table._
 
 Searches for newer work:
 
-- 2026-12-24: looked for a complete 10×10 solution, after a December 2026 forum post said 10×10 without the swap rule is solved; found no paper, program or proof newer than 2013; the post's claim already follows from the f5 result, since one winning opening settles the game without swap.
-- 2026-12-28: looked for any 10×10 opening solved beyond these four; found none; Hayward's slides of June 2022 and July 2023 show the same four, and his course page of September 2026 still counts two solved wins.
+- **2026-12-24** · Looked for: a complete 10×10 solution, after a December 2026 forum post said 10×10 without the swap rule is solved. Result: no paper, program or proof newer than 2013; the post's claim already follows from the f5 result, since one winning opening settles the game without swap.
+- **2026-12-28** · Looked for: any 10×10 opening solved beyond these four. Result: none; Hayward's slides of June 2022 and July 2023 show the same four, and his course page of September 2026 still counts two solved wins.
 
 ## Engines
 

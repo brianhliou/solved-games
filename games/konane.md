@@ -20,7 +20,7 @@
 
 Searches for newer work:
 
-- 2026-12-28: looked for a solution of 8×7, 7×8 or 8×8 Kōnane, and any work after 2022 on the open 3×n and 4×n setups; found none; the newest work found is Siefke's thesis, which still calls the 3×n and 4×n results partial (p. 2).
+- **2026-12-28** · Looked for: a solution of 8×7, 7×8 or 8×8 Kōnane, and any work after 2022 on the open 3×n and 4×n setups. Result: none; the newest work found is Siefke's thesis, which still calls the 3×n and 4×n results partial (p. 2).
 
 ## Solution history
 

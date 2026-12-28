@@ -52,8 +52,8 @@ _Superseded rows stay in the table._
 
 Searches for newer work:
 
-- 2026-10-17: looked for web searches "Tak 4x4 solved" and "Tak 5x5 solved"; found no solver or result for 4×4 or 5×5.
-- 2026-12-28: looked for a 4×4 or 5×5 solution, a newer version of Marrow's paper, and Tak solvers on GitHub, by web search; found none; Marrow's paper still has one version, and the only solved boards found are 3×3.
+- **2026-10-17** · Looked for: web searches "Tak 4x4 solved" and "Tak 5x5 solved". Result: no solver or result for 4×4 or 5×5.
+- **2026-12-28** · Looked for: a 4×4 or 5×5 solution, a newer version of Marrow's paper, and Tak solvers on GitHub, by web search. Result: none; Marrow's paper still has one version, and the only solved boards found are 3×3.
 
 ## Engines
 

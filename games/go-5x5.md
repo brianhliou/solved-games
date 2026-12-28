@@ -46,8 +46,8 @@ _Superseded rows stay in the table._
 
 Searches for newer work:
 
-- 2026-10-17: looked for a 2025 or 2026 solution of 6×6 Go; found none.
-- 2026-12-24: looked for an exact value for 6×6 Go, in the Kharma and Schintke preprint and a wider search for new results; found none; the preprint proves a lower bound and says the exact value still needs a White proof at komi 4.5.
+- **2026-10-17** · Looked for: a 2025 or 2026 solution of 6×6 Go. Result: none.
+- **2026-12-24** · Looked for: an exact value for 6×6 Go, in the Kharma and Schintke preprint and a wider search for new results. Result: none; the preprint proves a lower bound and says the exact value still needs a White proof at komi 4.5.
 
 ## Engines
 

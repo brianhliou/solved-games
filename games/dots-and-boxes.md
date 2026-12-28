@@ -40,8 +40,8 @@ On the 5x5 (25-box) board the first player wins 13-12 (margin +1). Outcome is bo
 
 Searches for newer work:
 
-- 2026-10-25: looked for Results beyond Fraser's 2014 announcement, using Dots and Boxes solved 5x6 6x6 Fraser, Dots-and-Boxes solved 6 Fraser, and Dots and Boxes solved 2025 2026; also checked the 2025 Games of No Chance survey.; found No exact solution of an empty 5×6-box or larger square board was found. The survey still reports Fraser's 5×5 claim. Search results included BoxesZero (2025), a playing agent with additional endgame theory, without a larger empty-board solution..
-- 2026-12-28: looked for an empty board larger than 5×5 boxes solved, or a second solution of 5×5, by web search and in OpenAlex for Dots and Boxes papers since 2014; also section C1 of the 2025 survey; found none. The survey still reports 5×5 as Fraser's claim. By their abstracts, BoxesZero (2025) and Dotsformer (2026) are playing programs..
+- **2026-10-25** · Looked for: Results beyond Fraser's 2014 announcement, using Dots and Boxes solved 5x6 6x6 Fraser, Dots-and-Boxes solved 6 Fraser, and Dots and Boxes solved 2025 2026; also checked the 2025 Games of No Chance survey. Result: No exact solution of an empty 5×6-box or larger square board was found. The survey still reports Fraser's 5×5 claim. Search results included BoxesZero (2025), a playing agent with additional endgame theory, without a larger empty-board solution.
+- **2026-12-28** · Looked for: an empty board larger than 5×5 boxes solved, or a second solution of 5×5, by web search and in OpenAlex for Dots and Boxes papers since 2014; also section C1 of the 2025 survey. Result: none. The survey still reports 5×5 as Fraser's claim. By their abstracts, BoxesZero (2025) and Dotsformer (2026) are playing programs.
 
 ## Engines
 

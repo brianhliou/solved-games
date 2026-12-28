@@ -87,3 +87,32 @@ test('counts past 2^53 print as powers of ten, never as false exact digits', () 
   assert.equal(num(null), '—')
   for (const [path, md] of out.pages) assert.doesNotMatch(md, /^\| (State space|Game tree) \| [\d,]{22,}/m, `${path}: an exact count past 2^53`)
 })
+
+test('a dated search reads as sentences whatever its fields start or end with', () => {
+  // Planted: full sentences, which printed as "looked for New ...; found Found ...."
+  // before 2026-12-28, and the other shapes a field can take.
+  const search = (looked_for: string, found: string) => {
+    const [first, ...rest] = data.open
+    const entry = { ...first, absence_search: [{ date: '2026-12-28', looked_for, found }] }
+    const page = render({ ...data, open: [entry, ...rest] }, '2026-10-17').pages.get(`games/${first.related_game ?? first.id}.md`)!
+    return page.split('\n').find((l) => l.startsWith('- ') && l.includes('2026-12-28') && l.includes('roof'))
+  }
+  assert.equal(
+    search('New proofs. Checked both papers.\n', 'Found no newer proof.\n'),
+    '- **2026-12-28** · Looked for: New proofs. Checked both papers. Result: Found no newer proof.',
+  )
+  assert.equal(search('a proof of 6×6', 'none; two papers'), '- **2026-12-28** · Looked for: a proof of 6×6. Result: none; two papers.')
+  assert.equal(search('is there a "proof?"', 'none (yet).'), '- **2026-12-28** · Looked for: is there a "proof?" Result: none (yet).')
+  assert.equal(search('a proof;', 'none,'), '- **2026-12-28** · Looked for: a proof. Result: none.')
+
+  let seen = 0
+  for (const [path, md] of out.pages) {
+    const block = md.split('Searches for newer work:\n\n')[1]?.split('\n\n')[0]
+    for (const line of block?.split('\n') ?? []) {
+      seen++
+      assert.match(line, /^- \*\*\d{4}-\d{2}-\d{2}\*\* · Looked for: .*[.!?…]["”')\]]* Result: .*[.!?…]["”')\]]*$/, path)
+      assert.doesNotMatch(line, /found found|\.;|(?<!\.)\.\.(?!\.)/i, path)
+    }
+  }
+  assert.equal(seen, data.open.flatMap((e) => e.absence_search ?? []).length)
+})

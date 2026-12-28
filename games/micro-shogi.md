@@ -20,8 +20,8 @@
 
 Searches for newer work:
 
-- 2026-10-25: looked for web search for a solution, tablebase or perfect-play result for Micro Shogi; found none; the nearest result was a 2024 estimate of the reachable positions of Minishogi (5×5), which is also unsolved.
-- 2026-12-28: looked for web search for a solution, tablebase or perfect-play result for Micro Shogi; newer commits in the micro-shogi repository; found the Fairy-Stockfish wiki's engine result for the full game, which the October search missed; no proof and no table of the full game, and no newer commit.
+- **2026-10-25** · Looked for: web search for a solution, tablebase or perfect-play result for Micro Shogi. Result: none; the nearest result was a 2024 estimate of the reachable positions of Minishogi (5×5), which is also unsolved.
+- **2026-12-28** · Looked for: web search for a solution, tablebase or perfect-play result for Micro Shogi; newer commits in the micro-shogi repository. Result: the Fairy-Stockfish wiki's engine result for the full game, which the October search missed; no proof and no table of the full game, and no newer commit.
 
 ## Solution history
 

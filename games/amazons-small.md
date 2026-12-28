@@ -36,8 +36,8 @@ First player wins on 5x6 (and on 5x5, 4x5, 5x4, 4x6, 4x7); 6x4 and 4x4 are secon
 
 Searches for newer work:
 
-- 2026-10-25: looked for Amazons solved 6x6; Amazons 6x6 solving Müller; Amazons solved 2025; Amazons solved 2026; Amazons 10×10 solved. Checked indexed text of Müller's research page and later solving-challenge slides.; found No later solution of the standard 6×5, 6×6 or 10×10 start was found. Müller's research page describes an unfinished 6×5 attempt, and his 2023 challenge slides still name 6×5 and 6×6 as targets. Direct access to these author-hosted pages and slides failed..
-- 2026-12-28: looked for a solution of the 6×5, 6×6 or 10×10 start, by web search and in OpenAlex for papers on Amazons since 2023; found none; the papers since 2023 are about playing programs. Search-indexed text of Müller's pages still describes 6×5 as an unfinished attempt and 6×6 as out of reach.
+- **2026-10-25** · Looked for: Amazons solved 6x6; Amazons 6x6 solving Müller; Amazons solved 2025; Amazons solved 2026; Amazons 10×10 solved. Checked indexed text of Müller's research page and later solving-challenge slides. Result: No later solution of the standard 6×5, 6×6 or 10×10 start was found. Müller's research page describes an unfinished 6×5 attempt, and his 2023 challenge slides still name 6×5 and 6×6 as targets. Direct access to these author-hosted pages and slides failed.
+- **2026-12-28** · Looked for: a solution of the 6×5, 6×6 or 10×10 start, by web search and in OpenAlex for papers on Amazons since 2023. Result: none; the papers since 2023 are about playing programs. Search-indexed text of Müller's pages still describes 6×5 as an unfinished attempt and 6×6 as out of reach.
 
 ## Engines
 

@@ -46,7 +46,7 @@ _Superseded rows stay in the table._
 
 Searches for newer work:
 
-- 2026-12-28: looked for a solution of Y on side 7 or larger, by web search and on the GamesCrafters page for Y; found none; the GamesCrafters page offers any side length but gives no winners.
+- **2026-12-28** · Looked for: a solution of Y on side 7 or larger, by web search and on the GamesCrafters page for Y. Result: none; the GamesCrafters page offers any side length but gives no winners.
 
 ## References
 
