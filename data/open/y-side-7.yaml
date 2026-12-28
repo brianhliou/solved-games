@@ -27,7 +27,7 @@ sources:
     date: "2026-06-19"
   - title: "game-solver, Y source code: the slice sizes that the position counts here add up"
     url: "https://github.com/brianhliou/game-solver/blob/891f85ef94d3e58f2784d5d16c4cc680f3d3a748/engine/src/games/y.rs"
-  - title: "Jack van Rijswijck, \"Set Colouring Games\", PhD thesis, University of Alberta, 2006: a full Y board has exactly one winner (p. 28), Y is isotone, meaning an extra stone never hurts (p. 163), and such games are first-player wins (p. 41, Theorem 5.6.2)"
+  - title: "Jack van Rijswijck, \"Set Colouring Games\", PhD thesis, University of Alberta, 2006: a full Y board has exactly one winner (p. 28), Y is isotone, meaning an extra stone never hurts (p. 163), and an isotone game with a colour-swapping symmetry is a first-player win from any position the symmetry leaves unchanged (p. 41, corollary to Theorem 5.6.2, which the thesis applies to Hex)"
     url: "https://sites.ualberta.ca/~hayward/theses/jack.pdf"
     date: "2006"
 absence_search:
@@ -39,7 +39,7 @@ history:
     size_or_opening: "all sizes"
     result: "first player wins (strategy stealing, names no moves)"
     strength: ultra-weak
-    credit: "follows from Jack van Rijswijck's thesis; the argument is older"
+    credit: "this list's own step, applying to Y a theorem in Jack van Rijswijck's thesis; the argument is older"
     url: "https://sites.ualberta.ca/~hayward/theses/jack.pdf"
   - date: "2026-06-19"
     size_or_opening: "sides 1-6"
@@ -58,4 +58,7 @@ notes: >
   This entry used to credit the first-player win on every board size to
   Schensted and Titus's 1975 book "Mudcrack Y and Poly-Y", linking Wikipedia.
   The book was not read and the Wikipedia page does not state the result, so the
-  row now points to a source that supports it.
+  row now points to van Rijswijck's thesis. The thesis gives the theorem (p. 41)
+  and says that Y is isotone (p. 163), but applies the theorem to Hex. Applying
+  it to Y is this list's own step: both players have the same goal, so swapping
+  the colours is a symmetry, and it leaves the empty board unchanged.

@@ -33,6 +33,11 @@ history:
     result: "first player loses; the proof names no winning reply"
     credit: "Anatole Beck, as reported by Jack van Rijswijck (2006)"
     url: "https://sites.ualberta.ca/~hayward/theses/jack.pdf"
+  - date: "2000"
+    size_or_opening: "larger boards, 10×10 included: opening at the cell beside the acute corner, on the first player's own edge"
+    result: "first player loses; sources differ on the date: this paper cites Beck 2000, the thesis in the 1969 row says 1969"
+    credit: "Anatole Beck, as reported by Hayward et al. in the 7×7 paper (p. 273)"
+    url: "https://sites.ualberta.ca/~hayward/papers/solving7x7hex.pdf"
   - date: "2003"
     size_or_opening: "7×7, all openings"
     result: "winner found for each of the 49 openings; the first player wins the board"
@@ -72,7 +77,7 @@ sources:
     url: "https://webdocs.cs.ualberta.ca/~hayward/355/jem/hex.html"
   - title: "Ryan B. Hayward, \"hex etc – open problems\", talk slides, BIRS, 3-5 June 2022: on 10×10 the first player wins with b9 and e6 and loses with a1 and a2; the goal is all 50 openings (PDF p. 61; board diagram p. 55)"
     url: "https://sites.ualberta.ca/~hayward/talks/hex.open.birs22.pdf"
-  - title: "Ryan B. Hayward, \"Hex: centermost opening wins?\", talk slides, NCM29, Aalborg, 3-7 July 2023: every winning 9×9 opening on a board diagram (PDF p. 46), and the four known 10×10 openings (p. 47)"
+  - title: "Ryan B. Hayward, \"Hex: centermost opening wins?\", talk slides, NCM29, Aalborg, 3-7 July 2023: every winning 9×9 opening on a board diagram (PDF p. 46), and the four known 10×10 openings (p. 47; no cell names and no legend)"
     url: "https://sites.ualberta.ca/~hayward/talks/hex.ncm29.pdf"
   - title: "Philip Henderson, Broderick Arneson & Ryan B. Hayward, \"Solving 8×8 Hex\", IJCAI 2009, pp. 505-510 (precursor: all 8×8 openings solved by the same group/solver lineage)"
     url: "https://webdocs.cs.ualberta.ca/~hayward/papers/solve8.pdf"
@@ -111,6 +116,14 @@ notes: |
   openings), followed by all 9×9 openings in April 2012. The 9×9 work was
   presented at CG 2013 and published in the 2014 proceedings. At least two
   winning 10×10 openings, the centre and b9, were solved by 2013.
+
+  Two sources differ on when Anatole Beck proved the second losing opening, the
+  cell beside the acute corner. Van Rijswijck's 2006 thesis (pp. 3 and 107)
+  dates both losing openings to 1969, citing Beck's chapter "Games" in
+  "Excursions into Mathematics" (Worth, 1969, pp. 317-387). The 7×7 paper
+  (p. 273) cites that chapter for the corner only, and for the cell beside it
+  cites Beck's "Appendix 2000" in the Millennium Edition of the same book
+  (A. K. Peters, 2000). Neither original was read.
 
   Independently of any search, Hex on every n×n board is a first-player win, an
   ultra-weak result. John Nash's strategy-stealing argument (c. 1949) combines

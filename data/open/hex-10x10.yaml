@@ -9,8 +9,9 @@ barrier:
   - compute
 barrier_detail: >
   Parallel depth-first proof-number search. On 24 threads of a 12-core machine
-  the 10×10 centre took 63 days, and the hardest 9×9 opening (a6) took 111 days
-  (Pawlewicz and Hayward 2013, Table 1). The two losing openings were not
+  the 10×10 centre took 63 days 20 hours, and the hardest 9×9 opening (a6) took
+  110 days 14 hours (Pawlewicz and Hayward 2013, Table 1, approximate times; the
+  abstract gives them as 63 and 111 days). The two losing openings were not
   searched: they follow from a proof that names no winning reply.
 cite: "Pawlewicz & Hayward 2013"
 evidence: refereed
@@ -22,7 +23,7 @@ sources:
   - title: "Ryan B. Hayward, \"hex etc – open problems\", talk slides, BIRS, 3-5 June 2022: 10×10 wins b9 and e6, losses a1 and a2, goal of all 50 openings (PDF p. 61; board diagram p. 55)"
     url: "https://sites.ualberta.ca/~hayward/talks/hex.open.birs22.pdf"
     date: "2022-06"
-  - title: "Ryan B. Hayward, \"Hex: centermost opening wins?\", talk slides, NCM29, Aalborg, 3-7 July 2023: the same four 10×10 openings on a board diagram (PDF p. 47)"
+  - title: "Ryan B. Hayward, \"Hex: centermost opening wins?\", talk slides, NCM29, Aalborg, 3-7 July 2023: the same four 10×10 openings on a board diagram with no cell names and no legend (PDF p. 47); the 2022 slides say which two are losses"
     url: "https://sites.ualberta.ca/~hayward/talks/hex.ncm29.pdf"
     date: "2023-07"
   - title: "Ryan B. Hayward, Hex course page (University of Alberta, page generated 2026-09-07): two 10×10 openings solved, the centre and b9, both wins"
@@ -31,9 +32,11 @@ sources:
   - title: "Ryan B. Hayward, earlier Hex course page (page generated 2025-04-03): a1 and b1 provably lose on 10×10, with no winning reply known"
     url: "https://sites.ualberta.ca/~hayward/355/jem/hex.html"
     date: "2025-04-03"
-  - title: "Jack van Rijswijck, \"Set Colouring Games\", PhD thesis, University of Alberta, 2006: Beck's 1969 proof that these two openings lose (p. 3, Figure 1.2)"
+  - title: "Jack van Rijswijck, \"Set Colouring Games\", PhD thesis, University of Alberta, 2006: credits Beck, 1969, with proving that these two openings lose (p. 3, Figure 1.2; p. 107)"
     url: "https://sites.ualberta.ca/~hayward/theses/jack.pdf"
     date: "2006"
+  - title: "Hayward, Björnsson, Johanson, Kan, Po & van Rijswijck, \"Solving 7×7 Hex: Virtual Connections and Game-State Reduction\", Advances in Computer Games: credits the loss at the corner to Beck, 1969, and the loss at the cell beside it to Beck, 2000 (p. 273)"
+    url: "https://sites.ualberta.ca/~hayward/papers/solving7x7hex.pdf"
   - title: "Jakub Pawlewicz, Ryan Hayward, Philip Henderson & Broderick Arneson, \"Stronger Virtual Connections in Hex\", IEEE TCIAIG 7(2), June 2015: the authors' solver has solved all 9×9 and two 10×10 openings (p. 166)"
     url: "https://sites.ualberta.ca/~hayward/papers/strongervcs.pdf"
     date: "2015-06"
@@ -45,6 +48,11 @@ history:
     result: "first player loses; the proof names no winning reply"
     credit: "Anatole Beck, as reported by Jack van Rijswijck (2006)"
     url: "https://sites.ualberta.ca/~hayward/theses/jack.pdf"
+  - date: "2000"
+    size_or_opening: "10×10 among other sizes: opening at the cell beside the acute corner, on the first player's own edge"
+    result: "first player loses; sources differ on the date: this paper cites Beck 2000, the thesis in the 1969 row says 1969"
+    credit: "Anatole Beck, as reported by Hayward et al. in the 7×7 paper (p. 273)"
+    url: "https://sites.ualberta.ca/~hayward/papers/solving7x7hex.pdf"
   - date: "2003"
     size_or_opening: "7×7, all openings"
     result: "winner found for each of the 49 openings; the first player wins the board"
@@ -90,6 +98,13 @@ notes: >
   on the first player's own edge, so both names mean the same cell. In the
   lettering of the 2013 paper it is b1: there, a2 lies on the other edge, and on
   9×9 the first player wins with it.
+
+  Two sources differ on when Beck proved the second loss. Van Rijswijck's thesis
+  dates both to 1969, citing Beck's chapter "Games" in "Excursions into
+  Mathematics" (Worth, 1969, pp. 317-387). The 7×7 paper cites that chapter for
+  the corner only, and for the cell beside it cites Beck's "Appendix 2000" in
+  the Millennium Edition of the same book (A. K. Peters, 2000). Neither original
+  was read.
 
   No paper describing the b9 run was found. That result rests on Hayward's
   slides and course pages, and on the 2015 paper's count of two solved 10×10
