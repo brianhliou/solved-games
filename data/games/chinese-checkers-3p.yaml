@@ -108,7 +108,7 @@ notes: |
   kingmaker; at depth 9, 41 positions are solo-win and 1 is spoiler-draw. On
   the 1-marble board there are 1,245 reachable positions (171 terminal, 834
   solo-win, 240 kingmaker) and no draws; per player 335 wins and 910 losses.
-  The solve ran in about 7.4 hours on a rented 32-vCPU, 128 GB machine.
+  The solve ran in about 8 hours on a rented 32-vCPU, 128 GB machine.
 
   The checks published with it: the counting model reproduces the positions
   column of Sturtevant's Table 1; on the 1-marble board two Python

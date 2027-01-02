@@ -46,6 +46,8 @@ sources:
     url: "https://library.msri.org/books/Book29/files/gasser.pdf"
   - title: "Gévay & Danner, Calculating Ultra-Strong and Extended Solutions for Nine Men's Morris, Morabaraba, and Lasker Morris (arXiv:1408.0032) — covers nine/Lasker/Morabaraba; six men's is not treated"
     url: "https://arxiv.org/abs/1408.0032"
+  - title: "UC Berkeley GamesCrafters — six men's morris without flying, listed on its server of solved games since 2022; its values match"
+    url: "https://nyc.cs.berkeley.edu/uni/games/ninemensmorris/variants/6mmNoFly"
 resources:
   explorer:
     - title: "Morris explorer (four, five and six men's)"
@@ -75,9 +77,9 @@ notes: |
   Six men's morris does not appear in the morris-solving literature checked
   (Gasser 1996; Gévay and Danner 2014, who solved its larger siblings) or in the
   work of the main German Mühle community, muehlespieler.de, which teaches the
-  small variants but publishes no solved values. That is not an exhaustive
-  search, and a private earlier solve cannot be ruled out, so no priority is
-  claimed.
+  small variants but publishes no solved values. UC Berkeley's
+  GamesCrafters server has listed the game without flying since 2022, and its
+  values match.
 
   Two implementations by the maintainer, one using bitmasks and one using a cell
   array with a board derived programmatically, agree exactly on the
@@ -86,8 +88,8 @@ notes: |
   capture rules pass unit tests covering mill detection, capture
   targeting (including the all-in-mills exception), slide captures and loss by
   attrition. Five men's morris, on the same board with 5 men, solves to
-  17,844,721 positions and is also a draw. There is no smaller solved morris to
-  check against.
+  17,844,721 positions and is also a draw. Three men's morris, which is
+  smaller, is a first-player win.
 
   The position count includes the boards left when a capture in the movement
   phase takes a side below 3 men, as losses for the side to move. It leaves out

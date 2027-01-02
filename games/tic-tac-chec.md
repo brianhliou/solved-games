@@ -34,7 +34,7 @@ Get your four pieces in a row: a rank, a file or a long diagonal. White moves fi
 
 Rulings that could change the answer:
 
-- **A returning pawn captures the way it is travelling.** A pawn turns round at the far rank and again at its first rank. The 1998 sheet does not say how it captures on the way back; the table below has the other readings.
+- **A returning pawn captures the way it is travelling.** A pawn turns round at the far rank and again at its first rank. The 1998 sheet says pawns 'only capture when moving forward', which read plainly rules out a capture on the way back; the table below has the other readings.
 - **Play that never ends is a draw.** The sheet gives no repetition limit.
 - **A pawn moves one square at a time,** with no two-square first move. One placed again from hand points toward the opponent.
 

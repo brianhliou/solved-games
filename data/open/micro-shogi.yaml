@@ -16,8 +16,8 @@ barrier_detail: >
   slots after the left-right fold, and on that arrangement basis the working
   value table alone is about 1 PB, with about 660 to 1,200 core-years of compute
   and $40,000 to $70,000 on bare metal ($150,000 to $280,000 in the cloud).
-  Memory was already the wall on the K+P+G rung: the stored-predecessor solver needed about 60.5 GiB on a 64 GB
-  machine, and a dense-rank rerun that generates predecessors on demand cut
+  Memory was already the wall on the K+P+G rung: the stored-predecessor solver filled 60.5 GiB of RAM on a 64 GB
+  machine and at least 32 GiB of swap, and a dense-rank rerun that generates predecessors on demand cut
   that to about 6.86 GiB.
 cite: "Liou 2026"
 evidence: self-archived
